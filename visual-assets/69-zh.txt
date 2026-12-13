@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Customer speaking with appointment desk. Pencil erases a draft, clerk retrieves a saved record, customer checks final notification. No extra dates.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«实时语音智能体的可靠性»
+«用户中途改口，最后该查哪张单？»
+«提交前　先改草稿，再确认日期。»
+«提交后　查清旧单，按规则办理变更。»
+«结束前　核对最后有效的要求和现存记录。»
+«把改口时刻和写入时刻放在一起看。»
+No text cropping. No gibberish. Any waveforms are schematic. 

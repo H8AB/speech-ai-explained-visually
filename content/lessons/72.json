@@ -1,0 +1,54 @@
+{
+  "id": "72",
+  "number": 72,
+  "unit": "T12-L5",
+  "prerequisites": [
+    "T12-L4"
+  ],
+  "season": 6,
+  "math": [
+    "M07",
+    "M08"
+  ],
+  "clips": [
+    "meet",
+    "over",
+    "change",
+    "barge"
+  ],
+  "demo": "case72",
+  "sources": [
+    "COST",
+    "BENCH"
+  ],
+  "evidence": "R11",
+  "zh": {
+    "title": "语音产业分工与服务采购",
+    "question": "换一家语音服务，哪些东西要跟着搬？",
+    "steps": [
+      "沿途核对　设备收音，模型转写，应用写入纪要。",
+      "迁移前　列出录音、术语表、时间戳和授权范围。",
+      "切换后　用同一批材料复测质量、延迟和成本。"
+    ],
+    "gist": "把迁移、复核和退出的成本一起算进去。",
+    "mechanism": "会议纪要从话筒出发，经过转写、说话人标注、摘要和企业应用。某一家供应商可能只提供其中一段。先沿一次真实任务分清各方负责什么，再看报价包含哪些步骤。",
+    "example": "假设原服务每月 1600 元，新服务每月 1200 元。迁移数据和术语表用 2400 元，重测与培训用 1200 元。每月省 400 元，要九个月收回 3600 元。若旧合同还剩半年，六个月累计仍多花 1200 元。",
+    "boundary": "算例假设质量、用量和人工复核成本不变。若新服务丢了说话人时间戳，审阅者要反复找原声，这笔人工费用可能改变结论。",
+    "application": "切换前用同一批获准材料复测改口、多人重叠、方言和断网。把版本停用通知、数据导出方式、回退与责任人写进交接记录。"
+  },
+  "en": {
+    "title": "Choosing a speech service",
+    "question": "What needs to move when you change providers?",
+    "steps": [
+      "Trace • Follow the microphone, model and meeting notes.",
+      "Prepare • List audio, terms, timing and permissions.",
+      "Retest • Use the same cases for quality, delay and cost."
+    ],
+    "gist": "Include migration, review and exit costs in the decision.",
+    "mechanism": "Meeting notes pass through capture, transcription, speaker attribution, summarization and a business application. Map who owns each step before comparing quotes.",
+    "example": "The current service costs 1,600 yuan monthly and the alternative 1,200. Moving data and terms costs 2,400. Testing and training add 1,200. Savings of 400 a month recover 3,600 in nine months. At six months the move still costs 1,200 more.",
+    "boundary": "The example holds quality and labor fixed. Losing speaker timestamps may increase review time enough to change the decision.",
+    "application": "Retest corrections, overlap, dialects and outages with the same approved cases. Document retirement notices, export formats, rollback and owners."
+  },
+  "status": "published"
+}

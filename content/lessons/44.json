@@ -1,0 +1,51 @@
+{
+  "id": "44",
+  "number": 44,
+  "unit": "T05-L4",
+  "prerequisites": [
+    "T05-L3",
+    "T11-L3"
+  ],
+  "season": 4,
+  "math": [
+    "M07"
+  ],
+  "clips": [
+    "change",
+    "hesitate"
+  ],
+  "demo": "case44",
+  "sources": [
+    "AWS"
+  ],
+  "evidence": "R01",
+  "zh": {
+    "title": "流式识别与整段转写",
+    "question": "字幕先出了字，什么时候才算写对？",
+    "steps": [
+      "先听到周三　屏幕先显示临时文字。",
+      "接着听到改周四　保留改口的原话。",
+      "通话结束　复核整句，再核对预约日期。"
+    ],
+    "gist": "首字出现、文字稳定、预约生效，是三个时刻。",
+    "mechanism": "流式识别拿到一小段声音就能先显示候选文字。整段转写可以在录音收齐后利用后文。两者都可能写错，又各自面对不同的等待要求。",
+    "example": "用一份虚构日志来读。开口后 0.6 秒出现第一个字，3.8 秒最后一次改字，4.5 秒标为定稿，6.2 秒查到订单。字幕最后一次变化比业务确认早 2.4 秒。",
+    "boundary": "“周三，不，改周四”是一次真实改口。忠实转写要保留两天，订单只填确认后的周四。时间表是演示，播放器没有接入识别服务。",
+    "application": "直播现场记录首字延迟和修改次数，会后质检再比对完整原话和最终字段。"
+  },
+  "en": {
+    "title": "Streaming and batch transcription",
+    "question": "When can a live caption be trusted?",
+    "steps": [
+      "First words • Wednesday appears as a partial result.",
+      "Correction • Keep the caller’s change to Thursday.",
+      "After the call • Review the transcript and the booking."
+    ],
+    "gist": "First text, stable text and a saved booking happen at different times.",
+    "mechanism": "Streaming can display a guess from a short prefix. Batch processing can use later context once the recording arrives. Either approach can make errors.",
+    "example": "In a simulated log the first character appears at 0.6 s, the last edit at 3.8 s, the final flag at 4.5 s and the booking check at 6.2 s. The last edit precedes confirmation by 2.4 s.",
+    "boundary": "A faithful transcript keeps Wednesday and the correction. The booking holds only Thursday. These times are illustrative.",
+    "application": "Track first text and revisions live. Review the complete utterance and saved fields after the call."
+  },
+  "status": "published"
+}

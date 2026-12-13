@@ -19,7 +19,7 @@
     "DSP"
   ],
   "evidence": "R07",
-  "status": "local",
+  "status": "published",
   "zh": {
     "title": "语音特征与向量",
     "question": "机器说两段声音很像，像在哪里？",

@@ -11,8 +11,16 @@
     "limit": "发布说明只表明产品定位，无法据此推算普通话客服电话的字错率。",
     "units": [
       "T05-L0",
+      "T02-L1",
+      "T06-L0",
+      "T06-L1",
+      "T06-L2",
+      "T06-L3",
       "T05-L4",
-      "T12-L1"
+      "T10-L4",
+      "T12-L1",
+      "T12-L3",
+      "T06-L4"
     ],
     "verified_at": "2026-12-12",
     "review_on": "2027-01-11",
@@ -22,7 +30,12 @@
       "16",
       "17",
       "23",
-      "24"
+      "24",
+      "44",
+      "45",
+      "53",
+      "55",
+      "59"
     ],
     "en": {
       "kind": "Product announcement",
@@ -48,7 +61,9 @@
     "verified_at": "2026-12-12",
     "review_on": "2027-01-11",
     "lessons": [
-      "33"
+      "33",
+      "47",
+      "70"
     ],
     "en": {
       "kind": "Vendor model card",
@@ -67,10 +82,13 @@
     "use": "给同一条录音并列两个问题，系统判断它属于哪组，系统把地址写对了没有。",
     "limit": "比赛划分与真实用户构成可能不同，不能用类别数代替可用性。",
     "units": [
+      "T10-L0",
+      "T05-L3",
       "T08-L0",
       "T08-L1",
-      "T08-L5",
-      "T11-L3"
+      "T10-L3",
+      "T11-L3",
+      "T08-L5"
     ],
     "verified_at": "2026-12-12",
     "review_on": "2027-03-12",
@@ -78,7 +96,10 @@
       "18",
       "22",
       "31",
-      "32"
+      "32",
+      "38",
+      "41",
+      "68"
     ],
     "en": {
       "kind": "Benchmark preprint",
@@ -99,14 +120,25 @@
     "limit": "这份资料描述终端分级的适用范围，未给出具体设备的语音性能排名。",
     "units": [
       "T03-L0",
-      "T03-L4",
+      "T03-L1",
+      "T03-L2",
       "T12-L0",
-      "T12-L5"
+      "T12-L2",
+      "T02-L4",
+      "T03-L4",
+      "T12-L4"
     ],
     "verified_at": "2026-12-12",
     "review_on": "2027-03-12",
     "lessons": [
-      "04"
+      "04",
+      "49",
+      "50",
+      "52",
+      "54",
+      "56",
+      "57",
+      "60"
     ],
     "en": {
       "kind": "Industry publication",
@@ -128,15 +160,16 @@
     "units": [
       "T09-L0",
       "T09-L1",
-      "T09-L3",
-      "T11-L0"
+      "T11-L0",
+      "T09-L4"
     ],
     "verified_at": "2026-12-12",
     "review_on": "2027-01-11",
     "lessons": [
       "01",
       "10",
-      "12"
+      "12",
+      "48"
     ],
     "en": {
       "kind": "Product announcement",
@@ -155,14 +188,13 @@
     "use": "画两张预约单，对照顾客改口发生在写入之前还是之后，逐一检查最终状态。",
     "limit": "论文中的模型版本、录音和任务固定，结果不能直接搬到本地客服业务。",
     "units": [
-      "T04-L5",
-      "T09-L3",
-      "T09-L5",
-      "T11-L4"
+      "T04-L5"
     ],
     "verified_at": "2026-12-12",
     "review_on": "2027-03-12",
-    "lessons": [],
+    "lessons": [
+      "64"
+    ],
     "en": {
       "kind": "Benchmark preprint",
       "claim": "Full-Duplex-Bench v3 examines disfluent speech and multi-step tool use.",
@@ -180,10 +212,13 @@
     "use": "一列听写录音，另一列给已知讲稿标出起止时刻。故意缺一行稿，说明时间戳也需要复核。",
     "limit": "这里采用仓库列出的发布日期。文字能对上时间不代表发言人身份已经核实。",
     "units": [
+      "T02-L2",
+      "T10-L1",
       "T05-L1",
-      "T05-L3",
-      "T06-L3",
-      "T08-L3"
+      "T05-L2",
+      "T02-L3",
+      "T08-L3",
+      "T10-L2"
     ],
     "verified_at": "2026-12-12",
     "review_on": "2027-03-12",
@@ -193,7 +228,8 @@
       "20",
       "21",
       "27",
-      "34"
+      "34",
+      "37"
     ],
     "en": {
       "kind": "Project repository",
@@ -213,9 +249,13 @@
     "limit": "模型首包时间只是其中一段，不能当作用户从说完到听见回答的总时间。",
     "units": [
       "T07-L0",
+      "T01-L2",
+      "T07-L1",
       "T07-L2",
+      "T07-L3",
+      "T01-L4",
       "T07-L4",
-      "T12-L1"
+      "T02-L5"
     ],
     "verified_at": "2026-12-12",
     "review_on": "2027-03-12",
@@ -226,7 +266,8 @@
       "29",
       "30",
       "35",
-      "36"
+      "36",
+      "62"
     ],
     "en": {
       "kind": "Project repository",
@@ -247,8 +288,10 @@
     "units": [
       "T01-L0",
       "T02-L0",
-      "T01-L5",
-      "T11-L4"
+      "T01-L1",
+      "T01-L3",
+      "T11-L4",
+      "T01-L5"
     ],
     "verified_at": "2026-12-12",
     "review_on": "2027-03-12",
@@ -256,7 +299,9 @@
       "02",
       "03",
       "13",
-      "26"
+      "26",
+      "46",
+      "61"
     ],
     "en": {
       "kind": "Accessibility feature",
@@ -287,12 +332,163 @@
       "06",
       "07",
       "08",
-      "09"
+      "09",
+      "58"
     ],
     "en": {
       "kind": "API documentation",
       "claim": "For supported sessions the guide distinguishes silence-based and semantic turn detection.",
       "limit": "The page has no fixed publication date. Our timer values are teaching assumptions."
     }
+  },
+  "R11": {
+    "id": "R11",
+    "date": "2026-12-02",
+    "title": "AudioAgentBench · Liu et al.",
+    "kind": "研究预印本",
+    "reference": "AudioAgentBench · Liu et al.",
+    "url": "https://arxiv.org/abs/2612.04598",
+    "claim": "AudioAgentBench 用六类多轮任务、221 轮预录声音，比对每一轮操作和对话状态，并提供相同内容的真人与合成版本。",
+    "limit": "固定录音便于复现，无法覆盖真实顾客临时改变主意的所有情况。",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-03-13",
+    "en": {
+      "kind": "Preprint",
+      "claim": "AudioAgentBench uses 221 prerecorded turns across six tasks, including matched human and synthetic variants, to check actions and state.",
+      "limit": "Fixed recordings cannot cover every spontaneous change of mind."
+    },
+    "lessons": [
+      "40",
+      "42",
+      "43",
+      "69",
+      "72"
+    ],
+    "units": [
+      "T11-L2",
+      "T09-L2",
+      "T09-L3",
+      "T09-L5",
+      "T12-L5"
+    ]
+  },
+  "R12": {
+    "id": "R12",
+    "date": "2026-06-11",
+    "title": "Balancing ASR and diarization in end-to-end LLMs",
+    "kind": "研究预印本",
+    "reference": "Balancing ASR and diarization in end-to-end LLMs",
+    "url": "https://arxiv.org/abs/2606.13095",
+    "claim": "研究考察了在多人真实录音标注有限时，怎样让模型同时学习转写和说话人区分。",
+    "limit": "分配说话人标签与核实个人身份是两项不同的任务。",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-03-13",
+    "en": {
+      "kind": "Preprint",
+      "claim": "The study investigates joint transcription and speaker attribution with limited real multi-talker training data.",
+      "limit": "Speaker labels alone cannot verify identities."
+    },
+    "lessons": [
+      "66"
+    ],
+    "units": [
+      "T06-L5"
+    ]
+  },
+  "R13": {
+    "id": "R13",
+    "date": "2025-01-20",
+    "title": "Whisper · Non-speech hallucinations",
+    "kind": "研究论文",
+    "reference": "Whisper · Non-speech hallucinations",
+    "url": "https://arxiv.org/abs/2501.11378",
+    "claim": "这项研究考察了向 Whisper 输入非语音音频时，哪些情况下会产生没有语音依据的文字。",
+    "limit": "论文针对特定模型和测试条件，不能把一个错误比例套用到所有录音。",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-03-13",
+    "en": {
+      "kind": "Research paper",
+      "claim": "Researchers studied unsupported Whisper transcripts on non-speech audio.",
+      "limit": "Results depend on the model and test set."
+    },
+    "lessons": [
+      "65"
+    ],
+    "units": [
+      "T05-L5"
+    ]
+  },
+  "R14": {
+    "id": "R14",
+    "date": null,
+    "title": "Microsoft · DNS Challenge",
+    "kind": "公开评测",
+    "reference": "Microsoft · DNS Challenge",
+    "url": "https://github.com/microsoft/DNS-Challenge",
+    "claim": "深度降噪挑战公开了语音、噪声与评测材料，用于考察降噪后的通话质量。",
+    "limit": "听感分数不能直接换算成报数正确率。",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-01-12",
+    "en": {
+      "kind": "Evaluation project",
+      "claim": "The DNS Challenge provides materials for training and evaluating noise suppression.",
+      "limit": "A listening score does not establish number accuracy."
+    },
+    "lessons": [
+      "51",
+      "63"
+    ],
+    "units": [
+      "T03-L3",
+      "T03-L5"
+    ]
+  },
+  "R15": {
+    "id": "R15",
+    "date": null,
+    "title": "Microsoft Learn · Personal voice",
+    "kind": "服务文档",
+    "reference": "Microsoft Learn · Personal voice",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/personal-voice-create-consent",
+    "claim": "以微软个人声音服务为例，文档要求由声音提供者录制一段知情同意声明。",
+    "limit": "这是指定服务的流程，项目还需单独核对拟使用的场景。",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-01-12",
+    "en": {
+      "kind": "Service documentation",
+      "claim": "Microsoft documents a recorded consent statement from the voice provider for its personal voice service.",
+      "limit": "This is a product workflow. Review the intended use separately."
+    },
+    "lessons": [
+      "67"
+    ],
+    "units": [
+      "T07-L5"
+    ]
+  },
+  "R16": {
+    "id": "R16",
+    "date": null,
+    "title": "C2PA · Content Credentials",
+    "kind": "技术规范",
+    "reference": "C2PA · Content Credentials",
+    "url": "https://c2pa.org/specifications/specifications/2.2/explainer/Explainer.html",
+    "claim": "内容凭证可以把签过名的来源和处理声明同媒体文件联系起来。",
+    "limit": "凭证只覆盖已有的声明，仍需另外核对内容和授权。",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-01-12",
+    "en": {
+      "kind": "Specification",
+      "claim": "Content Credentials bind signed assertions about provenance or edits to media.",
+      "limit": "A signed history covers its assertions. Check claims and usage rights separately."
+    },
+    "lessons": [
+      "39",
+      "71"
+    ],
+    "units": [
+      "T11-L1",
+      "T11-L5"
+    ]
   }
 }

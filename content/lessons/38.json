@@ -1,0 +1,50 @@
+{
+  "id": "38",
+  "number": 38,
+  "unit": "T10-L3",
+  "prerequisites": [
+    "T10-L2"
+  ],
+  "season": 4,
+  "math": [
+    "M08"
+  ],
+  "clips": [
+    "change",
+    "hesitate"
+  ],
+  "demo": "case38",
+  "sources": [
+    "SPLIT"
+  ],
+  "evidence": "R03",
+  "zh": {
+    "title": "训练集与测试集划分",
+    "question": "测试录音里，怎么有训练时的老熟人？",
+    "steps": [
+      "按片段分　同一次通话可能出现在两边。",
+      "按通话分　同一个人还可能再次来电。",
+      "按人分　把同一个人的通话放在一起。"
+    ],
+    "gist": "要看模型能否听懂陌生人，先把测试者单独留出。",
+    "mechanism": "一通电话切成三段，仍然带着同一副嗓音、话筒和房间的痕迹。若测试片段和训练片段来自同一通电话，分数就很难回答新顾客打进来会怎样。",
+    "example": "设甲、乙、丙各来电两次，每次切成三段。把每通电话末段留作测试，得到 12 段训练、6 段测试，三个人都出现在两边。若将丙的两通电话全部留作测试，数量不变，测试时却要面对新声音。",
+    "boundary": "只有一位新说话人，分数容易被个人习惯左右。这里的六通电话是划分示意，播放器里是同一句改约的两个剪辑版本。",
+    "application": "设备升级前后也可以按时间留出测试集，专门看换设备带来的变化。"
+  },
+  "en": {
+    "title": "Splitting speech data",
+    "question": "Has the model heard this caller before?",
+    "steps": [
+      "By clip • Parts of one call can land on both sides.",
+      "By call • The same caller may call again.",
+      "By speaker • Keep each caller on one side."
+    ],
+    "gist": "To test unfamiliar voices, reserve speakers the model has never heard.",
+    "mechanism": "Two pieces of a call share the voice, channel and room. A test containing fragments from familiar calls may tell little about a new customer.",
+    "example": "Three callers make two calls each. Split each call into three clips. Holding out every last clip gives 12 training and 6 test clips, with all three callers in both. Reserve both calls by C instead. Counts stay fixed, and C is new.",
+    "boundary": "One held-out caller is a fragile test. The six calls are illustrative. The player compares two edits of one request.",
+    "application": "A chronological split can also reveal what happens after a device change."
+  },
+  "status": "published"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "62",
+  "number": 62,
+  "unit": "T02-L5",
+  "prerequisites": [
+    "T02-L4",
+    "T10-L2"
+  ],
+  "season": 6,
+  "math": [
+    "M05"
+  ],
+  "clips": [
+    "dry",
+    "rounded"
+  ],
+  "demo": "case62",
+  "sources": [
+    "CODEC"
+  ],
+  "evidence": "R08",
+  "zh": {
+    "title": "神经音频编码与语音单元",
+    "question": "声音变成了一串编号，还剩下什么？",
+    "steps": [
+      "编码　把连续声音变成一帧帧特征。",
+      "量化　从码本里选相近的条目，记下编号。",
+      "解码　查出对应的向量，重建声音。"
+    ],
+    "gist": "声音像不像、话有没有听对，要分开评。",
+    "mechanism": "神经编码器先把连续声音压成一串特征。量化器把每个向量换成码本条目的编号。有的系统再用下一本码本描述上一次没表示好的部分。接收端查表，组合向量，再用解码器还原声音。",
+    "example": "假设每秒 50 帧，每帧使用 8 个码本，每本有 1024 项，固定长度的一个编号需 10 比特。仅编号就占每秒 4000 比特。减少码本数能省数据，哪些细节会丢，还得听和测。",
+    "boundary": "播放器把波形振幅直接取到最接近的十六分之一，示范“就近取值”。神经编码器通常量化特征向量，不能把试听结果当作神经模型效果。",
+    "application": "看语音单元报告时，把声音还原质量、内容保留和实际传输码率分别列出来。"
+  },
+  "en": {
+    "title": "Neural audio codecs",
+    "question": "What survives when audio becomes codes?",
+    "steps": [
+      "Encode • Turn audio into feature frames.",
+      "Quantize • Select entries from a codebook and store their indices.",
+      "Decode • Look up the vectors to reconstruct sound."
+    ],
+    "gist": "Judge sound quality and word accuracy separately.",
+    "mechanism": "A neural encoder produces feature frames. A quantizer chooses codebook entries. Additional codebooks can describe residual error. The decoder reconstructs sound from the selected vectors.",
+    "example": "With 50 frames per second and eight codebooks of 1,024 entries each, fixed-length indices need ten bits each. That is 4,000 bits per second before overhead.",
+    "boundary": "The player rounds waveform amplitude to the nearest sixteenth. It illustrates nearest-value selection. A neural codec works on learned features.",
+    "application": "Compare reconstruction quality, retained words and actual transport rate separately."
+  },
+  "status": "published"
+}

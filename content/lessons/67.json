@@ -1,0 +1,50 @@
+{
+  "id": "67",
+  "number": 67,
+  "unit": "T07-L5",
+  "prerequisites": [
+    "T07-L4",
+    "T11-L4"
+  ],
+  "season": 6,
+  "math": [],
+  "clips": [
+    "code",
+    "codeen"
+  ],
+  "demo": "case67",
+  "sources": [
+    "VOICE",
+    "PRIV"
+  ],
+  "evidence": "R15",
+  "zh": {
+    "title": "生成式配音与声音授权",
+    "question": "声音听着像本人，就能用来做广告吗？",
+    "steps": [
+      "来源　分清设计音色和真人提供的素材。",
+      "范围　核对用途、渠道和使用期限。",
+      "变更　记录停用要求，追踪已经分发的版本。"
+    ],
+    "gist": "像不像、说得对不对、能不能用，逐项核对。",
+    "mechanism": "生成一段导览，可以选用设计好的音色，也可以由讲解员为个人声音项目提供材料。录音来源、合成台词和最终传播用途各有自己的记录，一项通过不能替其他项作答。",
+    "example": "虚构讲解员只同意在本季度展览的馆内设备上播出中英文导览。听样片时，展柜编号读对了，声音也像本人。市场部提出剪成户外广告，渠道和用途都变了，先暂停导出，重新核对约定。",
+    "boundary": "这是一份教学约定。页面配音来自通用合成声音，无真人模仿。不同项目的许可内容、期限和撤回方式要看实际材料。",
+    "application": "给每个发布版本留下素材编号、确认记录、分发地点和停用联系人。撤回时区分新制作、线上文件和已下载副本。"
+  },
+  "en": {
+    "title": "Permission for a generated voice",
+    "question": "Does a familiar voice come with permission?",
+    "steps": [
+      "Origin • Distinguish designed voices from personal recordings.",
+      "Scope • Check purpose, channels and term.",
+      "Changes • Track withdrawals and distributed versions."
+    ],
+    "gist": "Check likeness, script accuracy and permission separately.",
+    "mechanism": "A museum might choose a designed voice or work with a guide who supplies recordings. Source, script and distribution purpose each need their own record.",
+    "example": "Suppose a guide agrees to this quarter’s bilingual exhibit on in-gallery devices. The sample sounds familiar and the case number is right. A proposed outdoor advertisement changes both purpose and channel. Pause export and review the agreement.",
+    "boundary": "The scenario is fictional. These clips use generic synthesis. Check the actual terms, duration and withdrawal process.",
+    "application": "Track source IDs, approvals, distribution locations and a contact for stopping use."
+  },
+  "status": "published"
+}

@@ -18,7 +18,7 @@
     "ELE"
   ],
   "evidence": "R01",
-  "status": "local",
+  "status": "published",
   "zh": {
     "title": "采样率、位深与声道",
     "question": "十秒录音占多少空间？",

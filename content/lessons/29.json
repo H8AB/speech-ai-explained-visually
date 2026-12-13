@@ -20,7 +20,7 @@
     "GAN"
   ],
   "evidence": "R08",
-  "status": "local",
+  "status": "published",
   "zh": {
     "title": "神经语音合成与声码器",
     "question": "“请往左走”怎样变成声音？",

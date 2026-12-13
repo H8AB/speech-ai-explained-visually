@@ -1,0 +1,50 @@
+{
+  "id": "53",
+  "number": 53,
+  "unit": "T12-L1",
+  "prerequisites": [
+    "T12-L0"
+  ],
+  "season": 5,
+  "math": [
+    "M07"
+  ],
+  "clips": [
+    "meet",
+    "over"
+  ],
+  "demo": "case53",
+  "sources": [
+    "AWS"
+  ],
+  "evidence": "R01",
+  "zh": {
+    "title": "语音服务的延迟与吞吐量",
+    "question": "第一行字幕出得快，整场就能早点做完吗？",
+    "steps": [
+      "排队　任务先等到空闲的处理位置。",
+      "延迟　从请求发出，计到首个结果返回。",
+      "吞吐量　固定一段时间，统计处理完多少录音。"
+    ],
+    "gist": "现场看观众等多久，会后还要看积压清得多快。",
+    "mechanism": "延迟从一个明确的起点量到一个结果，例如从接收请求到首字可见。吞吐量则把一段墙上时钟走过的时间当分母，数这期间处理完多少录音。",
+    "example": "两段各十分钟的录音同时到达，一个处理位置每段用两分钟，开工后五秒出首字。第二段等两分钟才开工，首字要等 125 秒。四分钟共完成二十分钟音频，处理速度为五倍实时。",
+    "boundary": "换成两个独立位置，理想情况下两分钟能做完。若两者共用同一台忙碌的设备，吞吐量未必翻倍。",
+    "application": "线上还应记录慢请求的分布。把一百次延迟从小到大排好，用最近秩法看第 95 个值。"
+  },
+  "en": {
+    "title": "Latency and throughput",
+    "question": "Do fast first words mean an early finish?",
+    "steps": [
+      "Queue • A recording waits for a free worker.",
+      "Latency • Time the wait for the first result.",
+      "Throughput • Count audio completed over a fixed period."
+    ],
+    "gist": "Live viewers notice delay. A backlog also depends on throughput.",
+    "mechanism": "Latency needs endpoints, such as receipt and first visible word. Throughput counts finished audio over elapsed wall time.",
+    "example": "Two ten-minute files arrive together. One worker takes two minutes per file and emits text five seconds after starting. File two waits 125 seconds for text. Twenty minutes of audio finish in four minutes, five times real time.",
+    "boundary": "Two independent workers could finish in two minutes. Shared hardware can erase that gain.",
+    "application": "Sort 100 delays and inspect the 95th value under the nearest-rank convention."
+  },
+  "status": "published"
+}

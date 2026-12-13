@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Two desktop microphones picking up an off-center speaker, align two small wave strips, then show a tabletop loudspeaker with a separate reference wire. No numbers.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«麦克风阵列与回声消除»
+«会议室里，自己的声音怎么又回来了？»
+«话筒阵列　同一句话到达两支话筒有先后。»
+«对齐相加　让目标方向的声音更突出。»
+«消回声　用扬声器的播放信号估计回声，再减去。»
+«阵列利用到达时间差，消回声还要用到播放参考。»
+No text cropping. No gibberish. Any waveforms are schematic. 

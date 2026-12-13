@@ -1,0 +1,54 @@
+{
+  "id": "56",
+  "number": 56,
+  "unit": "T02-L4",
+  "prerequisites": [
+    "T02-L3",
+    "T12-L1"
+  ],
+  "season": 5,
+  "math": [
+    "M01"
+  ],
+  "clips": [
+    "dry",
+    "rounded"
+  ],
+  "demo": "case56",
+  "sources": [
+    "OPUS",
+    "RTP",
+    "IP",
+    "UDP"
+  ],
+  "evidence": "R04",
+  "zh": {
+    "title": "音频编码与传输带宽",
+    "question": "标着每秒两万四千比特，网络就够用了吗？",
+    "steps": [
+      "原声　采样率和位深决定原始数据量。",
+      "压缩　编码器用更少的比特表示声音。",
+      "封包　每包还要附上送达所需的信息。"
+    ],
+    "gist": "估算带宽时，记得把包头也算进去。",
+    "mechanism": "未压缩的单声道录音每秒取 16000 个样本，每个样本用 16 比特，数据率是每秒 256 千比特。语音编码器可以利用相邻样本的规律和听觉特点，减少传输的数据量。",
+    "example": "假设压缩音频固定为每秒 24 千比特，每包 20 毫秒。一秒 50 包，每包音频 60 字节。若每包另有 40 字节头部，合计每秒 5000 字节，也就是 40 千比特。",
+    "boundary": "这里按最小的 IPv4、UDP 和 RTP 头部相加。扩展、加密、重传和链路开销另计。试听的是同一份原声和粗量化示意，未运行 24 千比特编码器。",
+    "application": "改变每包时长，比较包头占比。包越长，打包等待通常也越久，一次丢失牵涉的声音越多。"
+  },
+  "en": {
+    "title": "Audio coding and bandwidth",
+    "question": "Is 24 kilobits per second enough for the network?",
+    "steps": [
+      "Raw signal • Sample rate and bit depth set the mono data rate.",
+      "Codec • Represent the sound with fewer bits.",
+      "Packets • Each payload travels with a header."
+    ],
+    "gist": "Budget for packet headers as well as audio.",
+    "mechanism": "Raw mono audio at 16,000 samples per second and 16 bits per sample needs 256 kb/s. A codec can exploit redundancy and hearing characteristics.",
+    "example": "At 24 kb/s and 20 ms per packet, audio contributes 60 bytes. Add 40 header bytes and send 50 packets per second. That gives 5,000 bytes per second, or 40 kb/s.",
+    "boundary": "This assumes minimal IPv4, UDP and RTP headers. Extensions, protection and link costs are extra. The listening demo is coarse quantization, independent of that bitrate.",
+    "application": "Longer packets spread the header cost but add collection time and expose more sound to one loss."
+  },
+  "status": "published"
+}

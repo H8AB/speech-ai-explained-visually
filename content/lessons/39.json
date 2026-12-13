@@ -1,0 +1,48 @@
+{
+  "id": "39",
+  "number": 39,
+  "unit": "T11-L1",
+  "prerequisites": [
+    "T11-L0"
+  ],
+  "season": 4,
+  "math": [],
+  "clips": [
+    "order",
+    "receipt"
+  ],
+  "demo": "case39",
+  "sources": [
+    "PRIV"
+  ],
+  "evidence": "R16",
+  "zh": {
+    "title": "语音数据的用途与授权",
+    "question": "同意办理改约，录音就能拿去训练吗？",
+    "steps": [
+      "办事　只取改约所需的日期和预约号。",
+      "留存　分开记录谁能看录音、文字和摘要。",
+      "再利用　用于训练前，单独核对用途与授权。"
+    ],
+    "gist": "每换一种用途，都要重新核对使用范围。",
+    "mechanism": "办一笔改约，系统可以只留下预约号、新日期和处理结果。原始声音、逐字稿、用于比较声音的向量和摘要各有不同用途。把它们分开登记，才知道哪些资料还在、谁能调取。",
+    "example": "假设顾客选择只办理改约。客服把确认后的日期写进订单，临时录音办理结束即清除，质检和训练库都不接收副本。若另有质检选项，清单再列出可听的人员、保留期限和删除办法。",
+    "boundary": "这是一种示例设计。删掉姓名后，声音和地址仍可能让人认出说话者。实际处理条件要结合所在地、约定和项目要求核对。",
+    "application": "把一次“删除录音”请求追到备份、派生资料和外部服务，逐项说明能处理到哪里。"
+  },
+  "en": {
+    "title": "Permission to use speech data",
+    "question": "Can a service call be reused for training?",
+    "steps": [
+      "Service • Collect the booking number and date.",
+      "Storage • Set access for audio, text and summaries.",
+      "Reuse • Check the scope of permission before training."
+    ],
+    "gist": "Check permissions again when the purpose changes.",
+    "mechanism": "Recordings, transcripts, speaker vectors and summaries can travel to different places. A purpose and access record for each item makes those paths visible.",
+    "example": "In a service-only example, staff save the booking ID and confirmed date. Temporary audio is cleared at completion. No copy enters training or quality review. A separate review option would name reviewers and retention periods.",
+    "boundary": "This is a design example. A name-free recording may still identify someone through voice or context. Check applicable terms for the actual deployment.",
+    "application": "Trace deletion requests through backups, derived records and outside services."
+  },
+  "status": "published"
+}

@@ -19,7 +19,7 @@
     "DSP"
   ],
   "evidence": "R07",
-  "status": "local",
+  "status": "published",
   "zh": {
     "title": "语音分帧与特征提取",
     "question": "一秒录音为什么只有 98 个完整帧？",

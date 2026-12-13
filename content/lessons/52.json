@@ -1,0 +1,46 @@
+{
+  "id": "52",
+  "number": 52,
+  "unit": "T12-L0",
+  "prerequisites": [],
+  "season": 5,
+  "math": [],
+  "clips": [
+    "dry",
+    "meet"
+  ],
+  "demo": "case52",
+  "sources": [
+    "BOOK"
+  ],
+  "evidence": "R04",
+  "zh": {
+    "title": "本地语音与云端服务",
+    "question": "断网以后，会议记录还能做哪几步？",
+    "steps": [
+      "录音　在设备上保存声音。",
+      "字幕　装好本地模型，断网也能转写。",
+      "同步　等网络恢复，再核对云端记录。"
+    ],
+    "gist": "把任务一项项拆开，才能说清断网的影响。",
+    "mechanism": "会议应用看起来只有一个录音键，背后可能有三个不同去处。话筒把声音写到本机，转写模型可以在本机或服务器，团队共享的纪要还要交给协作系统。",
+    "example": "假设电脑已安装离线转写模型。断网后录音仍在增长，字幕还能生成，分享栏显示“等待同步”。恢复连接后，按会议编号查到服务器副本和最后一条字幕，再把状态改成“已同步”。",
+    "boundary": "如果应用要在线验证、下载语言包，或只提供云端识别，断网结果会不同。断网测试前先把设备离线启动一次。",
+    "application": "采购时让每一项功能都标明运行地点、依赖和故障时给用户的反馈。"
+  },
+  "en": {
+    "title": "Local and cloud speech services",
+    "question": "What keeps working when the network drops?",
+    "steps": [
+      "Record • Save audio on the device.",
+      "Caption • An installed local model can work offline.",
+      "Sync • Check the server copy after reconnecting."
+    ],
+    "gist": "Check each step separately to understand an outage.",
+    "mechanism": "Audio capture, speech recognition and shared notes can run in three different places. A single record button hides those boundaries.",
+    "example": "Assume a local language model is installed. Offline, audio and captions continue. Sharing waits. On reconnection the app checks the server copy and last caption under the meeting ID before reporting sync.",
+    "boundary": "An online sign-in or missing language pack changes the result. Try a cold start offline.",
+    "application": "List the location, dependencies and failure message for each feature in a purchasing review."
+  },
+  "status": "published"
+}

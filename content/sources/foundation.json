@@ -88,5 +88,155 @@
     "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-P.800-199608-I%21%21PDF-E&lang=f&type=items",
     "verified_at": "2026-12-12",
     "review_on": "2027-12-12"
+  },
+  "WAV": {
+    "name": "Baevski et al. · wav2vec 2.0",
+    "url": "https://arxiv.org/abs/2006.11477",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "SPLIT": {
+    "name": "Google · Dividing the original dataset",
+    "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "PRIV": {
+    "name": "W3C · Privacy Principles",
+    "url": "https://www.w3.org/TR/privacy-principles/",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "BENCH": {
+    "name": "Liu et al. · AudioAgentBench",
+    "url": "https://arxiv.org/abs/2612.04598",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "RETRY": {
+    "name": "AWS · Idempotency in API requests",
+    "url": "https://docs.aws.amazon.com/ec2/latest/devguide/ec2-api-idempotency.html",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-01-12"
+  },
+  "ADAPT": {
+    "name": "Google Cloud · Speech recognition adaptation",
+    "url": "https://docs.cloud.google.com/speech-to-text/docs/adaptation-model",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-01-12"
+  },
+  "ACCESS": {
+    "name": "W3C · Understanding timing adjustable",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "WAIT": {
+    "name": "Ma et al. · STACL and wait-k",
+    "url": "https://arxiv.org/abs/1810.08398",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "ARRAY": {
+    "name": "TorchAudio · MVDR beamforming",
+    "url": "https://docs.pytorch.org/audio/main/tutorials/mvdr_tutorial.html",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "AEC": {
+    "name": "Microsoft · Acoustic Echo Cancellation Challenge",
+    "url": "https://github.com/microsoft/AEC-Challenge",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "DNS": {
+    "name": "Microsoft · Deep Noise Suppression Challenge",
+    "url": "https://github.com/microsoft/DNS-Challenge",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "RTP": {
+    "name": "IETF · RTP, RFC 3550",
+    "url": "https://www.rfc-editor.org/rfc/rfc3550",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "OPUS": {
+    "name": "IETF · Opus, RFC 6716",
+    "url": "https://www.rfc-editor.org/rfc/rfc6716",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "IP": {
+    "name": "IETF · IPv4, RFC 791",
+    "url": "https://www.rfc-editor.org/rfc/rfc791",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "UDP": {
+    "name": "IETF · UDP, RFC 768",
+    "url": "https://www.rfc-editor.org/rfc/rfc768",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "COST": {
+    "name": "Google Cloud · Speech-to-Text pricing structure",
+    "url": "https://cloud.google.com/speech-to-text/pricing",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-01-12"
+  },
+  "DER": {
+    "name": "pyannote.metrics · Diarization metrics and collars",
+    "url": "https://pyannote.github.io/pyannote-metrics/reference.html",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "EMOTE": {
+    "name": "Truong et al. · Felt versus perceived emotion",
+    "url": "https://www.isca-archive.org/interspeech_2009/truong09_interspeech.html",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "CODEC": {
+    "name": "Défossez et al. · High Fidelity Neural Audio Compression",
+    "url": "https://arxiv.org/abs/2210.13438",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "HALL": {
+    "name": "Investigation of Whisper ASR Hallucinations Induced by Non-Speech Audio",
+    "url": "https://arxiv.org/abs/2501.11378",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "JOINT": {
+    "name": "Streaming Speaker-Attributed ASR with Token-Level Speaker Embeddings",
+    "url": "https://arxiv.org/abs/2203.16685",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "VOICE": {
+    "name": "Microsoft Learn · Consent for personal voice",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/personal-voice-create-consent",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-01-12"
+  },
+  "AUDIO": {
+    "name": "AudioPaLM · A Large Language Model That Can Speak and Listen",
+    "url": "https://arxiv.org/abs/2306.12925",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "C2PA": {
+    "name": "Content Credentials · Explainer 2.2",
+    "url": "https://c2pa.org/specifications/specifications/2.2/explainer/Explainer.html",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
+  },
+  "SPOOF": {
+    "name": "ASVspoof 2021 · Speech deepfake evaluation",
+    "url": "https://www.asvspoof.org/index2021.html",
+    "verified_at": "2026-12-13",
+    "review_on": "2027-12-13"
   }
 }

@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Start with clear speaker, then distant one, finally empty meeting room with air conditioner and a surprised caption editor. No imaginary quotes.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«大模型语音识别与内容臆造»
+«明明是空调声，字幕怎么多了一句话？»
+«清晰语音　对照原话检查错字。»
+«微弱语音　仔细回听有没有漏掉的词。»
+«只有底噪　记录凭空多出的文字。»
+«对于没有人说话的片段，单独统计误出字的次数。»
+No text cropping. No gibberish. Any waveforms are schematic. 

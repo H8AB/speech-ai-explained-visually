@@ -1,0 +1,53 @@
+{
+  "id": "69",
+  "number": 69,
+  "unit": "T09-L5",
+  "prerequisites": [
+    "T09-L4",
+    "T04-L5"
+  ],
+  "season": 6,
+  "math": [
+    "M08"
+  ],
+  "clips": [
+    "change",
+    "barge",
+    "agent"
+  ],
+  "demo": "case69",
+  "sources": [
+    "BENCH",
+    "RETRY"
+  ],
+  "evidence": "R11",
+  "zh": {
+    "title": "实时语音智能体的可靠性",
+    "question": "用户中途改口，最后该查哪张单？",
+    "steps": [
+      "提交前　先改草稿，再确认日期。",
+      "提交后　查清旧单，按规则办理变更。",
+      "结束前　核对最后有效的要求和现存记录。"
+    ],
+    "gist": "把改口时刻和写入时刻放在一起看。",
+    "mechanism": "一次来电可能触发查询、占位、写入和取消多个动作。判断语音智能体是否可靠，要把每次用户改口放到实际操作的时间轴上，核对每一步采用了哪个版本的要求。",
+    "example": "“周三”还在草稿里就听到“改周四”，可以更新草稿后确认。若周三已写入，先查旧单，再按服务规则变更。假如周四也订成了，周三却没取消，虽然最后一次调用成功，这项任务仍失败。",
+    "boundary": "若用户只问“周四有空吗”，查询不能自动当成确认改约。听不到明确答复时保持待确认，并说明原预约的状态。",
+    "application": "设计回归测试时把改口放在请求前、写入后和回执丢失时，记录是否出现旧单残留、重复预订或错误承诺。"
+  },
+  "en": {
+    "title": "Reliable voice agents",
+    "question": "What if the caller changes course mid-request?",
+    "steps": [
+      "Before submission • Correct the draft and confirm.",
+      "After submission • Check the saved entry before amending it.",
+      "Before hanging up • Verify the last confirmed request."
+    ],
+    "gist": "Compare the time of the correction with the time of the write.",
+    "mechanism": "A call can trigger lookup, hold, update and cancellation. Place each correction relative to the actual operations and check which intent each used.",
+    "example": "Before a write, replace Wednesday in the draft. After a write, inspect the booking before changing it. If Thursday succeeds while Wednesday remains active, the final call succeeded but the task failed.",
+    "boundary": "“Is Thursday free?” can be a question. Keep an unconfirmed change pending and explain the existing booking.",
+    "application": "Test corrections before submission, after persistence and during a missing reply. Count duplicates and stale bookings."
+  },
+  "status": "published"
+}

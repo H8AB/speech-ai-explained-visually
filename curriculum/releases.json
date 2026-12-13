@@ -1,7 +1,7 @@
 {
-  "version": "0.3.0",
-  "date": "2026-12-12",
-  "status": "local",
+  "version": "0.6.0",
+  "date": "2026-12-13",
+  "status": "published",
   "seasons": [
     {
       "id": 1,
@@ -59,6 +59,63 @@
         "35",
         "36"
       ]
+    },
+    {
+      "id": 4,
+      "zh": "语音模型与客服改约",
+      "en": "Speech models and booking changes",
+      "lessons": [
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48"
+      ]
+    },
+    {
+      "id": 5,
+      "zh": "收音、部署与服务成本",
+      "en": "Capture, deployment and service costs",
+      "lessons": [
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60"
+      ]
+    },
+    {
+      "id": 6,
+      "zh": "语音 AI 的研究与产业应用",
+      "en": "Speech AI research and industry",
+      "lessons": [
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72"
+      ]
     }
   ],
   "units": [
@@ -67,7 +124,7 @@
       "title": "语音助手的工作过程",
       "sequence": 1,
       "lesson": "01",
-      "status": "local",
+      "status": "published",
       "prerequisites": []
     },
     {
@@ -75,7 +132,7 @@
       "title": "人声的高低与强弱",
       "sequence": 2,
       "lesson": "02",
-      "status": "local",
+      "status": "published",
       "prerequisites": []
     },
     {
@@ -83,7 +140,7 @@
       "title": "数字录音与波形",
       "sequence": 3,
       "lesson": "03",
-      "status": "local",
+      "status": "published",
       "prerequisites": []
     },
     {
@@ -91,7 +148,7 @@
       "title": "背景噪声与混响",
       "sequence": 4,
       "lesson": "04",
-      "status": "local",
+      "status": "published",
       "prerequisites": []
     },
     {
@@ -99,7 +156,7 @@
       "title": "实时字幕与转写结果",
       "sequence": 5,
       "lesson": "05",
-      "status": "local",
+      "status": "published",
       "prerequisites": []
     },
     {
@@ -107,7 +164,7 @@
       "title": "语音对话中的停顿与断句",
       "sequence": 6,
       "lesson": "06",
-      "status": "local",
+      "status": "published",
       "prerequisites": []
     },
     {
@@ -115,7 +172,7 @@
       "title": "语音活动检测与唤醒词",
       "sequence": 7,
       "lesson": "07",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T04-L0",
         "T02-L0"
@@ -126,7 +183,7 @@
       "title": "语音端点检测",
       "sequence": 8,
       "lesson": "08",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T04-L1"
       ]
@@ -136,7 +193,7 @@
       "title": "断句等待时间的计算",
       "sequence": 9,
       "lesson": "09",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T04-L2"
       ]
@@ -146,7 +203,7 @@
       "title": "语音指令中的时间与任务",
       "sequence": 10,
       "lesson": "10",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T09-L0",
         "T04-L3",
@@ -158,7 +215,7 @@
       "title": "文字转语音与数字读法",
       "sequence": 11,
       "lesson": "11",
-      "status": "local",
+      "status": "published",
       "prerequisites": []
     },
     {
@@ -166,7 +223,7 @@
       "title": "语音识别错误与任务结果",
       "sequence": 12,
       "lesson": "12",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T09-L1"
       ]
@@ -176,7 +233,7 @@
       "title": "基频、音色与声调",
       "sequence": 13,
       "lesson": "13",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T01-L0"
       ]
@@ -186,7 +243,7 @@
       "title": "采样率、位深与声道",
       "sequence": 14,
       "lesson": "14",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T02-L0"
       ]
@@ -196,7 +253,7 @@
       "title": "短时频谱与声谱图",
       "sequence": 15,
       "lesson": "15",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T02-L1"
       ]
@@ -206,7 +263,7 @@
       "title": "会议录音中的说话人",
       "sequence": 16,
       "lesson": "16",
-      "status": "local",
+      "status": "published",
       "prerequisites": []
     },
     {
@@ -214,7 +271,7 @@
       "title": "说话人标签与身份核验",
       "sequence": 17,
       "lesson": "17",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T06-L0"
       ]
@@ -224,7 +281,7 @@
       "title": "语音模型的训练样本",
       "sequence": 18,
       "lesson": "18",
-      "status": "local",
+      "status": "published",
       "prerequisites": []
     },
     {
@@ -232,7 +289,7 @@
       "title": "语音特征与向量",
       "sequence": 19,
       "lesson": "19",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T10-L0",
         "T02-L2"
@@ -243,7 +300,7 @@
       "title": "语音识别的输入与输出",
       "sequence": 20,
       "lesson": "20",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T05-L0",
         "T02-L2"
@@ -254,7 +311,7 @@
       "title": "语音识别中的对齐与解码",
       "sequence": 21,
       "lesson": "21",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T05-L1",
         "T10-L1"
@@ -265,7 +322,7 @@
       "title": "中文转写的字错率",
       "sequence": 22,
       "lesson": "22",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T05-L2"
       ]
@@ -275,7 +332,7 @@
       "title": "说话人特征与聚类",
       "sequence": 23,
       "lesson": "23",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T06-L1",
         "T10-L1"
@@ -286,7 +343,7 @@
       "title": "重叠语音与会议纪要",
       "sequence": 24,
       "lesson": "24",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T06-L2",
         "T05-L3"
@@ -297,7 +354,7 @@
       "title": "元音的产生与共振峰",
       "sequence": 25,
       "lesson": "25",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T01-L1",
         "T02-L2"
@@ -308,7 +365,7 @@
       "title": "语调与句子重音",
       "sequence": 26,
       "lesson": "26",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T01-L2"
       ]
@@ -318,7 +375,7 @@
       "title": "语音分帧与特征提取",
       "sequence": 27,
       "lesson": "27",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T02-L2"
       ]
@@ -328,7 +385,7 @@
       "title": "多音字与语音韵律",
       "sequence": 28,
       "lesson": "28",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T07-L0",
         "T01-L1"
@@ -339,7 +396,7 @@
       "title": "神经语音合成与声码器",
       "sequence": 29,
       "lesson": "29",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T07-L1",
         "T02-L2",
@@ -351,7 +408,7 @@
       "title": "展馆导览的配音过程",
       "sequence": 30,
       "lesson": "30",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T07-L2"
       ]
@@ -361,7 +418,7 @@
       "title": "口音、方言与语言切换",
       "sequence": 31,
       "lesson": "31",
-      "status": "local",
+      "status": "published",
       "prerequisites": []
     },
     {
@@ -369,7 +426,7 @@
       "title": "语种识别与多语言转写",
       "sequence": 32,
       "lesson": "32",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T08-L0",
         "T05-L1"
@@ -380,7 +437,7 @@
       "title": "语音翻译的两种路径",
       "sequence": 33,
       "lesson": "33",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T08-L1",
         "T07-L2"
@@ -391,7 +448,7 @@
       "title": "双语字幕的时间对齐",
       "sequence": 34,
       "lesson": "34",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T08-L2",
         "T05-L3"
@@ -402,7 +459,7 @@
       "title": "语音清晰度与听觉掩蔽",
       "sequence": 35,
       "lesson": "35",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T01-L3",
         "T03-L0"
@@ -413,7 +470,7 @@
       "title": "合成语音的自然度与可懂度",
       "sequence": 36,
       "lesson": "36",
-      "status": "local",
+      "status": "published",
       "prerequisites": [
         "T07-L3",
         "T01-L4"
@@ -423,8 +480,8 @@
       "id": "T10-L2",
       "title": "语音模型的训练与推理",
       "sequence": 37,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "37",
+      "status": "published",
       "prerequisites": [
         "T10-L1",
         "T05-L2"
@@ -434,8 +491,8 @@
       "id": "T10-L3",
       "title": "训练集与测试集划分",
       "sequence": 38,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "38",
+      "status": "published",
       "prerequisites": [
         "T10-L2"
       ]
@@ -444,8 +501,8 @@
       "id": "T11-L1",
       "title": "语音数据的用途与授权",
       "sequence": 39,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "39",
+      "status": "published",
       "prerequisites": [
         "T11-L0"
       ]
@@ -454,8 +511,8 @@
       "id": "T11-L2",
       "title": "字错率与任务成功率",
       "sequence": 40,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "40",
+      "status": "published",
       "prerequisites": [
         "T11-L1",
         "T05-L3"
@@ -465,8 +522,8 @@
       "id": "T11-L3",
       "title": "语音服务的分组评测",
       "sequence": 41,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "41",
+      "status": "published",
       "prerequisites": [
         "T11-L2",
         "T10-L3"
@@ -476,8 +533,8 @@
       "id": "T09-L2",
       "title": "多轮对话与状态更新",
       "sequence": 42,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "42",
+      "status": "published",
       "prerequisites": [
         "T09-L1",
         "T10-L2"
@@ -487,8 +544,8 @@
       "id": "T09-L3",
       "title": "语音助手的工具调用与回执",
       "sequence": 43,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "43",
+      "status": "published",
       "prerequisites": [
         "T09-L2"
       ]
@@ -497,8 +554,8 @@
       "id": "T05-L4",
       "title": "流式识别与整段转写",
       "sequence": 44,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "44",
+      "status": "published",
       "prerequisites": [
         "T05-L3",
         "T11-L3"
@@ -508,8 +565,8 @@
       "id": "T10-L4",
       "title": "语音模型适配与术语表",
       "sequence": 45,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "45",
+      "status": "published",
       "prerequisites": [
         "T10-L3",
         "T11-L3"
@@ -519,8 +576,8 @@
       "id": "T11-L4",
       "title": "无障碍交互与人工接管",
       "sequence": 46,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "46",
+      "status": "published",
       "prerequisites": [
         "T11-L3",
         "T09-L3"
@@ -530,8 +587,8 @@
       "id": "T08-L4",
       "title": "同声传译的等待策略",
       "sequence": 47,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "47",
+      "status": "published",
       "prerequisites": [
         "T08-L3",
         "T11-L3"
@@ -541,8 +598,8 @@
       "id": "T09-L4",
       "title": "语音对话系统的架构选择",
       "sequence": 48,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "48",
+      "status": "published",
       "prerequisites": [
         "T09-L3",
         "T05-L4",
@@ -553,8 +610,8 @@
       "id": "T03-L1",
       "title": "信噪比与麦克风距离",
       "sequence": 49,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "49",
+      "status": "published",
       "prerequisites": [
         "T03-L0",
         "T02-L1"
@@ -564,8 +621,8 @@
       "id": "T03-L2",
       "title": "麦克风阵列与回声消除",
       "sequence": 50,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "50",
+      "status": "published",
       "prerequisites": [
         "T03-L1"
       ]
@@ -574,8 +631,8 @@
       "id": "T03-L3",
       "title": "通话降噪前后的语音对比",
       "sequence": 51,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "51",
+      "status": "published",
       "prerequisites": [
         "T03-L2",
         "T05-L3"
@@ -585,16 +642,16 @@
       "id": "T12-L0",
       "title": "本地语音与云端服务",
       "sequence": 52,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "52",
+      "status": "published",
       "prerequisites": []
     },
     {
       "id": "T12-L1",
       "title": "语音服务的延迟与吞吐量",
       "sequence": 53,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "53",
+      "status": "published",
       "prerequisites": [
         "T12-L0"
       ]
@@ -603,8 +660,8 @@
       "id": "T12-L2",
       "title": "实时语音的网络传输",
       "sequence": 54,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "54",
+      "status": "published",
       "prerequisites": [
         "T12-L1",
         "T03-L2"
@@ -614,8 +671,8 @@
       "id": "T12-L3",
       "title": "语音服务的单位成本",
       "sequence": 55,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "55",
+      "status": "published",
       "prerequisites": [
         "T12-L2"
       ]
@@ -624,8 +681,8 @@
       "id": "T02-L4",
       "title": "音频编码与传输带宽",
       "sequence": 56,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "56",
+      "status": "published",
       "prerequisites": [
         "T02-L3",
         "T12-L1"
@@ -635,8 +692,8 @@
       "id": "T03-L4",
       "title": "远场拾音与设备选择",
       "sequence": 57,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "57",
+      "status": "published",
       "prerequisites": [
         "T03-L3",
         "T12-L2"
@@ -646,8 +703,8 @@
       "id": "T04-L4",
       "title": "语义断句与打断处理",
       "sequence": 58,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "58",
+      "status": "published",
       "prerequisites": [
         "T04-L3",
         "T09-L3"
@@ -657,8 +714,8 @@
       "id": "T06-L4",
       "title": "说话人区分错误率",
       "sequence": 59,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "59",
+      "status": "published",
       "prerequisites": [
         "T06-L3",
         "T11-L2"
@@ -668,8 +725,8 @@
       "id": "T12-L4",
       "title": "端侧、云端与混合部署",
       "sequence": 60,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "60",
+      "status": "published",
       "prerequisites": [
         "T12-L3",
         "T02-L4",
@@ -681,8 +738,8 @@
       "id": "T01-L5",
       "title": "语音情感识别的局限",
       "sequence": 61,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "61",
+      "status": "published",
       "prerequisites": [
         "T01-L4",
         "T11-L2"
@@ -692,8 +749,8 @@
       "id": "T02-L5",
       "title": "神经音频编码与语音单元",
       "sequence": 62,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "62",
+      "status": "published",
       "prerequisites": [
         "T02-L4",
         "T10-L2"
@@ -703,8 +760,8 @@
       "id": "T03-L5",
       "title": "神经语音增强的评测",
       "sequence": 63,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "63",
+      "status": "published",
       "prerequisites": [
         "T03-L4",
         "T11-L4"
@@ -714,8 +771,8 @@
       "id": "T04-L5",
       "title": "全双工语音对话评测",
       "sequence": 64,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "64",
+      "status": "published",
       "prerequisites": [
         "T04-L4",
         "T11-L4"
@@ -725,8 +782,8 @@
       "id": "T05-L5",
       "title": "大模型语音识别与内容臆造",
       "sequence": 65,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "65",
+      "status": "published",
       "prerequisites": [
         "T05-L4",
         "T10-L4"
@@ -736,8 +793,8 @@
       "id": "T06-L5",
       "title": "多说话人语音模型",
       "sequence": 66,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "66",
+      "status": "published",
       "prerequisites": [
         "T06-L4",
         "T05-L4"
@@ -747,8 +804,8 @@
       "id": "T07-L5",
       "title": "生成式配音与声音授权",
       "sequence": 67,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "67",
+      "status": "published",
       "prerequisites": [
         "T07-L4",
         "T11-L4"
@@ -758,8 +815,8 @@
       "id": "T08-L5",
       "title": "方言与低资源语言评测",
       "sequence": 68,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "68",
+      "status": "published",
       "prerequisites": [
         "T08-L4",
         "T11-L4"
@@ -769,8 +826,8 @@
       "id": "T09-L5",
       "title": "实时语音智能体的可靠性",
       "sequence": 69,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "69",
+      "status": "published",
       "prerequisites": [
         "T09-L4",
         "T04-L5"
@@ -780,8 +837,8 @@
       "id": "T10-L5",
       "title": "多模态语音模型与语音表征",
       "sequence": 70,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "70",
+      "status": "published",
       "prerequisites": [
         "T10-L4",
         "T02-L5",
@@ -792,8 +849,8 @@
       "id": "T11-L5",
       "title": "合成语音识别与可信来源",
       "sequence": 71,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "71",
+      "status": "published",
       "prerequisites": [
         "T11-L4",
         "T07-L5"
@@ -803,8 +860,8 @@
       "id": "T12-L5",
       "title": "语音产业分工与服务采购",
       "sequence": 72,
-      "lesson": null,
-      "status": "planned",
+      "lesson": "72",
+      "status": "published",
       "prerequisites": [
         "T12-L4"
       ]

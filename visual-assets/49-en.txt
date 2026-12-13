@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in English. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Profile views of a woman and a fixed desk microphone with a fan at a fixed distance. First far then close voice, third a gain dial, scientific print.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«Distance and signal-to-noise ratio»
+«Does moving closer beat turning up the gain?»
+«Far away • The voice competes with a fan.»
+«Closer • A stronger voice reaches the same microphone.»
+«More gain • Both sounds grow. Their ratio stays the same.»
+«Compare voice and noise power over the same interval.»
+No text cropping. No gibberish. Any waveforms are schematic. 

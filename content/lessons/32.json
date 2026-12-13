@@ -16,7 +16,7 @@
     "BOOK"
   ],
   "evidence": "R03",
-  "status": "local",
+  "status": "published",
   "zh": {
     "title": "语种识别与多语言转写",
     "question": "识别出是中文，就能写对展区名吗？",

@@ -1,0 +1,51 @@
+{
+  "id": "58",
+  "number": 58,
+  "unit": "T04-L4",
+  "prerequisites": [
+    "T04-L3",
+    "T09-L3"
+  ],
+  "season": 5,
+  "math": [
+    "M07"
+  ],
+  "clips": [
+    "back",
+    "barge"
+  ],
+  "demo": "case58",
+  "sources": [
+    "VAD"
+  ],
+  "evidence": "R09",
+  "zh": {
+    "title": "语义断句与打断处理",
+    "question": "一声“嗯”，该让助手马上停下来吗？",
+    "steps": [
+      "附和　“嗯”可能只表示还在听。",
+      "纠正　“等等，改周四”要及时停播。",
+      "核对　分清已生成的回答和用户听到的部分。"
+    ],
+    "gist": "听完改口的内容，还要核对订单有没有写入。",
+    "mechanism": "系统要作两次判断。先看用户这句话说完没有，再看助手播报期间听到的声音是否要求它停下来。语义线索能帮助区分“嗯”和“等等”，判断仍可能出错。",
+    "example": "两段录音都在助手开口 800 毫秒后加入用户声音。假如识别出“等等”后在第 1050 毫秒停播，插话到停播相隔 250 毫秒。即使后台已生成整句话，记录里也只能把实际播出的部分当作已播放。",
+    "boundary": "示例保留了完整重叠，便于听清原本会盖住哪些词。停止时间为模拟值。播放完成也无法证明对方听清了。",
+    "application": "暂停后先接收新日期，再确认旧请求有没有执行。用户始终可以用按键停止播放。"
+  },
+  "en": {
+    "title": "Turn endings and interruptions",
+    "question": "Should a brief “mm-hm” stop the assistant?",
+    "steps": [
+      "Backchannel • A brief sound may mean “go on.”",
+      "Correction • Stop for “Wait, make it Thursday.”",
+      "Check • Separate generated speech from audio played."
+    ],
+    "gist": "After a correction, check whether the booking was saved.",
+    "mechanism": "A turn detector decides whether a caller has finished. An interruption policy separately decides whether to stop the assistant. Acknowledgment and correction need different responses.",
+    "example": "Both callers come in at 800 ms. A simulated stop at 1,050 ms leaves 250 ms of overlap before silence. The generated sentence may be longer than the part actually played.",
+    "boundary": "The audio retains the full overlap for comparison. Playback cannot prove the person understood it.",
+    "application": "After stopping, listen for the new date and check the old request. Keep a manual stop option."
+  },
+  "status": "published"
+}

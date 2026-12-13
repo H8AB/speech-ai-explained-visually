@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Elegant closing poster. Audio engineer at a meeting table, records transferred between two systems, comparing two reports at a desk. No lettering.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«语音产业分工与服务采购»
+«换一家语音服务，哪些东西要跟着搬？»
+«沿途核对　设备收音，模型转写，应用写入纪要。»
+«迁移前　列出录音、术语表、时间戳和授权范围。»
+«切换后　用同一批材料复测质量、延迟和成本。»
+«把迁移、复核和退出的成本一起算进去。»
+No text cropping. No gibberish. Any waveforms are schematic. 

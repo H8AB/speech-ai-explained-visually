@@ -18,7 +18,7 @@
     "BOOK"
   ],
   "evidence": "R07",
-  "status": "local",
+  "status": "published",
   "zh": {
     "title": "语音识别的输入与输出",
     "question": "说“十点”只写两个字，为什么要看许多帧？",

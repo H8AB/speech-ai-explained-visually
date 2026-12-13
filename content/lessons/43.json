@@ -1,0 +1,49 @@
+{
+  "id": "43",
+  "number": 43,
+  "unit": "T09-L3",
+  "prerequisites": [
+    "T09-L2"
+  ],
+  "season": 4,
+  "math": [],
+  "clips": [
+    "agent",
+    "receipt"
+  ],
+  "demo": "case43",
+  "sources": [
+    "RETRY",
+    "BENCH"
+  ],
+  "evidence": "R11",
+  "zh": {
+    "title": "语音助手的工具调用与回执",
+    "question": "助手说改好了，订单怎么还在周三？",
+    "steps": [
+      "请求　确认预约号和周四，提交一次改约。",
+      "超时　没收到回执，结果暂时未知。",
+      "查回　按原编号查询，核实新日期再回答。"
+    ],
+    "gist": "回执丢了，先查结果，再决定要不要重试。",
+    "mechanism": "助手把口语整理成预约号、门店和新日期，交给业务服务。真正保存记录的是服务端。请求发出后，即便电话这头什么也没收到，那边也可能已经写入。",
+    "example": "假设预约 A17 原定周三。确认周四后，系统发出变更请求 C8，回执却在路上丢了。按请求号查到 C8 已完成，再按 A17 读到周四上午、东门店，才可以答“已改好”。",
+    "boundary": "查询也超时时，先告诉来电人还在核实。若服务能按同一个请求号识别重复请求，就可以按约定重试。换一个新号可能又办一遍。",
+    "application": "把请求、回执和查回结果分行保存，能分辨出故障发生在执行前、写入后还是播报时。"
+  },
+  "en": {
+    "title": "Checking a tool call",
+    "question": "Did the booking actually change?",
+    "steps": [
+      "Request • Confirm the booking ID and Thursday.",
+      "Timeout • The reply is missing. The outcome is unknown.",
+      "Read back • Look up the saved date before answering."
+    ],
+    "gist": "Check the outcome before retrying a timed-out request.",
+    "mechanism": "An assistant prepares an ID, location and date. A separate service changes the booking. Its response can disappear after the write succeeds.",
+    "example": "Booking A17 starts on Wednesday. Request C8 asks for Thursday. The reply disappears. Looking up C8 shows completion. Reading A17 confirms Thursday morning at the East branch. Only now is a success message justified.",
+    "boundary": "If lookup also fails, report uncertainty. Reuse a request ID only under a documented deduplication contract. A fresh ID can create a second action.",
+    "application": "Record requests, replies and read-backs separately so staff can locate the failure."
+  },
+  "status": "published"
+}

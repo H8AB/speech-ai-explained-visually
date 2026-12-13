@@ -1,0 +1,52 @@
+{
+  "id": "66",
+  "number": 66,
+  "unit": "T06-L5",
+  "prerequisites": [
+    "T06-L4",
+    "T05-L4"
+  ],
+  "season": 6,
+  "math": [
+    "M08"
+  ],
+  "clips": [
+    "four",
+    "over"
+  ],
+  "demo": "case66",
+  "sources": [
+    "JOINT",
+    "DER"
+  ],
+  "evidence": "R12",
+  "zh": {
+    "title": "多说话人语音模型",
+    "question": "离开会议再回来，还是原来的发言人吗？",
+    "steps": [
+      "分步处理　对齐发言区间和转写文字。",
+      "联合输出　模型一边写字，一边标出发言人。",
+      "跨段复核　回到原声，检查标签有没有换人。"
+    ],
+    "gist": "标签连续和姓名正确，需要两份证据。",
+    "mechanism": "分步做法先判断谁在哪段发言，再把词的时间与发言区间对齐。联合模型可以直接给文字带上说话人标签。长会议分段处理时，后一段的甲可能已经换人。",
+    "example": "听四段发言。参考顺序是甲、乙、甲、乙。假设第三段开始另开一段处理，模型输出甲、乙、乙、甲。各段内部都区分出了两个人，按全场统一标签却有后两句归属相反。",
+    "boundary": "这是按四句话核对归属，时长不同，不能直接当成按秒计算的说话人区分错误率。两段合成声也不代表真实姓名。",
+    "application": "在入场、离场和重新加入处保留回听点。姓名另外用经确认的参会记录核对。"
+  },
+  "en": {
+    "title": "Models for multiple speakers",
+    "question": "Does the same label follow a returning speaker?",
+    "steps": [
+      "Separate stages • Align speaker turns and text.",
+      "Joint output • Predict words and speaker tags together.",
+      "Across segments • Check for label changes against the audio."
+    ],
+    "gist": "Label continuity and a verified name need different evidence.",
+    "mechanism": "A pipeline aligns word timings with speaker regions. A joint system can emit words with speaker tags. Across long recordings a local label may change owners.",
+    "example": "The four reference turns are A, B, A, B. Suppose a new processing chunk begins at turn three and returns A, B, B, A overall. Both chunks separate speakers locally. The last two assignments conflict globally.",
+    "boundary": "Counting turns is different from scoring seconds. Voice labels do not establish real names.",
+    "application": "Replay joins, departures and returns. Verify names separately against confirmed attendance records."
+  },
+  "status": "published"
+}

@@ -36,7 +36,7 @@ header{border-bottom:1px solid var(--rule)}
 .covers a:hover .center{transform:translateY(-5px) rotate(0deg)}
 #library{padding:31px 0 0;border-top:2px solid var(--ink)}
 .search{position:relative}.search input{border:1px solid #a8bbb2;padding:9px 38px 9px 14px;border-radius:6px;font-size:14px;background:var(--pale);width:293px;max-width:100%}.search span{position:absolute;right:12px;top:2px;font-size:22px;color:var(--teal)}
-.filters{margin:20px 0 0;gap:9px;flex-wrap:wrap}
+.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:20px 0 0;gap:8px;align-items:stretch}.filters .filter{text-align:left}.filters .filter:first-child{grid-column:1/-1;justify-self:start}
 .filter,.choice,.mini{font-size:14px;line-height:1.5;padding:8px 14px;border-radius:6px;border:1px solid #b6c6bc;font-weight:550}
 .filter[aria-pressed=true],.mini[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
 #message{color:var(--gray);font-size:14px;margin-top:10px}
@@ -135,3 +135,15 @@ dialog::backdrop{background:#0b2326e3}body:has(dialog[open]){overflow:hidden}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{html,body{background:white}.quiet,.switch,.skip,.next,.figuretools,.audio,footer,.catalog-head,.filters,.covers,.actions{display:none!important}.spread{display:block}.sheet{max-width:85%;margin:auto}.notes{break-before:page}.card,details{break-inside:avoid}.gallery{grid-template-columns:repeat(3,1fr)}}
 
+
+.labnote{max-width:56em;margin:0 0 1rem;color:#586c64}
+.stepsbar{display:flex;gap:3px;margin:14px 0 8px;height:14px;overflow:hidden;border-radius:4px}
+.stepsbar i{background:#137969}.stepsbar i:nth-child(2){background:#cf712c}.stepsbar i:nth-child(3){background:#706b9e}
+
+
+
+@media(max-width:950px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.filters .filter{padding:8px;line-height:1.45}}
+@media(max-width:370px){.filters{grid-template-columns:1fr}}
+
+@media(max-width:550px){.actions{display:grid;grid-template-columns:1fr 1fr}.actions a{text-align:center;padding:10px 5px}.actions .primary{grid-column:1/-1}}

@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in English. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Conversational scene with caller listening, then raising a hand to interrupt, then a stopped playback strip with unplayed section paler. No extra text.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«Turn endings and interruptions»
+«Should a brief “mm-hm” stop the assistant?»
+«Backchannel • A brief sound may mean “go on.”»
+«Correction • Stop for “Wait, make it Thursday.”»
+«Check • Separate generated speech from audio played.»
+«After a correction, check whether the booking was saved.»
+No text cropping. No gibberish. Any waveforms are schematic. 

@@ -1,0 +1,53 @@
+{
+  "id": "71",
+  "number": 71,
+  "unit": "T11-L5",
+  "prerequisites": [
+    "T11-L4",
+    "T07-L5"
+  ],
+  "season": 6,
+  "math": [
+    "M06",
+    "M08"
+  ],
+  "clips": [
+    "dry",
+    "rounded"
+  ],
+  "demo": "case71",
+  "sources": [
+    "C2PA",
+    "SPOOF"
+  ],
+  "evidence": "R16",
+  "zh": {
+    "title": "合成语音识别与可信来源",
+    "question": "一段语音能查到来源，就一定可信吗？",
+    "steps": [
+      "检测分数　模型认为它有多像合成音。",
+      "来源记录　谁签了名，文件经历过什么处理。",
+      "使用授权　这段声音能否用于眼前的场景。"
+    ],
+    "gist": "线索不够时，另找可靠渠道核实。",
+    "mechanism": "检测器根据学到的特征给出分数。来源凭证可以把签名者的声明与文件联系起来。授权记录则要说明谁允许什么用途。三类材料各自只能回答一部分问题。",
+    "example": "假设十段已知合成的音频里有八段被标出，漏掉两段。另十段经许可的实录里有一段被误标。漏判率是 20%，误报率是 10%。真实来源来自制作记录，分数只用于比较。",
+    "boundary": "这是虚构混淆表。试听两段都来自程序，其中一段经过粗量化。签名有效也不保证台词真实，缺少凭证同样不能直接判假。",
+    "application": "遇到涉及本人确认的内容，保留原文件和已有记录，换一个事先确认的联系方式询问当事人。"
+  },
+  "en": {
+    "title": "Synthetic speech and provenance",
+    "question": "Does a source record make audio trustworthy?",
+    "steps": [
+      "Detector • Score resemblance to synthetic speech.",
+      "Provenance • Check who signed the history and what it covers.",
+      "Permission • Check this specific use."
+    ],
+    "gist": "When evidence is thin, verify through a trusted channel.",
+    "mechanism": "A detector gives a score. A credential binds a signer’s statements to a file. A permission record specifies allowed uses. Each covers a different question.",
+    "example": "Of ten known synthetic clips, suppose eight are flagged and two missed. Of ten documented real recordings, one is flagged. The miss rate is 20% and the false-positive rate is 10%.",
+    "boundary": "The table is fictional. Both clips here are synthetic. A valid signature cannot establish that spoken claims are true. Missing credentials alone do not prove fabrication.",
+    "application": "Keep the original and check important claims through an independently trusted contact."
+  },
+  "status": "published"
+}

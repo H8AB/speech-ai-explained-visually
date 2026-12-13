@@ -1,0 +1,52 @@
+{
+  "id": "70",
+  "number": 70,
+  "unit": "T10-L5",
+  "prerequisites": [
+    "T10-L4",
+    "T02-L5",
+    "T09-L5"
+  ],
+  "season": 6,
+  "math": [
+    "M05"
+  ],
+  "clips": [
+    "stress"
+  ],
+  "demo": "case70",
+  "sources": [
+    "AUDIO",
+    "CODEC"
+  ],
+  "evidence": "R02",
+  "zh": {
+    "title": "多模态语音模型与语音表征",
+    "question": "给它同一句文字，它还听得出重音吗？",
+    "steps": [
+      "原声　同一句话，轮流强调时间和动作。",
+      "文字　去掉重音标记，两份转写完全相同。",
+      "对照　只换声音，观察回答是否跟着变。"
+    ],
+    "gist": "先排除文字提示，再判断模型有没有用声音。",
+    "mechanism": "连续声学特征、离散声音编号和纯文字给模型的线索不同。把相同文字配上不同重音，再去掉音频作一次对照，可以检查模型的回答是否跟着声音变化。",
+    "example": "两版都说“十点开会”。第一版突出“十点”，第二版突出“开会”。给模型的文字一律去掉括号和重音说明，文件名随机。若只有播放原声时才随重点改变回答，就有证据说明声音影响了判断。",
+    "boundary": "这两段同时改变了时长、音高设置和振幅。一次对比无法确定模型依靠哪一项。页面只给出对照设计，没有调用真实模型。",
+    "application": "复核多模态演示时，检查字幕、文件名、问题顺序会不会提前透露答案，再用新说话人重复。"
+  },
+  "en": {
+    "title": "What a speech model hears",
+    "question": "Can a transcript alone reveal the emphasis?",
+    "steps": [
+      "Audio • Stress the time, then the action.",
+      "Text • Remove emphasis marks. The words match.",
+      "Control • Change the audio alone and compare answers."
+    ],
+    "gist": "Rule out written hints before crediting the audio.",
+    "mechanism": "Continuous features, discrete units and plain text preserve different cues. Compare matched words with different emphasis, then remove the audio.",
+    "example": "Both clips say “meeting at ten.” One stresses the time, the other the action. Remove stress marks from written input and randomize filenames. If answers track emphasis only with audio, the sound influenced the decision.",
+    "boundary": "Pitch settings, duration and level change together here. This pair cannot isolate one cue. No external model was tested.",
+    "application": "Check filenames, captions and question order for hints. Repeat with new speakers."
+  },
+  "status": "published"
+}

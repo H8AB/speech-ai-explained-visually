@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Three side views of the same conference room. Handheld interview mic near a mouth, small puck on a table, ceiling array panel above a long table.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«远场拾音与设备选择»
+«换一支更贵的话筒，后排就听清了吗？»
+«近讲话筒　离发言人近，换人要跟着移动。»
+«桌面阵列　方便轮流说，留意键盘和碰桌声。»
+«吊顶话筒　桌面整洁，远处混响也要实测。»
+«用同一批座位、噪声和重叠发言试录，再选设备。»
+No text cropping. No gibberish. Any waveforms are schematic. 

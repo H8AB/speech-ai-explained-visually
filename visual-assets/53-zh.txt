@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Two reels waiting by a processing deck, technician with stopwatch, stacks of completed reels. A realistic 3-scene editorial explanation.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«语音服务的延迟与吞吐量»
+«第一行字幕出得快，整场就能早点做完吗？»
+«排队　任务先等到空闲的处理位置。»
+«延迟　从请求发出，计到首个结果返回。»
+«吞吐量　固定一段时间，统计处理完多少录音。»
+«现场看观众等多久，会后还要看积压清得多快。»
+No text cropping. No gibberish. Any waveforms are schematic. 

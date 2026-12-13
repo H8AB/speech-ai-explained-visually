@@ -1,0 +1,50 @@
+{
+  "id": "46",
+  "number": 46,
+  "unit": "T11-L4",
+  "prerequisites": [
+    "T11-L3",
+    "T09-L3"
+  ],
+  "season": 4,
+  "math": [],
+  "clips": [
+    "change",
+    "hesitate",
+    "receipt"
+  ],
+  "demo": "case46",
+  "sources": [
+    "ACCESS"
+  ],
+  "evidence": "R10",
+  "zh": {
+    "title": "无障碍交互与人工接管",
+    "question": "说话需要多停一会儿，怎么把话说完？",
+    "steps": [
+      "延长等待　给句中的停顿留出时间。",
+      "按键结束　由用户决定何时说完。",
+      "文字或人工　可以改正日期，接着办完。"
+    ],
+    "gist": "换一种输入方式，已经确认的内容也要跟过去。",
+    "mechanism": "一段停顿可以表示在找词、换气，或者还要补充一句。自动计时只能看到有限线索。让人自己决定提交时刻、用键盘改正草稿或换成人工渠道，能保住已经完成的步骤。",
+    "example": "两段录音用了同一组词。第一版中间停 450 毫秒，第二版停 1250 毫秒。若连续静音 800 毫秒就提交，第二版会提前交出“周三上午，东门店”。按键结束则能等到“改周四”。",
+    "boundary": "有些人难以持续按住按钮，另一些人不方便看屏幕。提供点按一次结束、文字确认、读回与转接等选项，并允许撤回误操作。",
+    "application": "统计换渠道后能否从原进度继续、需要重说几次、最后是否办成。"
+  },
+  "en": {
+    "title": "Accessible ways to change a booking",
+    "question": "How can a caller take more time?",
+    "steps": [
+      "Longer wait • Allow time between words.",
+      "Push to finish • Let the caller end their turn.",
+      "Text or staff • Correct the date and continue."
+    ],
+    "gist": "Keep confirmed details when someone changes channels.",
+    "mechanism": "Pauses allow time to breathe or find words. A manual finish action, keyboard editing and staff support let callers choose how to complete a request.",
+    "example": "The same words have a 450 ms gap in one clip and 1,250 ms in the other. An 800 ms timer submits Wednesday too early in the second. A manual finish can include Thursday.",
+    "boundary": "Holding a button may itself be hard. Offer a single tap, text, read-back and a way to undo an accidental action.",
+    "application": "Count repeated details and successful completions after a change of channel."
+  },
+  "status": "published"
+}

@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in English. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Elegant closing poster. Audio engineer at a meeting table, records transferred between two systems, comparing two reports at a desk. No lettering.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«Choosing a speech service»
+«What needs to move when you change providers?»
+«Trace • Follow the microphone, model and meeting notes.»
+«Prepare • List audio, terms, timing and permissions.»
+«Retest • Use the same cases for quality, delay and cost.»
+«Include migration, review and exit costs in the decision.»
+No text cropping. No gibberish. Any waveforms are schematic. 

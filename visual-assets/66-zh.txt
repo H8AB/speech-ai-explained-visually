@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Meeting participant with orange scarf joins, leaves seat, then returns to same room. Consistent other attendee wearing blue. Caption markers with portraits, no letters.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«多说话人语音模型»
+«离开会议再回来，还是原来的发言人吗？»
+«分步处理　对齐发言区间和转写文字。»
+«联合输出　模型一边写字，一边标出发言人。»
+«跨段复核　回到原声，检查标签有没有换人。»
+«标签连续和姓名正确，需要两份证据。»
+No text cropping. No gibberish. Any waveforms are schematic. 

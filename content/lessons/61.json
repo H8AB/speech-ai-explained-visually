@@ -1,0 +1,50 @@
+{
+  "id": "61",
+  "number": 61,
+  "unit": "T01-L5",
+  "prerequisites": [
+    "T01-L4",
+    "T11-L2"
+  ],
+  "season": 6,
+  "math": [
+    "M08"
+  ],
+  "clips": [
+    "fine"
+  ],
+  "demo": "case61",
+  "sources": [
+    "EMOTE"
+  ],
+  "evidence": "R10",
+  "zh": {
+    "title": "语音情感识别的局限",
+    "question": "听见一句“行吧”，就能断定对方不高兴吗？",
+    "steps": [
+      "声音　可以测量音高、时长和停顿。",
+      "印象　听者会结合前后文作判断。",
+      "本人感受　还得听说话人自己怎么说。"
+    ],
+    "gist": "声音提供线索，不能替一个人断定心情。",
+    "mechanism": "“行吧”可以是同意、犹豫，也可能只是急着结束通话。音高和时长是声音属性，听者听出的情绪是一种判断，说话人自己的体验又是另一类资料。训练时给的是哪一类标签，直接影响分数代表什么。",
+    "example": "先听同一句的快慢两版。设想三位听者中两位选“犹豫”，一位选“同意”。多数票只能说明这组人怎样听。换成“会议挪到下午行吗”或“只剩末班车了”，同一段声音也可能给人不同印象。",
+    "boundary": "两段都由程序生成，没有真实心情。听者投票也是假设。换语言和说话人后，原先的声学关联需要重新检验。",
+    "application": "客服可以问“这个时间方便吗”，让来电人自己确认。只凭语调给个人贴标签，容易把习惯误当成情绪。"
+  },
+  "en": {
+    "title": "The limits of emotion recognition",
+    "question": "Does “fine” always sound unhappy?",
+    "steps": [
+      "Sound • Measure pitch, duration and pauses.",
+      "Impression • Context shapes a listener’s judgment.",
+      "Experience • Ask the speaker how they feel."
+    ],
+    "gist": "A voice offers clues. It cannot settle how a person feels.",
+    "mechanism": "Duration and pitch are measurable. A listener’s impression and a speaker’s own account are different kinds of labels. The target used in training determines what the score represents.",
+    "example": "Play the two readings of “fine.” Suppose two listeners hear hesitation and one hears agreement. That describes those listeners. Now imagine a meeting change or a last bus as the preceding question.",
+    "boundary": "Both readings are synthetic and the votes hypothetical. A change of language or speaker can alter acoustic associations.",
+    "application": "Ask whether the time works. A tone-based label can mistake a speaking habit for a feeling."
+  },
+  "status": "published"
+}

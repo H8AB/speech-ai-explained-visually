@@ -1,0 +1,51 @@
+{
+  "id": "54",
+  "number": 54,
+  "unit": "T12-L2",
+  "prerequisites": [
+    "T12-L1",
+    "T03-L2"
+  ],
+  "season": 5,
+  "math": [
+    "M07"
+  ],
+  "clips": [
+    "dry",
+    "drop"
+  ],
+  "demo": "case54",
+  "sources": [
+    "RTP"
+  ],
+  "evidence": "R04",
+  "zh": {
+    "title": "实时语音的网络传输",
+    "question": "同事说话为什么忽快忽慢？",
+    "steps": [
+      "发送　把连续声音分成一小包一小包。",
+      "到达　有的包在路上耽搁了。",
+      "播放　先攒一小段，给迟到的包留时间。"
+    ],
+    "gist": "多留一点缓冲，播放可能更连贯，回应也会更晚。",
+    "mechanism": "把声音每 20 毫秒分成一个包，接收端按预定时刻连续播放。传输耗时有时长有时短，这种变化叫抖动。接收端可以先等一会儿，留出余量。",
+    "example": "四个包在第 0、20、40、60 毫秒发出，在第 30、54、102、104 毫秒到达。第一个包到达后多等 20 毫秒，播放时刻就是 50、70、90、110。第三包晚了 12 毫秒。多等 40 毫秒，四包都能赶上。",
+    "boundary": "这组时间是纸面算例。试听版另外把几个小块清零，方便听出断续。真实系统可能补出一小段近似声音，缓冲也会随网络变化。",
+    "application": "网络排查时同时取发送、接收和播放记录，区分根本没到的包和虽到却错过播放的包。"
+  },
+  "en": {
+    "title": "Sending speech over a network",
+    "question": "Why does a remote voice keep breaking up?",
+    "steps": [
+      "Send • Split speech into short packets.",
+      "Arrive • Some take longer to travel.",
+      "Play • A small buffer gives late packets time to arrive."
+    ],
+    "gist": "A larger buffer can smooth playback at the cost of extra delay.",
+    "mechanism": "Packets carry 20 ms of speech each. Varying transit times cause jitter. A playout buffer allows some variation before a gap becomes audible.",
+    "example": "Send at 0, 20, 40 and 60 ms. Arrive at 30, 54, 102 and 104. Waiting 20 ms after first arrival sets deadlines at 50, 70, 90 and 110. Packet three misses by 12 ms. Waiting 40 ms saves all four.",
+    "boundary": "The trace is illustrative. The separate audio demo replaces selected blocks with silence. Real receivers may conceal losses and adapt buffering.",
+    "application": "Compare send, arrival and playback records to distinguish missing packets from late ones."
+  },
+  "status": "published"
+}

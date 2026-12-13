@@ -1,0 +1,52 @@
+{
+  "id": "40",
+  "number": 40,
+  "unit": "T11-L2",
+  "prerequisites": [
+    "T11-L1",
+    "T05-L3"
+  ],
+  "season": 4,
+  "math": [
+    "M06"
+  ],
+  "clips": [
+    "order",
+    "receipt"
+  ],
+  "demo": "case40",
+  "sources": [
+    "NIST",
+    "BENCH"
+  ],
+  "evidence": "R11",
+  "zh": {
+    "title": "字错率与任务成功率",
+    "question": "都错一个字，为什么只有一单办错了？",
+    "steps": [
+      "原话　小林改约到周四。",
+      "称呼写成小琳　按预约号查回，日期仍是周四。",
+      "日期写成周三　查回的预约早了一天。"
+    ],
+    "gist": "逐字核对转写，再逐单核对结果。",
+    "mechanism": "“小林改约到周四”里有七个汉字。字错率按替换、删除、插入的总次数除以参考字数。任务成功率换了计数单位，一笔满足事先约定条件的改约算一次成功。",
+    "example": "已有预约号锁定同一笔订单。甲写成“小琳改约到周四”，乙写成“小林改约到周三”。两份都错一个字，字错率约 14.3%。查回去，只有甲把日期改对了。若两单都符合统计条件，成功率是二分之一。",
+    "boundary": "如果姓名也用于确认身份，甲也要暂停核对。拒绝、取消、转人工是否计入，须在看结果之前写明。",
+    "application": "验收时把录音、转写和业务回执用同一个案例编号串起来，才能定位损失发生在哪一步。"
+  },
+  "en": {
+    "title": "Character errors and task success",
+    "question": "Can one wrong character change a booking?",
+    "steps": [
+      "Request • Move Lin’s booking to Thursday.",
+      "Wrong name spelling • The booking ID still leads to Thursday.",
+      "Wrong day • The stored booking is a day early."
+    ],
+    "gist": "Check the transcript by character and the outcome by booking.",
+    "mechanism": "The Mandarin request contains seven characters. Character error rate divides the number of edits by seven. Booking success counts completed tasks instead.",
+    "example": "With a booking ID already verified, one system misses a character in the name. Another changes Thursday to Wednesday. Each has a 14.3% error rate. Only the first saves Thursday. Across the two eligible trials, success is 50%.",
+    "boundary": "If the name also verifies identity, both need review. Decide in advance how to count cancellations, refusals and handoffs.",
+    "application": "Connect each recording to its transcript and saved record with a case ID."
+  },
+  "status": "published"
+}

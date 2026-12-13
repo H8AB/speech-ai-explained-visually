@@ -18,7 +18,7 @@
     "CTC"
   ],
   "evidence": "R07",
-  "status": "local",
+  "status": "published",
   "zh": {
     "title": "语音识别中的对齐与解码",
     "question": "系统怎样分清拖长的字和重复的字？",

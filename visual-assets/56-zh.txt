@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Reel of tape shrinking into a thin strip via codec machine, small colored strips inside envelopes with distinct blank header tabs.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«音频编码与传输带宽»
+«标着每秒两万四千比特，网络就够用了吗？»
+«原声　采样率和位深决定原始数据量。»
+«压缩　编码器用更少的比特表示声音。»
+«封包　每包还要附上送达所需的信息。»
+«估算带宽时，记得把包头也算进去。»
+No text cropping. No gibberish. Any waveforms are schematic. 

@@ -1,0 +1,53 @@
+{
+  "id": "57",
+  "number": 57,
+  "unit": "T03-L4",
+  "prerequisites": [
+    "T03-L3",
+    "T12-L2"
+  ],
+  "season": 5,
+  "math": [
+    "M02"
+  ],
+  "clips": [
+    "closemic",
+    "faraway",
+    "echoin"
+  ],
+  "demo": "case57",
+  "sources": [
+    "ARRAY",
+    "AEC"
+  ],
+  "evidence": "R04",
+  "zh": {
+    "title": "远场拾音与设备选择",
+    "question": "换一支更贵的话筒，后排就听清了吗？",
+    "steps": [
+      "近讲话筒　离发言人近，换人要跟着移动。",
+      "桌面阵列　方便轮流说，留意键盘和碰桌声。",
+      "吊顶话筒　桌面整洁，远处混响也要实测。"
+    ],
+    "gist": "用同一批座位、噪声和重叠发言试录，再选设备。",
+    "mechanism": "近讲话筒缩短了人声要走的路。桌面阵列可以利用多个方向的信息，却也靠近敲键盘的手。吊顶方案减少了桌面杂物，声源到设备的距离和房间反射又会变化。",
+    "example": "用同一句“下午两点，会议室见”比较近处、远处和带回声的三个版本。再看一份假设试录，近讲话筒轮流发言记对十次，抢话记对四次。阵列分别记对九次和七次。两类各试十次。",
+    "boundary": "这些是摆位与混音示意，不能给硬件排名。若参会人不断走动，固定近讲方案还会漏掉没拿到话筒的人。",
+    "application": "画出座位图，每个位置都试正常讲话、侧身说话和两人抢话，并记录哪一种失误最影响纪要。"
+  },
+  "en": {
+    "title": "Choosing a meeting microphone",
+    "question": "Will a costly microphone reach the back row?",
+    "steps": [
+      "Close mic • Move it when speakers change.",
+      "Table array • Check typing and bumps.",
+      "Ceiling mic • Test distant seats and room reflections."
+    ],
+    "gist": "Compare the same seats, noise and overlapping voices.",
+    "mechanism": "A close mic shortens the direct path. A tabletop array sits near typing hands. Ceiling placement clears the table but changes distance and reflections.",
+    "example": "Compare near, far and echo mixes. In an illustrative trial with ten cases per condition, a close mic captures ten orderly turns and four overlaps correctly. An array captures nine and seven.",
+    "boundary": "These mixes and counts cannot rank hardware. Speakers moving away from a fixed microphone can change the result.",
+    "application": "Test each seat with ordinary speech, turned heads and overlap. Record which failures matter for notes."
+  },
+  "status": "published"
+}

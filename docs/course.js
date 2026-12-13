@@ -12,7 +12,7 @@ if($('library')){
   all('[data-s]').forEach(s=>{
    let n=0;
    s.querySelectorAll('.card').forEach(a=>{
-    a.hidden=(filter!==0&&Number(s.dataset.s)!==filter)||!a.dataset.words.toLowerCase().includes(q);
+    a.hidden=(filter!==0&&Number(s.dataset.s)!==filter)||!( /^\d{1,3}$/.test(q) ? Number(a.querySelector('.num').textContent)===Number(q) : a.dataset.words.toLowerCase().includes(q));
     if(!a.hidden)n++;
    });
    s.hidden=!n;count+=n;
@@ -24,7 +24,7 @@ if($('library')){
  all('.filter').forEach(b=>b.onclick=()=>{filter=+b.dataset.filter;refresh()});
  $('query').oninput=refresh;
  const params=new URLSearchParams(location.search);
- if(params.has('series')){filter=[0,1,2,3].includes(+params.get('series'))?+params.get('series'):0;$('query').value=params.get('q')||'';refresh()}
+ if(params.has('series')){filter=[0,1,2,3,4,5,6].includes(+params.get('series'))?+params.get('series'):0;$('query').value=params.get('q')||'';refresh()}
 }
 if($('data')) startReader();
 function startReader(){
@@ -61,8 +61,9 @@ function startReader(){
   let path=sum(c.peaks.map((v,i)=>'M'+(4*i+2)+' '+(62-v*.061)+'v'+(v*.122)));
   $('wave').innerHTML=gaps+'<path d="M0 62H960" stroke="#b3e1d8" stroke-width="1.3"/><path stroke-width="3.1" stroke-linecap="round" d="'+path+'" stroke="#9de0c5"/>'+marks;
   let tracks='';
-  if(['over','meet','four'].includes(c.id)){
-   for(let j=0;j<2;j++)tracks+='<div class="rail">'+sum(c.spans.map(([a,b],i)=>i%2===j?'<span style="left:'+a/c.samples*100+'%;width:'+(b-a)/c.samples*100+'%">'+t(['甲','乙'][j],['A','B'][j])+'</span>':''))+'</div>';
+  if(['over','meet','four','back','barge','echoin','echoleft','agent'].includes(c.id)){
+   const names=['back','barge','agent'].includes(c.id)?t(['客服','顾客'],['Agent','Caller']):['echoin','echoleft'].includes(c.id)?t(['近端','回声'],['Local','Echo']):t(['甲','乙'],['A','B']);
+   for(let j=0;j<2;j++)tracks+='<div class="rail">'+sum(c.spans.map(([a,b],i)=>i%2===j?'<span style="left:'+a/c.samples*100+'%;width:'+(b-a)/c.samples*100+'%">'+names[j]+'</span>':''))+'</div>';
   }
   $('tracks').innerHTML=tracks;
  }
@@ -110,8 +111,136 @@ function startReader(){
   to.hash=inView?inView.id:($('listen').getBoundingClientRect().top<50?'listen':'main');$('switch').href=to.href;
  }
  $('switch').onclick=linkLanguage;
+ function moreLessons(n){
+  const L=s=>s.split('|')[zh?0:1], pc=x=>Number((100*x).toFixed(1))+'%', yuan=x=>'¥'+x.toFixed(2);
+  const mark=(a,b,c=0)=>'<div class="stepsbar" aria-hidden="true">'+[a,b,c].map(k=>'<i style="flex:'+k+'"></i>').join('')+'</div>';
+  const decisions=(title,cases)=>choose(L(title),cases.map(x=>L(x[0])),i=>p(L(cases[i][1]))+note(L(cases[i][2])));
+  const scale=(name,from,to,step,initial,unit,fn)=>slide(L(name),from,to,step,initial,v=>v+L(unit),fn);
+  const fixed=(title,arr,extra)=>{lab.innerHTML=head(L(title))+rows(arr.map(([a,b])=>[L(a),L(b)]))+note(L(extra))};
+  switch(n){
+   case 37:
+    return scale('正确字的预测概率|Probability of the target',5,100,5,20,'%|%',v=>mark(v,100-v)+grid([[(v/100).toFixed(2),t('正确字概率','Target probability')],[(-Math.log(v/100)).toFixed(3),t('负对数损失','Negative log loss')]])+note(t('绿色是分给正确字的概率。这里只算一个目标的损失。','Green is the probability assigned to one target.')));
+   case 38:
+    return decisions('六通电话分两组|Split six calls',[
+     ['按片段|Clips','训练 12 段，测试 6 段。每通电话的末段用于测试。|Train on 12 clips. Test on the last clip from each of six calls.','重合的说话人有甲、乙、丙。|All three speakers overlap.'],
+     ['按通话|Calls','把甲、乙的第二通电话留出，其余四通训练。|Hold out the second calls from A and B. Train on the remaining four calls.','通话没有重复，甲和乙仍在两边。|No repeated call, but A and B appear in both.'],
+     ['按人|Speakers','训练用甲和乙的四通，测试用丙的两通。|Train on the four calls by A and B. Test on both calls by C.','说话人重合为零。|No speaker overlap.']]);
+   case 39:
+    return decisions('沿着一通电话查用途|Trace one call',[
+     ['办理|Service','订单只写入预约号和确认日期。|Only the ID and confirmed date enter the booking.','录音只在本次办理中临时使用。|Audio is temporary in this design.'],
+     ['质检|Review','另列谁可以回听、何时删除。|List permitted reviewers and the deletion date.','先查有无对应记录。|Check the agreed scope.'],
+     ['训练|Training','本例没有确认训练用途，不复制到训练库。|Training was never agreed here. No copy enters the training set.','即使做了转写，也要核对用途。|Transcripts also need a purpose check.']]);
+   case 40:
+    return choose(t('同样一个错字','One wrong character'),[t('改错姓名','Name'),t('改错日期','Day')],i=>{
+     const q='小林改约到周四',x=i?'小林改约到周三':'小琳改约到周四';
+     return sum([q,x].map(r=>'<div class="tray">'+sum([...r].map((b,k)=>'<span class="'+(q[k]===x[k]?'':'diff')+'">'+b+'</span>'))+'</div>'))+grid([['1 ÷ 7',t('一次替换','One edit')],['14.3%',t('字错率','Character error rate')],[i?t('周三','Wed'):t('周四','Thu'),t('订单日期','Saved day')]])+p(i?t('日期提前了一天。','One day early.'):t('本例事先核对过预约号，日期正确。','ID already verified. The day is correct.'))});
+   case 41:
+    return scale('来自嘈杂处的来电比例|Share of noisy calls',0,100,5,10,'%|%',v=>{
+     const rate=(1-v/100)*89/90+v/100*.6;
+     return grid([[pc(89/90),t('安静处','Quiet')],['60%',t('嘈杂处','Noisy')],[pc(rate),t('预计成功率','Expected')]])+mark(100-v,v)+note(t('绿色为安静处，橙色为嘈杂处。只改变两组占比。','Green for quiet, orange for noisy. Group rates are fixed.'))});
+   case 42:
+    return choose(t('预约草稿','Booking draft'),[t('初次请求','Request'),t('听到改口','Correction'),t('确认之后','Confirmed')],i=>rows([[t('日期','Day'),i?t('周四','Thursday'):t('周三','Wednesday')],[t('时段','Time'),t('上午','Morning')],[t('地点','Site'),t('东门店','East branch')],[t('状态','State'),i===2?t('已确认，待写入','Confirmed, pending write'):t('待确认','Unconfirmed')]]));
+   case 43:
+    return decisions('回执超时以后|After a timeout',[
+     ['发出请求|Request','A17 原约周三。C8 请求改为周四。|A17 is on Wednesday. C8 requests Thursday.','请求已发出，尚未得到结果。|Sent, awaiting a result.'],
+     ['回执丢失|No reply','处理结果未知。|Outcome unknown.','按同一请求编号查询，先不重复提交。|Look up the request before resubmitting.'],
+     ['查回记录|Read back','C8 已完成。A17 为周四上午，东门店。|C8 completed. A17 is Thursday morning, East branch.','核对无误，可以告知来电人。|Confirmed. Report the saved result.']]);
+   case 44:
+    return slide(t('模拟通话经过时间','Simulated elapsed time'),0,6.5,.1,3.8,v=>v.toFixed(1)+' s',value=>{const v=Math.round(value*10);return mark(v,65-v)+grid([[(v/10).toFixed(1)+' s',t('经过时间','Elapsed')],[L(v<6?'等待|Waiting':v<38?'临时|Partial':v<45?'稳定|Stable':'定稿|Final'),t('转写','Text')],[L(v<62?'待核实|Pending':'周四|Thu'),t('查回订单','Booking')]])+note(t('0.6 秒首字，3.8 秒最后修改，4.5 秒定稿，6.2 秒确认订单。','First text 0.6 s, last edit 3.8 s, final 4.5 s, saved 6.2 s.'))});
+   case 45:
+    return choose(t('两组来电的错误数','Errors by group'),[t('未加词表','Before'),t('加词表后','After')],i=>grid([[i?'2 / 20':'8 / 20',t('专名错误','Name errors')],[i?'5 / 80':'1 / 80',t('误报店名','False triggers')],[i?'7 / 100':'9 / 100',t('总错误','All errors')]])+note(t('词表修好六通，又引入四通新错误。','Six fixes, four new errors.')));
+   case 46:{
+    if(c.spans.length===1){
+     lab.innerHTML=head(t('听客服读回','Listen to the read-back'))+p(t('周四上午，东门店。用户仍可用语音、文字或人工渠道更正。','Thursday morning, East branch. The caller can still correct it by voice, text or staff support.'))+note(t('换回前两条录音，比较提交时刻。','Switch to the first two clips to compare timers.'));
+     return;
+    }
+    const gap=Math.round((c.spans[1][0]-c.spans[0][1])*1000/c.sr);
+    return scale('自动提交的等待时间|Silence timer',200,1600,50,800,' 毫秒| ms',v=>grid([[ms(gap),t('本段停顿','Actual gap')],[gap>v?2:1,t('提交次数','Submissions')]])+p(gap>v?t('先提交周三，后面还要处理改口。','Wednesday goes first. The correction follows.'):t('两句话一起交给下一步。','Both parts stay together.'))+note(t('按键结束可以让用户自己决定。相等时本例优先接收人声。','Manual finish gives control. Ties favor speech.')))}
+   case 47:{
+    const q=d.items[0];
+    return choose(t('听到哪一步再翻译','Wait until the source reveals…'),[t('厅号','Place'),t('否定','Restriction'),t('整句','Full message')],i=>grid([[time(q.spans[i][1]/q.sr),t('中文原声边界','Mandarin cue end')]])+p([t('三号厅…… 方向仍未知。','Hall Three… Direction still unknown.'),t('先别进三号厅。','Do not enter Hall Three.'),t('先别进三号厅，请去二号厅。','Do not enter Hall Three. Go to Hall Two.')][i])+note(t('英语按钮播放另一版完整译意。计算始终采用三段中文原声。','English plays a separate rendering. Timing follows the three Mandarin cues.')))}
+   case 48:
+    return scale('每次失败回拨成本|Callback cost per failure',0,8,1,0,' 元| yuan',v=>grid([[yuan((90+10*v)/90),t('分步处理','Pipeline')],[yuan((108+4*v)/96),t('直接语音','Direct')]])+note(t('每次原始成功分摊的费用。计入失败回拨支出，不把回拨当成新成功。','Cost per original success including callbacks. Callbacks do not add successes.')));
+   case 49:
+    return scale('人声振幅，风扇保持不变|Voice amplitude with fan fixed',10,100,5,index===1?50:100,'%|%',v=>{
+     const ratio=10*(v/100)**2;
+     return mark(ratio,1)+grid([[ratio.toFixed(2)+'×',t('人声与底噪功率比','Voice to fan power')],[(10*Math.log10(ratio)).toFixed(2)+' dB',t('信噪比','SNR')]])+note(t('绿色为人声，橙色为风扇。滑杆只计算比例，切换录音听 100% 与 50% 的对照。','Green for voice, orange for fan. The slider calculates ratios. Listen to the 100% and 50% mixes above.'))});
+   case 50:
+    return scale('两条路径相差|Path difference',0,34,1,17,' 厘米| cm',v=>grid([[(v/34).toFixed(3)+' ms',t('时间差','Delay')],[(v*16/34).toFixed(2),t('采样间隔数','Sample intervals')]])+note(t('声速按每秒 340 米，采样率 16 千赫。上面的回声是另一项实验。','340 m/s at 16 kHz. The echo clips are a separate example.')));
+   case 51:
+    return slide(t('一小段的均方根振幅','RMS of one block'),.001,.15,.001,.075,x=>x.toFixed(3),x=>{const v=Math.round(1000*x);
+     const gain=v<85?.16:1;
+     return grid([[(v/1000).toFixed(3),t('输入','Input')],[pc(gain),t('保留幅度','Gain')],[(v/1000*gain).toFixed(4),t('处理后','Output')]])+note(t('每块 20 毫秒。这里先看调平整段音量之前的变化。','Each block lasts 20 ms. Values precede whole-clip level matching.'))});
+   case 52:
+    return choose(t('这台电脑已安装离线模型','Offline model installed'),[t('在线','Online'),t('断网','Offline'),t('恢复连接','Reconnect')],i=>rows([[t('本机录音','Capture'),t('可用','Available')],[t('本机字幕','Captions'),t('可用','Available')],[t('团队同步','Team sync'),L(['可用|Available','待上传|Queued','查回末条字幕后确认|Check the last server cue'][i])]]));
+   case 53:
+    return choose(t('同时收到两段十分钟录音','Two ten-minute files arrive together'),[t('一个处理位置','One worker'),t('两个处理位置','Two workers')],i=>grid([[i?'5 s':'125 s',t('第二段首字','File 2 first text')],[i?'2 min':'4 min',t('全部完成','Finish')],[i?'10×':'5×',t('实时倍数','Throughput')]])+note(t('每段开工五秒出首字，两分钟做完，假设互不争抢资源。','First text after five seconds of work. Two minutes per file, no contention.')));
+   case 54:
+    return scale('首包到达后再等多久|Wait after first arrival',0,60,2,20,' 毫秒| ms',v=>{
+     const a=[30,54,102,104],b=a.map((x,i)=>30+v+i*20);
+     return rows(a.map((x,i)=>[t('第 '+(i+1)+' 包','Packet '+(i+1)),x+' → '+b[i]+' ms　'+(x>b[i]?t('迟到 ','Late ')+(x-b[i])+' ms':t('赶上','Ready'))]))+note(t('到达时刻 → 播放时刻。相同时可以播放。','Arrival → playout. Ties are on time.'))});
+   case 55:
+    return scale('合格成品时长|Accepted duration',0,10,.5,8,' 小时| h',v=>mark(v,10-v)+grid([['¥120',t('固定总费用','Total')],['¥12',t('每输入小时','Per input hour')],[v?yuan(120/v):'—',t('每合格小时','Per usable hour')]])+note(v?t('绿色是通过验收的时长，橙色是未通过的时长。','Green passed review. Orange did not.'):t('没有合格成品，无法计算每小时成品成本。','No accepted output. Unit cost is undefined.')));
+   case 56:
+    return scale('每个包里的语音时长|Audio per packet',10,60,10,20,' 毫秒| ms',v=>{
+     const h=320/v;
+     return grid([[3*v+' B',t('音频载荷','Payload')],['40 B',t('包头','Header')],[(24+h).toFixed(2)+' kb/s',t('单向带宽','One-way rate')]])+mark(24,h)+note(t('绿色为音频，橙色为包头。音频恒定 24 kb/s。','Green for 24 kb/s audio, orange for headers.'))});
+   case 57:
+    return choose(t('每种情况各试十次','Ten trials per condition'),[t('轮流发言','Turns'),t('两人抢话','Overlap')],i=>grid([[i?'4 / 10':'10 / 10',t('近讲话筒','Close mic')],[i?'7 / 10':'9 / 10',t('桌面阵列','Table array')]])+note(t('假设数据，试听的是不同混音。','Hypothetical trial counts. The audio uses simulated mixes.')));
+   case 58:
+    return scale('假设助手停播的时刻|Assumed playback stop',800,2000,50,1050,' 毫秒| ms',v=>grid([['800 ms',t('用户开口','User onset')],[ms(v-800),t('到停播相隔','Time to stop')]])+p(index===0?t('用户只说了“嗯”，这次停播可能多余。','A brief acknowledgment. Stopping may be unnecessary.'):t('用户要求改期，接下来要处理周四。','A correction. The new date is Thursday.'))+note(t('录音保留完整重叠。','The recording retains the full overlap.')));
+   case 59:
+    return choose(t('同一份输出，两套评分规则','Same output, two scoring rules'),[t('全段','Full'),t('排除边界','Exclude boundaries')],i=>{
+     const a=i?[2,1,5,90]:[4,2,6,100],e=a[0]+a[1]+a[2];
+     return grid([[a[0]+' s',t('漏检','Miss')],[a[1]+' s',t('误报','False')],[a[2]+' s',t('混淆','Confused')]])+p('DER = '+e+' ÷ '+a[3]+' = '+pc(e/a[3]))+note(t('分母是保留的参考发言人总秒数。','Divide by retained reference speaker-seconds.'))});
+   case 60:
+    return scale('每月使用时长|Monthly usage',0,200,5,80,' 小时| h',v=>grid([['¥600',t('端侧','Device')],['¥'+8*v,t('云端','Cloud')],['¥'+(240+4*v),t('混合','Hybrid')]])+note(t('本例中，断网出字幕只有端侧和混合方案满足。','Only device and hybrid designs here provide offline captions.')));
+   case 61:
+    return decisions('同一句“行吧”|The same word, “fine”',[
+     ['能测量|Measure','可以量出两段声音的时长。|Compare the two cue durations.',c.spans.map(u=>time((u[1]-u[0])/c.sr)).join(' · ')+'|'+c.spans.map(u=>time((u[1]-u[0])/c.sr)).join(' · ')],
+     ['能观察|Observe','假设三位听者里，两位听出犹豫。|Suppose two of three listeners hear hesitation.','这描述听者的印象。|This describes listeners’ impressions.'],
+     ['仍未知|Unknown','本人怎么想？|What did the speaker feel?','这是合成音，没有可核对的个人感受。|These synthetic voices have no feelings to report.']]);
+   case 62:
+    return scale('每帧用几个码本|Codebooks per frame',1,16,1,8,' 本| books',v=>grid([['50 Hz',t('帧率','Frame rate')],[10*v+' bit',t('每帧编号','Bits per frame')],[500*v+' bit/s',t('编号码率','Index rate')]])+note(t('每个码本有 1024 项。音频中的粗量化另作演示。','1,024 entries per codebook. The audio illustrates a separate scalar quantizer.')));
+   case 63:
+    return choose(t('同一批样本的两项结果','Two outcomes on one set'),[t('盲听偏好','Preference'),t('识别错误','Errors')],i=>grid([[i?'5%':'2 / 10',t('处理前','Before')],[i?'7%':'8 / 10',t('处理后','After')]])+note(i?t('参考 200 字，错误从 10 变成 14，越少越好。','10 to 14 errors over 200 characters. Lower is better.'):t('十位假想听者，每人只选一个版本。','Ten hypothetical listeners each choose a version.')));
+   case 64:
+    return choose(t('先看分母','Check the denominator'),[t('附和','Backchannel'),t('明确打断','Interrupt'),t('改约','Task')],i=>grid([[[3,9,8][i]+' / 10',L(['误停|False stops','及时停播|Timely stops','最终正确|Saved correctly'][i])],[['30%','90%','80%'][i],t('比例','Rate')]])+note(t('十次附和与十次明确打断分组。最后一项用全部打断请求作分母。','Ten acknowledgments and ten interruptions. Task success counts every interruption.')));
+   case 65:
+    return scale('50 段底噪中误出字的段数|False transcripts in 50 noise clips',0,50,1,3,' 段| clips',v=>grid([[pc(v/50),t('片段误报率','False transcript rate')],['—',t('参考字数为零','Zero reference characters')]])+mark(50-v,v)+note(t('橙色为出现无根据文字的片段。','Orange represents clips with unsupported words.')));
+   case 66:
+    return choose(t('第四段由谁说|Who speaks last?'),[t('全场一致','Consistent'),t('中途换标签','Labels swap')],i=>rows([[t('参考','Reference'),'A　B　A　B'],[t('系统','System'),i?'A　B　B　A':'A　B　A　B'],[t('归属正确','Correct turns'),i?'2 / 4':'4 / 4']])+note(t('全场共用一组标签，按发言段数统计。','One label map across the meeting. Counts are per turn.')));
+   case 67:
+    return decisions('虚构的展馆使用约定|Example museum agreement',[
+     ['馆内导览|In-gallery','本季度，馆内设备，中英文导览。|Current quarter, gallery devices, bilingual tour.','逐项符合本例约定。|Within this fictional agreement.'],
+     ['户外广告|Outdoor ad','用途和渠道都改变了。|Purpose and channel changed.','暂停导出，另行核对。|Pause export and review.'],
+     ['下季度|Next quarter','超过了原定期限。|Outside the stated term.','核实续期或选择其他音色。|Verify renewal or choose another voice.']]);
+   case 68:
+    return choose(t('两组错误怎样合并','How to combine errors'),[t('按字数','Pool characters'),t('按组等权','Equal groups')],i=>grid([['5%',t('甲组','Group A')],['25%',t('乙组','Group B')],[i?'15%':'7%',t('合并结果','Combined')]])+mark(i?1:9,1)+p(i?'(5% + 25%) ÷ 2 = 15%':'(45 + 25) ÷ (900 + 100) = 7%')+note(t('绿色与橙色分别表示甲、乙的权重。','Green and orange show the weights for A and B.')));
+   case 69:
+    return decisions('改口发生在什么时候|Time of correction',[
+     ['提交前|Before write','把草稿改成周四，重新确认。|Update the draft to Thursday and confirm.','尚未写入周三。|Wednesday has not been saved.'],
+     ['提交后|After write','查到周三，按规则改为周四。|Look up Wednesday and amend it to Thursday.','再查一次，确认只保留一个有效预约。|Verify a single active booking.'],
+     ['旧单残留|Duplicate','周四已写入，周三仍有效。|Thursday saved. Wednesday still active.','最后一次调用成功，任务仍失败。|Last call succeeded. Task failed.']]);
+   case 70:
+    return decisions('把一条线索拿掉|Remove one cue',[
+     ['原声|Audio','【十点】开会　／　十点【开会】|Meeting at TEN versus MEETING at ten.','两段同时改变了时长、振幅和音高设置。|Duration, level and pitch settings all change.'],
+     ['仅文字|Text','十点开会　／　十点开会|Meeting at ten. / Meeting at ten.','文字里已没有重音提示。|No stress information remains in the words.'],
+     ['交叉核对|Control','调换播放顺序，隐藏文件名，再比较。|Shuffle order, hide filenames and repeat.','模型输出要跟着声音变化才有依据。|See whether the answer follows the sound.']]);
+   case 71:
+    return choose(t('假设两组各十段','Two sets of ten'),[t('已知合成','Synthetic'),t('已知实录','Recorded')],i=>grid([[i?1:8,t('标为合成','Flagged')],[i?9:2,t('未标出','Unflagged')],[i?'10%':'20%',i?t('误报率','False alarms'):t('漏判率','Misses')]])+note(t('表内数据是假设的。听到的两条声音均为合成音。','Fictional table. Both playable clips are synthetic.')));
+   case 72:
+    return scale('切换服务后用了几个月|Months after switching',0,24,1,6,' 个月| months',v=>{
+     const gain=400*v-3600;
+     return grid([['¥'+1600*v,t('旧服务','Original')],['¥'+(1200*v+3600),t('新服务含迁移','New plus move')],['¥'+Math.abs(gain),L(gain>0?'累计节省|Saved':gain<0?'仍多支出|Extra cost':'收支相抵|Break-even')]])+note(t('迁移和培训共 3600 元，每月少花 400 元。第九个月持平。','The switch costs 3,600 yuan. Saving 400 a month breaks even in month nine.'))});
+   default: throw Error('Unknown lesson '+n);
+  }
+ }
+
+
  function demonstrate(){
  const {lab:mode,index:num}=d;
+ if(num>=37)return moreLessons(num);
  if(mode==='pause'){
   slide(t('连续静音多久才提交','Wait for silence'),200,1000,50,timer,ms,v=>{
    timer=v;wave();update();const split=v<600;

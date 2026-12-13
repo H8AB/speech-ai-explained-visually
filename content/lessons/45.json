@@ -1,0 +1,51 @@
+{
+  "id": "45",
+  "number": 45,
+  "unit": "T10-L4",
+  "prerequisites": [
+    "T10-L3",
+    "T11-L3"
+  ],
+  "season": 4,
+  "math": [
+    "M08"
+  ],
+  "clips": [
+    "term",
+    "common"
+  ],
+  "demo": "case45",
+  "sources": [
+    "ADAPT"
+  ],
+  "evidence": "R01",
+  "zh": {
+    "title": "语音模型适配与术语表",
+    "question": "加了门店名，为什么普通词也写错了？",
+    "steps": [
+      "提示　告诉模型来电可能提到哪些门店。",
+      "词表　给生僻店名更多被选中的机会。",
+      "微调　用标注样本调整模型参数。"
+    ],
+    "gist": "既要看店名改对多少，也要数普通词新错多少。",
+    "mechanism": "“海棠路店”和“海棠花”开头一样。上下文提示可以交代业务场景，词表可以提高候选词的权重，微调则需要标注数据来改变参数。各家服务支持的办法不同。",
+    "example": "假设有店名的 20 通电话中，原来错 8 通，加词表后错 2 通。另 80 通普通来电中，误插店名从 1 通升到 5 通。修好 6 通，又新增 4 通误报，总共少错 2 通。",
+    "boundary": "两类错误的代价可能差得很大。误把赏花咨询转给门店，会占用坐席。测试集还要留出生僻词的近音词和新说话人。",
+    "application": "更新门店清单时保留上一版设置。单独复听加权前后结果不同的来电，决定哪些词需要降低权重。"
+  },
+  "en": {
+    "title": "Adapting a speech model",
+    "question": "Can a glossary cause new errors?",
+    "steps": [
+      "Prompt • Give the call some context.",
+      "Glossary • Favor rare branch names.",
+      "Fine-tuning • Update parameters using labeled calls."
+    ],
+    "gist": "Count corrected names and new mistakes in everyday words.",
+    "mechanism": "Context prompts describe the task. A glossary can favor specific terms. Fine-tuning changes model parameters using labeled data. The available options depend on the service.",
+    "example": "Among 20 calls with a branch name, errors fall from 8 to 2. In 80 unrelated calls false mentions rise from 1 to 5. Six fixes and four new errors yield two fewer errors overall.",
+    "boundary": "A flower inquiry could be sent to a shop by mistake. Include similar sounds and new callers when testing.",
+    "application": "Retain the previous configuration. Replay changed cases before adjusting term weights."
+  },
+  "status": "published"
+}

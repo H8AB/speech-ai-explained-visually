@@ -1,0 +1,51 @@
+{
+  "id": "64",
+  "number": 64,
+  "unit": "T04-L5",
+  "prerequisites": [
+    "T04-L4",
+    "T11-L4"
+  ],
+  "season": 6,
+  "math": [
+    "M08"
+  ],
+  "clips": [
+    "back",
+    "barge"
+  ],
+  "demo": "case64",
+  "sources": [
+    "BENCH"
+  ],
+  "evidence": "R06",
+  "zh": {
+    "title": "全双工语音对话评测",
+    "question": "双方同时说话，怎样才算接得好？",
+    "steps": [
+      "附和　听到“嗯”，观察有没有误停。",
+      "插话　听到“等等”，测到停播用了多久。",
+      "改口　再查订单有没有按新要求更新。"
+    ],
+    "gist": "接话快、停得对、办得成，要分开记录。",
+    "mechanism": "全双工对话允许双方同时听和说。系统既要听到插话，又要判断对方是在附和、纠正，还是只在和旁边的人说话。不同来意需要不同的正确动作。",
+    "example": "假设测十次附和，助手误停三次。另测十次明确打断，有九次及时停播，其中八次最终改对日期。误停率是 30%，打断响应率是 90%，十次打断中改约成功率是 80%。",
+    "boundary": "把最后一项写成八除以九，回答的是“成功停播后又办对了多少”。这和所有打断请求的完成率不同。两条录音只示范重叠情形。",
+    "application": "每次试验标注插话开始、实际停播、工具请求和回执时间，追踪一次误判怎样影响后面的操作。"
+  },
+  "en": {
+    "title": "Testing full-duplex conversations",
+    "question": "What should happen when both sides speak?",
+    "steps": [
+      "Backchannel • Count needless stops.",
+      "Interruption • Time the delay until playback stops.",
+      "Correction • Check the saved booking again."
+    ],
+    "gist": "Track response time, correct stops and task outcomes separately.",
+    "mechanism": "Full duplex lets both parties listen and speak at once. A short overlap could be acknowledgment, a correction or speech directed elsewhere. Score each intent against its expected action.",
+    "example": "Suppose three of ten acknowledgments cause false stops. In ten deliberate interruptions nine stop promptly and eight finish the change. The three rates are 30%, 90% and 80%.",
+    "boundary": "Eight out of nine is conditional on a successful stop. The two recordings only illustrate overlap.",
+    "application": "Mark interruption onset, playback stop, tool request and receipt for each trial."
+  },
+  "status": "published"
+}

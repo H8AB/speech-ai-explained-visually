@@ -1,0 +1,50 @@
+{
+  "id": "55",
+  "number": 55,
+  "unit": "T12-L3",
+  "prerequisites": [
+    "T12-L2"
+  ],
+  "season": 5,
+  "math": [
+    "M07"
+  ],
+  "clips": [
+    "meet",
+    "over"
+  ],
+  "demo": "case55",
+  "sources": [
+    "COST"
+  ],
+  "evidence": "R01",
+  "zh": {
+    "title": "语音服务的单位成本",
+    "question": "一小时能交付的字幕，究竟花了多少钱？",
+    "steps": [
+      "投入　处理十小时录音，一共花了 120 元。",
+      "验收　合格的成品只有八小时。",
+      "核算　每小时成品成本是 15 元。"
+    ],
+    "gist": "先说清什么算合格，再用合格的时长做分母。",
+    "mechanism": "报价单常按上传的音频时长收费。团队交付时关心的是能直接使用的字幕。先约定数字、人名和时间轴的验收标准，再把同一批任务的支出相加。",
+    "example": "一批十小时录音，设备分摊 20 元、模型处理 40 元、存储 10 元、人工复核 50 元，共 120 元。按输入算每小时 12 元。两小时未通过，能交付八小时，每小时就要 15 元。",
+    "boundary": "如果再花 15 元返工，恰好救回一小时，135 元除以九小时，仍为 15 元。若全部不合格，单位成品成本无法计算。",
+    "application": "比较报价时先统一币种、计费单位、声道和复核标准。算例不引用任何厂商的实际单价。"
+  },
+  "en": {
+    "title": "The cost of usable captions",
+    "question": "What does an hour of usable captions cost?",
+    "steps": [
+      "Input • Ten hours of recordings cost 120 yuan.",
+      "Review • Eight hours of captions pass inspection.",
+      "Result • Each usable hour costs 15 yuan."
+    ],
+    "gist": "Set the quality bar before counting usable hours.",
+    "mechanism": "A service may bill input duration. A production team needs usable caption hours. Define acceptance for names, numbers and timing before adding costs.",
+    "example": "For ten hours, allow 20 yuan for equipment, 40 for processing, 10 for storage and 50 for review. The total is 120, or 12 per input hour. Eight accepted hours cost 15 each.",
+    "boundary": "Spending another 15 to recover one hour still gives 135 divided by nine, or 15. Zero accepted hours makes unit cost undefined.",
+    "application": "Compare currency, billing units, channels and review standards. The values are fictional."
+  },
+  "status": "published"
+}

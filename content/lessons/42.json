@@ -1,0 +1,50 @@
+{
+  "id": "42",
+  "number": 42,
+  "unit": "T09-L2",
+  "prerequisites": [
+    "T09-L1",
+    "T10-L2"
+  ],
+  "season": 4,
+  "math": [],
+  "clips": [
+    "change",
+    "receipt",
+    "agent"
+  ],
+  "demo": "case42",
+  "sources": [
+    "BENCH"
+  ],
+  "evidence": "R11",
+  "zh": {
+    "title": "多轮对话与状态更新",
+    "question": "“不，改周四。”原来的地点要重问吗？",
+    "steps": [
+      "先说　周三上午，东门店。",
+      "改口　把周三换成周四。",
+      "确认　周四上午，东门店，对吗？"
+    ],
+    "gist": "只改用户纠正的内容，保留仍然有效的信息。",
+    "mechanism": "系统可以给一次预约保留一张工作表，分别填写日期、时段、地点与确认情况。每轮新话只改有关的格子，同时记下这条信息是从哪句话来的。",
+    "example": "第一段说“周三上午，东门店”，草稿有三个值。第二段说“不，改周四”，日期被替换，上午和东门店暂时保留。客服读回三个值，如果用户答“是的”，草稿才进入已确认状态。",
+    "boundary": "有时日期一变，原来的门店就没空位了。保留用户偏好和确认门店有号是两步，前者不能保证后者。",
+    "application": "比较短停顿和长停顿两版，观察系统能否在两次提交之间保留尚未办完的预约。"
+  },
+  "en": {
+    "title": "Updating a booking in conversation",
+    "question": "“Actually, Thursday.” Do we need the location again?",
+    "steps": [
+      "First request • Wednesday morning, East branch.",
+      "Correction • Replace Wednesday with Thursday.",
+      "Read back • Thursday morning, East branch. Correct?"
+    ],
+    "gist": "Change the corrected field and keep the details that still apply.",
+    "mechanism": "Keep the day, time, location and confirmation status separately. Each turn updates only the relevant fields, with a link to the original words.",
+    "example": "Wednesday morning at the East branch fills three fields. “Actually, Thursday” replaces the day. Read all three back. In this example a subsequent yes marks the draft confirmed.",
+    "boundary": "Availability may change with the day. Keeping a location preference cannot guarantee a free slot.",
+    "application": "Compare the two pauses and check whether an unfinished request survives across turns."
+  },
+  "status": "published"
+}

@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Quiet home caller, then same woman at busy railway station, then reports side by side. No charts or other numbers.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«语音服务的分组评测»
+«总体成功率有九成五，为什么一到车站就难用？»
+«安静处　90 次办成 89 次。»
+«嘈杂处　10 次只办成 6 次。»
+«合在一起　100 次办成 95 次。»
+«嘈杂处只有六成成功，还要看这一组测了多少次。»
+No text cropping. No gibberish. Any waveforms are schematic. 

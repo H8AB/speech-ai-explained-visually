@@ -1,0 +1,51 @@
+{
+  "id": "68",
+  "number": 68,
+  "unit": "T08-L5",
+  "prerequisites": [
+    "T08-L4",
+    "T11-L4"
+  ],
+  "season": 6,
+  "math": [
+    "M08"
+  ],
+  "clips": [
+    "mixed",
+    "code"
+  ],
+  "demo": "case68",
+  "sources": [
+    "NIST"
+  ],
+  "evidence": "R03",
+  "zh": {
+    "title": "方言与低资源语言评测",
+    "question": "能听出是哪种方言，为什么还写不出原话？",
+    "steps": [
+      "分类　判断录音属于哪个类别。",
+      "转写　按约定的写法逐字核对。",
+      "分组　列出各组人数和错误，别漏掉小组。"
+    ],
+    "gist": "同一份录音，两项任务要分别计分。",
+    "mechanism": "把一段话分到某个方言类别，只需给出一个标签。把话写出来则要逐字听懂，还要先约定地方词、异体字和夹杂外语的写法。类别猜对不等于转写正确。",
+    "example": "一个虚构测试集里，甲组 900 个参考字错 45 个，乙组 100 个字错 25 个。合并算，70 除以 1000 是 7%。若每组同样重要，分别求 5% 和 25% 再取平均，得到 15%。",
+    "boundary": "两个平均值都能用，问题不同。字数也代替不了人数。播放器用普通话夹字母说明书写规则，没有冒充方言样本。",
+    "application": "同时公布各组独立说话人数、地区范围、测试集隔离办法和可接受写法。"
+  },
+  "en": {
+    "title": "Evaluating dialect recognition",
+    "question": "Does naming a dialect mean you can transcribe it?",
+    "steps": [
+      "Classify • Identify a dialect category.",
+      "Transcribe • Score the words using agreed spelling rules.",
+      "Report • Show speaker counts and errors for each group."
+    ],
+    "gist": "Score both tasks separately on the same recordings.",
+    "mechanism": "Dialect classification returns a label. Transcription also needs local vocabulary and an agreed way to write regional terms and mixed-language speech.",
+    "example": "Group A has 45 errors in 900 characters. Group B has 25 in 100. Pooling gives 70 out of 1,000, or 7%. Giving each group equal weight averages 5% and 25% to get 15%.",
+    "boundary": "The averages answer different questions. Character counts cannot replace speaker counts. The player demonstrates mixed writing in Mandarin only.",
+    "application": "Report independent speakers, regional coverage, test separation and accepted spellings by group."
+  },
+  "status": "published"
+}

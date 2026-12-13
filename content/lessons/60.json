@@ -1,0 +1,53 @@
+{
+  "id": "60",
+  "number": 60,
+  "unit": "T12-L4",
+  "prerequisites": [
+    "T12-L3",
+    "T02-L4",
+    "T03-L4",
+    "T06-L4"
+  ],
+  "season": 5,
+  "math": [
+    "M07"
+  ],
+  "clips": [
+    "meet",
+    "dry"
+  ],
+  "demo": "case60",
+  "sources": [
+    "COST"
+  ],
+  "evidence": "R04",
+  "zh": {
+    "title": "端侧、云端与混合部署",
+    "question": "网络中断，会议字幕还能留下什么？",
+    "steps": [
+      "端侧　设备自己转写，先看算力够不够。",
+      "云端　远程处理，先看断网时怎么办。",
+      "混合　现场留初稿，恢复连接后再校订。"
+    ],
+    "gist": "先定断网时必须保住的功能，再比较成本。",
+    "mechanism": "会议室要在断网时继续显示字幕，就得有本地识别能力。若允许会后补齐，设备也可以只录音，联网后再交给远端。混合方案可以保存现场初稿，空闲时再做精校。",
+    "example": "假设三种月费分别为端侧 600 元、云端每小时 8 元、混合每月 240 元加每小时 4 元。每月用 80 小时，依次是 600、640、560 元。若要求断网出字，先排除这个只支持联网的云端方案。",
+    "boundary": "这是同等验收质量下的简化比较，尚未加入硬件故障、并发、备份和迁移。两场会同时开，单机也可能排队。",
+    "application": "写采购方案时，先演练网络中断、存储不足和用户撤回共享，再重算总费用。"
+  },
+  "en": {
+    "title": "On-device, cloud and hybrid systems",
+    "question": "What captions survive an outage?",
+    "steps": [
+      "On device • Check local capacity.",
+      "In the cloud • Plan for a broken connection.",
+      "Hybrid • Keep a local draft and revise it later."
+    ],
+    "gist": "Define what must survive offline before comparing costs.",
+    "mechanism": "Live captions during an outage require local recognition. If delayed captions suffice, capture locally and upload later. A hybrid service can refine a local draft.",
+    "example": "Suppose monthly costs in yuan are 600 locally, 8 per hour remotely, or 240 plus 4 per hour for hybrid. At 80 hours they cost 600, 640 and 560. A live offline requirement also excludes this cloud-only design.",
+    "boundary": "The rates assume equal accepted quality and omit repairs, peak load, backups and migration.",
+    "application": "Test disconnection, full storage and withdrawn sharing before finalizing a cost comparison."
+  },
+  "status": "published"
+}

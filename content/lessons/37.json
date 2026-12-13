@@ -1,0 +1,52 @@
+{
+  "id": "37",
+  "number": 37,
+  "unit": "T10-L2",
+  "prerequisites": [
+    "T10-L1",
+    "T05-L2"
+  ],
+  "season": 4,
+  "math": [
+    "M05",
+    "M06"
+  ],
+  "clips": [
+    "change"
+  ],
+  "demo": "case37",
+  "sources": [
+    "WAV",
+    "BOOK"
+  ],
+  "evidence": "R07",
+  "zh": {
+    "title": "语音模型的训练与推理",
+    "question": "语音模型怎样学会听懂“周四”？",
+    "steps": [
+      "预训练　遮住一段声音，让模型根据上下文猜。",
+      "微调　用标好的文字核对预测，逐步调整参数。",
+      "推理　收到新来电，用学到的参数转写。"
+    ],
+    "gist": "听到新的一句话，模型通常不会当场重学一遍。",
+    "mechanism": "人听见“周……”会猜接下来的字。以 wav2vec 2.0 为例，预训练时遮住一段声音特征，让模型从候选中找回相应的声音表示。用录音本身构造学习目标，叫自监督学习。之后才用带文字的录音练习转写。",
+    "example": "只看“周四”的最后一个字。假设两次训练中，正确字的预测概率从 0.2 升到 0.8。用负对数衡量这一步的损失，约从 1.61 降到 0.22。训练程序根据梯度小步调整参数，让损失有机会下降。",
+    "boundary": "这是单个目标的简化算例。实际转写还要处理声音和文字的对齐。新来电中的“周四”会用已学参数推断，不能据此说模型记住了这个人。",
+    "application": "读模型说明时，分别看预训练用了哪些声音、微调用了哪些标注、评测留出了哪些人。"
+  },
+  "en": {
+    "title": "Training and inference",
+    "question": "How does a model learn to hear “Thursday”?",
+    "steps": [
+      "Pretraining • Predict a hidden sound from its context.",
+      "Fine-tuning • Use transcripts to adjust the model.",
+      "Inference • Apply the learned model to a new call."
+    ],
+    "gist": "A new call usually leaves the learned parameters unchanged.",
+    "mechanism": "In wav2vec 2.0, the model sees masked features and learns to pick the corresponding sound representation from alternatives. The audio supplies its own targets. Transcripts then teach the model to map speech to writing.",
+    "example": "Consider just the last character of Thursday. Raising its predicted probability from 0.2 to 0.8 lowers the negative log loss from 1.61 to 0.22. Training takes small gradient steps to reduce loss.",
+    "boundary": "A real recognizer also needs alignment. Inference normally uses the learned parameters without updating them for the caller.",
+    "application": "Look for separate descriptions of pretraining speech, labeled fine-tuning data and held-out speakers."
+  },
+  "status": "published"
+}

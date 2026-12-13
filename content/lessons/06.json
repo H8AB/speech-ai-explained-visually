@@ -13,7 +13,7 @@
     "VAD"
   ],
   "evidence": "R09",
-  "status": "local",
+  "status": "published",
   "zh": {
     "title": "语音对话中的停顿与断句",
     "question": "为什么我还没说完，助手就接话了？",

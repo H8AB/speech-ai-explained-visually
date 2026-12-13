@@ -1,0 +1,53 @@
+{
+  "id": "51",
+  "number": 51,
+  "unit": "T03-L3",
+  "prerequisites": [
+    "T03-L2",
+    "T05-L3"
+  ],
+  "season": 5,
+  "math": [
+    "M02",
+    "M06"
+  ],
+  "clips": [
+    "numbers",
+    "gust",
+    "gate"
+  ],
+  "demo": "case51",
+  "sources": [
+    "DNS"
+  ],
+  "evidence": "R14",
+  "zh": {
+    "title": "通话降噪前后的语音对比",
+    "question": "风声小了，“十四”还能听清吗？",
+    "steps": [
+      "干净录音　先听“十四”和“四十”的开头。",
+      "加进风声　轻辅音容易被盖住。",
+      "处理之后　再听开头，核对数字有没有变。"
+    ],
+    "gist": "把时间和音量对齐，再听降噪有没有伤到人声。",
+    "mechanism": "有些降噪方法把声音切成小块，估计每块要保留多少。轻辅音和风声都可能能量较低。若只看强弱，压低风声时也会压低发音开头。",
+    "example": "先听干净的“十四、四十”，再听加了风声的版本。最后一版每 20 毫秒看一次均方根幅度，低于 0.085 的块把振幅降至 16%，随后把整段的均方根调回带噪版水平。比较两个数字开头的摩擦声。",
+    "boundary": "演示使用简单噪声门。整体均方根相同，听起来未必一样响。这里没有运行神经降噪或真实听写测试。",
+    "application": "在报数业务里，除了听背景是否安静，还要把关键数字单独抄下来核对。"
+  },
+  "en": {
+    "title": "Listening after noise reduction",
+    "question": "Did the filter keep the number clear?",
+    "steps": [
+      "Clean • Listen to the starts of fourteen and forty in Mandarin.",
+      "Noisy • Airflow can mask quiet consonants.",
+      "Processed • Replay the starts and check both numbers."
+    ],
+    "gist": "Match timing and level before judging what was lost.",
+    "mechanism": "Quiet consonants and airflow can both have low energy. A gate that uses level alone may suppress the start of a word along with the noise.",
+    "example": "Compare Mandarin fourteen and forty. The last clip tests 20 ms blocks. Below an RMS amplitude of 0.085 the gain falls to 16%. We then match overall RMS to the noisy clip. Replay the consonants.",
+    "boundary": "Matching RMS does not guarantee equal perceived loudness. This is a simple gate. No neural enhancement or recognition service ran.",
+    "application": "For spoken numbers, check exact digits as well as background quality."
+  },
+  "status": "published"
+}

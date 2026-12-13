@@ -1,0 +1,54 @@
+{
+  "id": "48",
+  "number": 48,
+  "unit": "T09-L4",
+  "prerequisites": [
+    "T09-L3",
+    "T05-L4",
+    "T11-L4"
+  ],
+  "season": 4,
+  "math": [
+    "M07"
+  ],
+  "clips": [
+    "change",
+    "agent",
+    "receipt"
+  ],
+  "demo": "case48",
+  "sources": [
+    "BOOK",
+    "BENCH"
+  ],
+  "evidence": "R05",
+  "zh": {
+    "title": "语音对话系统的架构选择",
+    "question": "哪条处理路线更适合电话改约？",
+    "steps": [
+      "分步处理　先转写，再处理请求，最后合成回答。",
+      "直接语音对话　模型接收声音，也能生成声音。",
+      "共同核对　写入预约后，都要查回日期。"
+    ],
+    "gist": "比较等待时间，也要看出错后能否查清和接管。",
+    "mechanism": "分步系统先识别文字，再更新对话和调用工具，最后把答复读出来。直接语音模型可以利用重音、犹豫等声音线索，同时生成口头答复。两种路线都可以外接业务服务。",
+    "example": "模拟 100 次改约。分步方案花 90 元，查回正确且无重复的有 90 次，平均每次成功 1 元。直接语音方案花 108 元，成功 96 次，约 1.13 元一次。若六次额外成功都省去人工回拨，再把回拨成本算回来。",
+    "boundary": "这些是假设数字。直接语音也能附带转写，分步系统也能传递声学特征。要按具体实现核对可查的证据和实际等待。",
+    "application": "在两条路线都插入同一处改口和回执超时，观察能否暂停、查回、再交给人工继续。"
+  },
+  "en": {
+    "title": "Designing a voice assistant",
+    "question": "Which design fits a booking call?",
+    "steps": [
+      "Pipeline • Transcribe, decide and synthesize.",
+      "Speech to speech • A model hears and generates audio.",
+      "Shared check • Read the saved date from the booking service."
+    ],
+    "gist": "Compare response time, traceability and human handoff.",
+    "mechanism": "A pipeline can expose recognition, dialogue state and synthesis separately. A speech-to-speech model can use acoustic cues directly. Both can call the same booking service.",
+    "example": "Across 100 simulated calls, a pipeline costs 90 yuan for 90 verified successes. A direct system costs 108 for 96. That is 1.00 versus roughly 1.13 yuan per success. Now consider callbacks avoided by six additional successes.",
+    "boundary": "These are invented figures. A direct model may also emit text, and a pipeline may carry acoustic features.",
+    "application": "Inject the same correction and lost reply into both paths. Compare recovery, traces and staff handoff."
+  },
+  "status": "published"
+}

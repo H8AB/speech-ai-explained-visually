@@ -1,0 +1,51 @@
+{
+  "id": "41",
+  "number": 41,
+  "unit": "T11-L3",
+  "prerequisites": [
+    "T11-L2",
+    "T10-L3"
+  ],
+  "season": 4,
+  "math": [
+    "M08"
+  ],
+  "clips": [
+    "plain",
+    "fan"
+  ],
+  "demo": "case41",
+  "sources": [
+    "SPLIT"
+  ],
+  "evidence": "R03",
+  "zh": {
+    "title": "语音服务的分组评测",
+    "question": "总体成功率有九成五，为什么一到车站就难用？",
+    "steps": [
+      "安静处　90 次办成 89 次。",
+      "嘈杂处　10 次只办成 6 次。",
+      "合在一起　100 次办成 95 次。"
+    ],
+    "gist": "嘈杂处只有六成成功，还要看这一组测了多少次。",
+    "mechanism": "总成绩受顾客从哪里打来影响。安静的来电越多，安静组的表现对总数影响越大。把同一批结果按环境重新排一遍，车站里的麻烦才看得见。",
+    "example": "安静处 90 次成功 89 次，嘈杂处 10 次成功 6 次。合计 95 次成功。若将来的来电一半来自车站，假设两组表现不变，预计成功率约为 79.4%。调整滑杆可以看不同来电构成。",
+    "boundary": "车站只有十次，增减一次成功就改变十个百分点。这里是教学数据，音频只演示背景变化。换一座车站还要重测。",
+    "application": "产品报告应同时放出分组人数、任务次数和失败类型。一个人反复拨打也会影响估计。"
+  },
+  "en": {
+    "title": "Evaluating speech by group",
+    "question": "Why does a service rated 95% struggle at the station?",
+    "steps": [
+      "Quiet • 89 successes in 90 attempts.",
+      "Noisy • 6 successes in 10 attempts.",
+      "Overall • 95 successes in 100 attempts."
+    ],
+    "gist": "The noisy group scored 60% on just ten attempts.",
+    "mechanism": "The overall rate weights each setting by how often it occurs. A quiet majority can hide trouble at a station.",
+    "example": "Suppose 89 of 90 quiet calls and 6 of 10 noisy calls succeed. Overall success is 95%. If half of future calls are noisy and both group rates hold, expected success falls to about 79.4%.",
+    "boundary": "One noisy success changes that group by ten percentage points. These are hypothetical counts. The clips illustrate background changes only.",
+    "application": "Report callers as well as attempts. Repeated calls by one person may be correlated."
+  },
+  "status": "published"
+}

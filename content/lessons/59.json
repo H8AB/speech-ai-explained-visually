@@ -1,0 +1,52 @@
+{
+  "id": "59",
+  "number": 59,
+  "unit": "T06-L4",
+  "prerequisites": [
+    "T06-L3",
+    "T11-L2"
+  ],
+  "season": 5,
+  "math": [
+    "M06"
+  ],
+  "clips": [
+    "over",
+    "meet"
+  ],
+  "demo": "case59",
+  "sources": [
+    "DER",
+    "DIAR"
+  ],
+  "evidence": "R01",
+  "zh": {
+    "title": "说话人区分错误率",
+    "question": "会议里谁说了多久，怎么算错？",
+    "steps": [
+      "漏检　有人说话，却没记下来。",
+      "误报　没人说话，却标了发言。",
+      "混淆　甲说的话记在了乙名下。"
+    ],
+    "gist": "把错误时长加起来，除以参考发言人总时长。",
+    "mechanism": "对齐参考时间轴和模型输出，先给临时说话人标签找最佳对应，再累计漏检、误报和混淆的发言人时长。重叠算入时，两个人同时说一秒，分母贡献两秒。",
+    "example": "在一份独立的教学记录里，参考共 100 人秒。漏检 4、误报 2、混淆 6，错误率是 12%。若略去边界附近的片段，剩 90 人秒，三类错误分别剩 2、1、5，约为 8.9%。",
+    "boundary": "两次使用相同模型输出。只去掉分子的错误、忘了调整分母会算错。播放器里的重叠片段用于解释人秒，与这张百分比表分开。",
+    "application": "报告说话人区分错误率时，写明边界容差、重叠策略和评分区间，再比较两个系统。"
+  },
+  "en": {
+    "title": "Speaker diarization error rate",
+    "question": "How do we score who spoke when?",
+    "steps": [
+      "Miss • A voice goes unmarked.",
+      "False alarm • Silence is labeled as speech.",
+      "Confusion • One speaker is labeled as another."
+    ],
+    "gist": "Divide total error time by reference speaker time.",
+    "mechanism": "Map anonymous speaker labels to the reference. Add missed, false-alarm and confused speaker time. When overlap is counted, two simultaneous voices contribute two speaker-seconds per second.",
+    "example": "In a separate example, 4 missed, 2 false and 6 confused seconds over 100 give 12%. Excluding boundaries leaves 2, 1 and 5 over 90, about 8.9%.",
+    "boundary": "The same predictions receive different scores. Adjust the denominator as well. The short mix illustrates speaker time, separate from these counts.",
+    "application": "Report collar width, overlap handling and scoring regions when comparing diarization error rates."
+  },
+  "status": "published"
+}

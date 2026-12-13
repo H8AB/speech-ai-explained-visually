@@ -130,6 +130,73 @@ for ix,f in enumerate([392,523.25,440,329.63,392,523.25,659.26,587.33,440,392,29
 music=fade(peak(music,.43))
 for key,z,e,gain in [('music','音乐较强','Louder music',1),('duck','音乐减弱','Softer music',.2)]:
     single(key,z,e,case*.67+music*gain,'三号厅，B 一二展柜。〔配乐〕','Hall three, case B one two. [Music]')
+# Series 4–6. All roles and service events are fictional.
+def phrase(key,z,e,words,meaning,**opts):
+    single(key,z,e,say(words,**opts),words+'。',meaning)
+wed=say('周三上午，东门店')
+thu=say('不，改周四')
+parts=[(wed,'周三上午，东门店。','Wednesday morning, East branch.'),(thu,'不，改周四。','Actually, make it Thursday.')]
+series('change','中途改口','Correction',parts,.45)
+series('hesitate','长停顿','Long pause',parts,1.25)
+phrase('receipt','确认结果','Read-back','周四上午，东门店，对吗','Thursday morning, East branch. Correct?',pitch=64)
+phrase('order','改约原话','Booking request','小林改约到周四','Move Lin’s booking to Thursday.')
+phrase('term','门店名','Branch name','请转海棠路店','Please put me through to the Haitang Road branch.')
+phrase('common','普通词','Ordinary phrase','请问海棠花开了吗','Are the crabapple trees in bloom?')
+series('gallery','导览原话','Gallery warning',[(say('三号厅'),'三号厅……','Hall Three…'),(say('先别进'),'先别进。','Do not go in yet.'),(say('请去二号厅'),'请去二号厅。','Please go to Hall Two.')],.24)
+series('agent','先确认再改约','Confirmation',[(cn2('您是要改到周四吗'),'客服 · 您是要改到周四吗？','Agent · Do you want Thursday?'),(say('是的'),'顾客 · 是的。','Caller · Yes.')],.29)
+
+line=say('下午两点，会议室见')
+n=len(line)
+def rms(z):return np.sqrt(np.mean(z**2))
+air=hum(n)
+air=air*rms(line)/(rms(air)*np.sqrt(10))
+assert np.max(np.abs(line+air))<.97
+def meeting_clip(key,z,e,sound,suffix='',english=''):
+    single(key,z,e,sound,'下午两点，会议室见。'+suffix,'See you in the meeting room at two.'+english)
+meeting_clip('closemic','近处','Near',line+air,'〔风扇声〕',' [Fan]')
+meeting_clip('faraway','远处','Far',.5*line+air,'〔风扇声〕',' [Fan]')
+meeting_clip('dry','单独人声','Voice alone',line)
+single('onlyfan','单独底噪','Noise only',air,'〔只有风扇声〕','[Fan only]')
+# Echo is a delayed copy of the remote channel. Known delays simplify this example.
+far=cn2('大家好')
+def delayed(x,ms):
+    off=int(R*ms/1000)
+    return np.pad(x,(off,max(n-len(x)-off,0)))[:n]
+echo=delayed(far,110)*.58
+def echo_clip(k,z,e,g):
+    save(k,z,e,[(0,line,'近端 · 下午两点，会议室见。','Local · See you in the meeting room at two.'),(1760,far,'回声 · 大家好。','Echo · Hello, everyone.')],R,line+echo*g)
+echo_clip('echoin','带回声','With echo',1)
+echo_clip('echoleft','减去估计回声','After subtraction',.15)
+single('farref','播放参考','Playback reference',far,'远端 · 大家好。','Remote · Hello, everyone.')
+# Identical numbers at identical offsets. Apply a crude gate, not a neural model.
+a14=say('十四')
+a40=say('四十')
+numvoice=seq(a14,.45,a40)
+wind=hum(len(numvoice))*.52
+numin=numvoice+wind
+numgate=numin.copy()
+for i in range(0,len(numgate),320):
+    y=numgate[i:i+320]
+    if rms(y)<.085:y*=.16
+numgate*=rms(numin)/rms(numgate)
+for k,z,e,track in [('numbers','原始数字','Clean numbers',numvoice),('gust','加入风声','Wind added',numin),('gate','简单噪声门','Simple gate',numgate)]:
+    save(k,z,e,[(0,a14,'十四。','Fourteen.'),(len(a14)+7200,a40,'四十。','Forty.')],R,track)
+chop=line.copy()
+for off in [6400,6720,7040,13120,13440,19200]:
+    chop[off:off+320]=0
+meeting_clip('drop','缺失片段','Missing packets',chop,'〔间断〕',' [Dropouts]')
+# A controlled overlap with the same assistant turn.
+response=cn2('我再核对一下您的预约日期')
+for k,z,e,words,meaning in [('back','简短附和','Backchannel','嗯','Mm-hm.'),('barge','打断纠正','Interruption','等等，改周四','Wait, make it Thursday.')]:
+    speech=say(words)
+    save(k,z,e,[(0,response*.85,'客服 · 我再核对一下您的预约日期。','Agent · Let me check the date again.'),(12800,speech,'顾客 · '+words+'。','Caller · '+meaning)])
+series('fine','两种说法','Two readings',[(say('行吧','cmn',175,68),'行吧。〔较快〕','Fine. [Faster]'),(say('行吧','cmn',105,35),'行吧。〔较慢〕','Fine. [Slower]')],.35)
+quiet=.10*line+air
+meeting_clip('faint','微弱语音','Faint speech',quiet,'〔伴有风扇声〕',' [Fan]')
+# Illustrate coarse time-domain quantization only.
+meeting_clip('rounded','粗量化','Coarse quantization',np.round(line*16)/16,'〔粗量化〕',' [Coarsely quantized]')
+
+
 (D/'catalog.json').write_text(json.dumps(assets,ensure_ascii=False,indent=2)+'\n')
 print('audio files',len(assets))
 

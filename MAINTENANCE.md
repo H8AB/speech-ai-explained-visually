@@ -9,7 +9,7 @@
 3. 改声音时检查 [catalog.json](docs/audio/catalog.json) 中的采样点，再核对所有共用片段的课文。例子里的 320 毫秒由两条声音的边界相减得到，更换混音后也要更新核对值。
 4. 运行构建，打开两种语言课页，核对主图、读音、时间轴、字幕和资料版次。将原稿和 `docs/` 的改动一起保存。
 
-[原始蓝图](curriculum/blueprint.json)和 `docs/plan.html` 记录立项时的计划。进度以 `curriculum/releases.json` 为准。继续制作第四期时保留既有编号，并同步扩展 `scripts/site.py`、`scripts/build.py` 及 `site/course.js` 中本版的期数、范围、素材数量、导航和案例验收值。
+[原始蓝图](curriculum/blueprint.json)和 `docs/plan.html` 记录立项时的计划。进度以 `curriculum/releases.json` 为准。六期 72 课已完成。保留现有单元编号和页面地址，新增专题单独登记。
 
 ## 怎样保持信息可查
 
@@ -24,7 +24,7 @@
 python3 scripts/build.py
 python3 scripts/build.py --check --due
 python3 examples/pause.py | diff -u examples/expected.txt -
-python3 scripts/build.py --check --as-of 2027-01-12
+python3 scripts/build.py --check --as-of 2027-01-13
 ```
 
 常规构建生成两种语言课页、目录、原规划和 VTT。带 `--check` 时在临时目录从输入文件重建，逐文件比对网页、字幕与素材，检查课程关系、样本范围和本地链接。检查不请求外部网站。加 `--due` 后有待复核记录时退出状态为 2，方便在日志中追踪。

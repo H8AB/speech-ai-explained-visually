@@ -1,0 +1,53 @@
+{
+  "id": "50",
+  "number": 50,
+  "unit": "T03-L2",
+  "prerequisites": [
+    "T03-L1"
+  ],
+  "season": 5,
+  "math": [
+    "M04"
+  ],
+  "clips": [
+    "echoin",
+    "echoleft",
+    "farref",
+    "dry"
+  ],
+  "demo": "case50",
+  "sources": [
+    "ARRAY",
+    "AEC"
+  ],
+  "evidence": "R04",
+  "zh": {
+    "title": "麦克风阵列与回声消除",
+    "question": "会议室里，自己的声音怎么又回来了？",
+    "steps": [
+      "话筒阵列　同一句话到达两支话筒有先后。",
+      "对齐相加　让目标方向的声音更突出。",
+      "消回声　用扬声器的播放信号估计回声，再减去。"
+    ],
+    "gist": "阵列利用到达时间差，消回声还要用到播放参考。",
+    "mechanism": "两支话筒离说话人远近不同。把先收到的声音稍微推迟，再把两路相加，可以突出某个方向。处理扬声器回声时，还能利用本机刚播出的信号，估计它经过房间后混进话筒的样子。",
+    "example": "假设路程差 17 厘米，声速按每秒 340 米算，时间差是 0.5 毫秒，在 16 千赫下是 8 个采样点。另听回声示例，远端“大家好”延迟 110 毫秒混入。减去已知回声振幅的 85%，还剩 15%。",
+    "boundary": "两个例子分别演示方向与回声。音频是单声道混音，已知回声副本。真实会议里，移动电脑、对方和自己同时说话都会增加估计难度。",
+    "application": "评价会议设备时，安排一次双方同时开口，听回声减弱后本地声音是否也被压掉。"
+  },
+  "en": {
+    "title": "Microphone arrays and echo control",
+    "question": "Why do I hear my voice coming back?",
+    "steps": [
+      "Array • The voice reaches two microphones at different times.",
+      "Align and add • Favor the desired direction.",
+      "Echo control • Estimate echo from the playback signal and subtract it."
+    ],
+    "gist": "An array uses timing. Echo cancellation also uses a playback reference.",
+    "mechanism": "Two microphones receive the same voice at slightly different times. Delaying one before summation can favor a direction. Echo control also uses a copy of speaker playback to predict what returns to the mic.",
+    "example": "A 17 cm path difference at 340 m/s gives 0.5 ms, or 8 samples at 16 kHz. In a separate mono mix, a remote greeting returns 110 ms late. Removing 85% of its amplitude leaves 15%.",
+    "boundary": "The mix uses a known echo. Moving the device and talking simultaneously make real estimation harder.",
+    "application": "Include double talk in tests and listen for local speech that disappears with the echo."
+  },
+  "status": "published"
+}

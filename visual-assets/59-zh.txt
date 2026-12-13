@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Same two speakers at a meeting in three scenes. A missed speaking face, empty mic wrongly lit, final incorrect name attribution with two face badges. No letters on badges.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«说话人区分错误率»
+«会议里谁说了多久，怎么算错？»
+«漏检　有人说话，却没记下来。»
+«误报　没人说话，却标了发言。»
+«混淆　甲说的话记在了乙名下。»
+«把错误时长加起来，除以参考发言人总时长。»
+No text cropping. No gibberish. Any waveforms are schematic. 

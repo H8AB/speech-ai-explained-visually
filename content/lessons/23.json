@@ -18,7 +18,7 @@
     "DIAR"
   ],
   "evidence": "R01",
-  "status": "local",
+  "status": "published",
   "zh": {
     "title": "说话人特征与聚类",
     "question": "四段发言，怎样归到两个人名下？",

@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Close-up of a phone speaker, a listener in a busy office, two people talking with respect. Neutral expressions, no emotion meters or verdict.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«语音情感识别的局限»
+«听见一句“行吧”，就能断定对方不高兴吗？»
+«声音　可以测量音高、时长和停顿。»
+«印象　听者会结合前后文作判断。»
+«本人感受　还得听说话人自己怎么说。»
+«声音提供线索，不能替一个人断定心情。»
+No text cropping. No gibberish. Any waveforms are schematic. 

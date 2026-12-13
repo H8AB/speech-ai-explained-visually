@@ -1,0 +1,53 @@
+{
+  "id": "49",
+  "number": 49,
+  "unit": "T03-L1",
+  "prerequisites": [
+    "T03-L0",
+    "T02-L1"
+  ],
+  "season": 5,
+  "math": [
+    "M02"
+  ],
+  "clips": [
+    "closemic",
+    "faraway",
+    "dry",
+    "onlyfan"
+  ],
+  "demo": "case49",
+  "sources": [
+    "MIT"
+  ],
+  "evidence": "R04",
+  "zh": {
+    "title": "信噪比与麦克风距离",
+    "question": "离话筒近一点，比调高音量有用吗？",
+    "steps": [
+      "远处　人声弱，风扇还在响。",
+      "靠近　保持增益，直达话筒的人声变强。",
+      "一起放大　人声和噪声同时变强，比例不变。"
+    ],
+    "gist": "在同一段时间里，比较人声和噪声的功率。",
+    "mechanism": "话筒同时收到人声和风扇声。先在同一段时间里分别求两条独立声轨的样本平方平均值，把它当作功率。人声功率除以噪声功率，取常用对数再乘十，就是这里的信噪比分贝值。",
+    "example": "近处版本把人声功率设为风扇的 10 倍，信噪比是 10 分贝。远处版本保持风扇不变，人声振幅减半，功率变成四分之一，信噪比约 4 分贝。把混音整体放大两倍，比例照旧。",
+    "boundary": "这里用数字缩放模拟直达声，没在真实房间移动话筒。只有混合录音时可以从无人说话的时段估计底噪，前提是背景足够稳定。",
+    "application": "会议室验收先固定增益和说话内容，再换位置录一轮，另留一段现场底噪。"
+  },
+  "en": {
+    "title": "Distance and signal-to-noise ratio",
+    "question": "Does moving closer beat turning up the gain?",
+    "steps": [
+      "Far away • The voice competes with a fan.",
+      "Closer • A stronger voice reaches the same microphone.",
+      "More gain • Both sounds grow. Their ratio stays the same."
+    ],
+    "gist": "Compare voice and noise power over the same interval.",
+    "mechanism": "Compute mean squared samples for the separate speech and fan tracks over the same interval. Ten times the base-ten logarithm of their power ratio gives SNR in decibels.",
+    "example": "Speech starts at ten times the noise power, or 10 dB. Halving speech amplitude quarters its power. With the same fan that gives about 4 dB. Raising gain on both preserves their ratio.",
+    "boundary": "We scale the direct voice digitally. With a single recording, a quiet gap can estimate noise only if the background stays similar.",
+    "application": "Keep gain and words fixed when comparing seats. Record a sample of ambient noise too."
+  },
+  "status": "published"
+}

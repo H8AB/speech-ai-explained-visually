@@ -604,5 +604,419 @@
         "Hall three, case B one two. [Music]"
       ]
     ]
+  },
+  "change": {
+    "zh": "中途改口",
+    "en": "Correction",
+    "sr": 16000,
+    "samples": 66759,
+    "spans": [
+      [
+        0,
+        39550,
+        "周三上午，东门店。",
+        "Wednesday morning, East branch."
+      ],
+      [
+        46750,
+        66759,
+        "不，改周四。",
+        "Actually, make it Thursday."
+      ]
+    ]
+  },
+  "hesitate": {
+    "zh": "长停顿",
+    "en": "Long pause",
+    "sr": 16000,
+    "samples": 79559,
+    "spans": [
+      [
+        0,
+        39550,
+        "周三上午，东门店。",
+        "Wednesday morning, East branch."
+      ],
+      [
+        59550,
+        79559,
+        "不，改周四。",
+        "Actually, make it Thursday."
+      ]
+    ]
+  },
+  "receipt": {
+    "zh": "确认结果",
+    "en": "Read-back",
+    "sr": 16000,
+    "samples": 47639,
+    "spans": [
+      [
+        0,
+        47639,
+        "周四上午，东门店，对吗。",
+        "Thursday morning, East branch. Correct?"
+      ]
+    ]
+  },
+  "order": {
+    "zh": "改约原话",
+    "en": "Booking request",
+    "sr": 16000,
+    "samples": 31827,
+    "spans": [
+      [
+        0,
+        31827,
+        "小林改约到周四。",
+        "Move Lin’s booking to Thursday."
+      ]
+    ]
+  },
+  "term": {
+    "zh": "门店名",
+    "en": "Branch name",
+    "sr": 16000,
+    "samples": 31938,
+    "spans": [
+      [
+        0,
+        31938,
+        "请转海棠路店。",
+        "Please put me through to the Haitang Road branch."
+      ]
+    ]
+  },
+  "common": {
+    "zh": "普通词",
+    "en": "Ordinary phrase",
+    "sr": 16000,
+    "samples": 37374,
+    "spans": [
+      [
+        0,
+        37374,
+        "请问海棠花开了吗。",
+        "Are the crabapple trees in bloom?"
+      ]
+    ]
+  },
+  "gallery": {
+    "zh": "导览原话",
+    "en": "Gallery warning",
+    "sr": 16000,
+    "samples": 65984,
+    "spans": [
+      [
+        0,
+        16135,
+        "三号厅……",
+        "Hall Three…"
+      ],
+      [
+        19975,
+        35984,
+        "先别进。",
+        "Do not go in yet."
+      ],
+      [
+        39824,
+        65984,
+        "请去二号厅。",
+        "Please go to Hall Two."
+      ]
+    ]
+  },
+  "agent": {
+    "zh": "先确认再改约",
+    "en": "Confirmation",
+    "sr": 16000,
+    "samples": 40414,
+    "spans": [
+      [
+        0,
+        28701,
+        "客服 · 您是要改到周四吗？",
+        "Agent · Do you want Thursday?"
+      ],
+      [
+        33341,
+        40414,
+        "顾客 · 是的。",
+        "Caller · Yes."
+      ]
+    ]
+  },
+  "closemic": {
+    "zh": "近处",
+    "en": "Near",
+    "sr": 16000,
+    "samples": 42066,
+    "spans": [
+      [
+        0,
+        42066,
+        "下午两点，会议室见。〔风扇声〕",
+        "See you in the meeting room at two. [Fan]"
+      ]
+    ]
+  },
+  "faraway": {
+    "zh": "远处",
+    "en": "Far",
+    "sr": 16000,
+    "samples": 42066,
+    "spans": [
+      [
+        0,
+        42066,
+        "下午两点，会议室见。〔风扇声〕",
+        "See you in the meeting room at two. [Fan]"
+      ]
+    ]
+  },
+  "dry": {
+    "zh": "单独人声",
+    "en": "Voice alone",
+    "sr": 16000,
+    "samples": 42066,
+    "spans": [
+      [
+        0,
+        42066,
+        "下午两点，会议室见。",
+        "See you in the meeting room at two."
+      ]
+    ]
+  },
+  "onlyfan": {
+    "zh": "单独底噪",
+    "en": "Noise only",
+    "sr": 16000,
+    "samples": 42066,
+    "spans": [
+      [
+        0,
+        42066,
+        "〔只有风扇声〕",
+        "[Fan only]"
+      ]
+    ]
+  },
+  "echoin": {
+    "zh": "带回声",
+    "en": "With echo",
+    "sr": 16000,
+    "samples": 42066,
+    "spans": [
+      [
+        0,
+        42066,
+        "近端 · 下午两点，会议室见。",
+        "Local · See you in the meeting room at two."
+      ],
+      [
+        1760,
+        13636,
+        "回声 · 大家好。",
+        "Echo · Hello, everyone."
+      ]
+    ]
+  },
+  "echoleft": {
+    "zh": "减去估计回声",
+    "en": "After subtraction",
+    "sr": 16000,
+    "samples": 42066,
+    "spans": [
+      [
+        0,
+        42066,
+        "近端 · 下午两点，会议室见。",
+        "Local · See you in the meeting room at two."
+      ],
+      [
+        1760,
+        13636,
+        "回声 · 大家好。",
+        "Echo · Hello, everyone."
+      ]
+    ]
+  },
+  "farref": {
+    "zh": "播放参考",
+    "en": "Playback reference",
+    "sr": 16000,
+    "samples": 11876,
+    "spans": [
+      [
+        0,
+        11876,
+        "远端 · 大家好。",
+        "Remote · Hello, everyone."
+      ]
+    ]
+  },
+  "numbers": {
+    "zh": "原始数字",
+    "en": "Clean numbers",
+    "sr": 16000,
+    "samples": 25852,
+    "spans": [
+      [
+        0,
+        8885,
+        "十四。",
+        "Fourteen."
+      ],
+      [
+        16085,
+        25852,
+        "四十。",
+        "Forty."
+      ]
+    ]
+  },
+  "gust": {
+    "zh": "加入风声",
+    "en": "Wind added",
+    "sr": 16000,
+    "samples": 25852,
+    "spans": [
+      [
+        0,
+        8885,
+        "十四。",
+        "Fourteen."
+      ],
+      [
+        16085,
+        25852,
+        "四十。",
+        "Forty."
+      ]
+    ]
+  },
+  "gate": {
+    "zh": "简单噪声门",
+    "en": "Simple gate",
+    "sr": 16000,
+    "samples": 25852,
+    "spans": [
+      [
+        0,
+        8885,
+        "十四。",
+        "Fourteen."
+      ],
+      [
+        16085,
+        25852,
+        "四十。",
+        "Forty."
+      ]
+    ]
+  },
+  "drop": {
+    "zh": "缺失片段",
+    "en": "Missing packets",
+    "sr": 16000,
+    "samples": 42066,
+    "spans": [
+      [
+        0,
+        42066,
+        "下午两点，会议室见。〔间断〕",
+        "See you in the meeting room at two. [Dropouts]"
+      ]
+    ]
+  },
+  "back": {
+    "zh": "简短附和",
+    "en": "Backchannel",
+    "sr": 16000,
+    "samples": 43403,
+    "spans": [
+      [
+        0,
+        43403,
+        "客服 · 我再核对一下您的预约日期。",
+        "Agent · Let me check the date again."
+      ],
+      [
+        12800,
+        17567,
+        "顾客 · 嗯。",
+        "Caller · Mm-hm."
+      ]
+    ]
+  },
+  "barge": {
+    "zh": "打断纠正",
+    "en": "Interruption",
+    "sr": 16000,
+    "samples": 43403,
+    "spans": [
+      [
+        0,
+        43403,
+        "客服 · 我再核对一下您的预约日期。",
+        "Agent · Let me check the date again."
+      ],
+      [
+        12800,
+        38441,
+        "顾客 · 等等，改周四。",
+        "Caller · Wait, make it Thursday."
+      ]
+    ]
+  },
+  "fine": {
+    "zh": "两种说法",
+    "en": "Two readings",
+    "sr": 16000,
+    "samples": 28338,
+    "spans": [
+      [
+        0,
+        8263,
+        "行吧。〔较快〕",
+        "Fine. [Faster]"
+      ],
+      [
+        13863,
+        28338,
+        "行吧。〔较慢〕",
+        "Fine. [Slower]"
+      ]
+    ]
+  },
+  "faint": {
+    "zh": "微弱语音",
+    "en": "Faint speech",
+    "sr": 16000,
+    "samples": 42066,
+    "spans": [
+      [
+        0,
+        42066,
+        "下午两点，会议室见。〔伴有风扇声〕",
+        "See you in the meeting room at two. [Fan]"
+      ]
+    ]
+  },
+  "rounded": {
+    "zh": "粗量化",
+    "en": "Coarse quantization",
+    "sr": 16000,
+    "samples": 42066,
+    "spans": [
+      [
+        0,
+        42066,
+        "下午两点，会议室见。〔粗量化〕",
+        "See you in the meeting room at two. [Coarsely quantized]"
+      ]
+    ]
   }
 }

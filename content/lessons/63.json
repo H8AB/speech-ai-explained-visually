@@ -1,0 +1,53 @@
+{
+  "id": "63",
+  "number": 63,
+  "unit": "T03-L5",
+  "prerequisites": [
+    "T03-L4",
+    "T11-L4"
+  ],
+  "season": 6,
+  "math": [
+    "M08"
+  ],
+  "clips": [
+    "numbers",
+    "gust",
+    "gate"
+  ],
+  "demo": "case63",
+  "sources": [
+    "DNS",
+    "ITU"
+  ],
+  "evidence": "R14",
+  "zh": {
+    "title": "神经语音增强的评测",
+    "question": "大家都说降噪版好听，听写也会更准吗？",
+    "steps": [
+      "留出房间　换一间没用来调参的会议室。",
+      "盲听　隐藏版本名称，比较听感。",
+      "转写　用同一份原文，分别统计错误。"
+    ],
+    "gist": "记录设备和样本量，把偏好和识别错误分开报告。",
+    "mechanism": "降噪系统可能让声音柔和，却顺便削弱了用来辨别字音的线索。要看它是否适合做字幕，可以让听众盲听，再让同一个识别器分别处理前后两个版本。",
+    "example": "假设在一间未用于调参的会议室，用同一支桌面话筒录了二十句。十位听者有八位偏好处理版。参考共 200 字，原版错 10 字，处理版错 14 字，字错率从 5% 升到 7%。",
+    "boundary": "这组听众和成绩均为虚构。试听展示的是简单噪声门，真实神经网络需要用未见过的房间、设备和说话人再测。",
+    "application": "若目标是通话舒适度和实时字幕兼顾，可以保存降噪前的识别输入，分别评估两条处理路线。"
+  },
+  "en": {
+    "title": "Testing speech enhancement",
+    "question": "Does a nicer sound mean fewer transcription errors?",
+    "steps": [
+      "Hold out a room • Test outside the tuning setup.",
+      "Listen blind • Hide which version is which.",
+      "Transcribe • Score both against the same reference."
+    ],
+    "gist": "Report devices and sample sizes with both outcomes.",
+    "mechanism": "A more pleasant signal may lose speech cues. Blind listening and transcription by the same recognizer measure different outcomes.",
+    "example": "In an unseen room, imagine 20 sentences from one table mic. Eight of ten listeners prefer the enhanced version. Against 200 reference characters, errors rise from 10 to 14. That moves the rate from 5% to 7%.",
+    "boundary": "These results are fictional. The audio demonstrates a simple gate. A neural system needs tests with unfamiliar rooms, devices and speakers.",
+    "application": "For calls with captions, compare separate listening and recognition inputs where appropriate."
+  },
+  "status": "published"
+}

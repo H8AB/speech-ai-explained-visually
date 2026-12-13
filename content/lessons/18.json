@@ -15,7 +15,7 @@
     "BOOK"
   ],
   "evidence": "R03",
-  "status": "local",
+  "status": "published",
   "zh": {
     "title": "语音模型的训练样本",
     "question": "念稿很准，开会为什么就不准了？",

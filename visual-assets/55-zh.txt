@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: A production accountant, audio editing suite and a stack of accepted caption manuscripts. Receipt with no extra text. Educational example.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«语音服务的单位成本»
+«一小时能交付的字幕，究竟花了多少钱？»
+«投入　处理十小时录音，一共花了 120 元。»
+«验收　合格的成品只有八小时。»
+«核算　每小时成品成本是 15 元。»
+«先说清什么算合格，再用合格的时长做分母。»
+No text cropping. No gibberish. Any waveforms are schematic. 

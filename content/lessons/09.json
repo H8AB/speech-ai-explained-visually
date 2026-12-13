@@ -17,7 +17,7 @@
     "VAD"
   ],
   "evidence": "R09",
-  "status": "local",
+  "status": "published",
   "zh": {
     "title": "断句等待时间的计算",
     "question": "多等 400 毫秒，哪一步变了？",

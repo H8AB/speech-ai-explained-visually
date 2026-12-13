@@ -72,10 +72,10 @@ def check_edition():
     ordered = [k for s in book["seasons"] for k in s["units"]]
     units = {u["id"]: u for t in book["tracks"] for u in t["units"]}
     assert [u["id"] for u in rel["units"]] == ordered
-    assert len(rel["seasons"]) == 3
+    assert len(rel["seasons"]) == 6
     assert all(len(s["lessons"]) == 12 for s in rel["seasons"])
     ids = [k for s in rel["seasons"] for k in s["lessons"]]
-    assert ids == [f"{n:02d}" for n in range(1, 37)]
+    assert ids == [f"{n:02d}" for n in range(1, 73)]
     records = []
     for n, u in enumerate(rel["units"], 1):
         src = units[u["id"]]
@@ -85,7 +85,7 @@ def check_edition():
             continue
         k = ids[n - 1]
         d = read("content/lessons/" + k + ".json")
-        assert u["status"] == d["status"] == "local" and d["id"] == u["lesson"] == k
+        assert u["status"] == d["status"] == "published" and d["id"] == u["lesson"] == k
         assert d["unit"] == u["id"] and d["number"] == n and d["season"] == src["season"]
         assert k in rel["seasons"][d["season"] - 1]["lessons"]
         assert d["prerequisites"] == src["prerequisites"] and d["zh"]["title"] == u["title"]
@@ -99,7 +99,7 @@ def check_edition():
             assert (ROOT / "visual-assets" / f"{k}-{lang}.txt").stat().st_size > 100
         records.append(d)
     assert len({digest(x) for x in (DOC / "art").glob("*.webp")}) == len(ids) * 2
-    assert len(list(DOC.rglob("*.vtt"))) == 66
+    assert len(list(DOC.rglob("*.vtt"))) == 114
     for path in DOC.rglob("*.html"):
         parser = Links(path)
         parser.feed(path.read_text(encoding="utf-8"))
@@ -109,7 +109,7 @@ def check_edition():
 
 def audio(records):
     clips = read("docs/audio/catalog.json")
-    assert len(clips) == 33 and set(clips) == {c for d in records for c in d["clips"]}
+    assert len(clips) == 57 and set(clips) == {c for d in records for c in d["clips"]}
     for key, c in clips.items():
         for a, b, zh, en in c["spans"]:
             assert 0 <= a < b <= c["samples"] and zh and en, key
@@ -121,6 +121,13 @@ def audio(records):
         return (b[0] - a[1]) * 1000 / clips[k]["sr"]
     assert gap("reminder") == 600 and gap("over") == -320
     assert digest(ROOT / "assets/reminder.wav") == digest(DOC / "audio/reminder.wav")
+    assert gap("change") == 450 and gap("hesitate") == 1250
+    for k in ("back", "barge"):
+        assert clips[k]["spans"][1][0] == 12800
+    for group in (("dry","drop","closemic","faraway","onlyfan","faint","rounded"),
+                  ("numbers","gust","gate"),("echoin","echoleft")):
+        assert len({clips[k]["samples"] for k in group}) == 1
+    assert len(list(DOC.glob("*/lessons/*/index.html"))) == 144
     def cue(k):
         return clips[k]["spans"][1][0] * 1000 / clips[k]["sr"]
     assert round(cue("warn") - cue("warnen")) == 261
@@ -173,7 +180,7 @@ def main():
         run_build(ROOT)
     book, records = check_edition()
     audio(records)
-    print("OK: 3 series, 36 lessons, 72 bilingual pages and posters, 33 clips, 66 captions.")
+    print("OK: 6 series, 72 lessons, 144 bilingual pages and posters, 57 clips, 114 captions.")
     due = review(book, records, args.as_of)
     if args.due and due:
         sys.exit(2)

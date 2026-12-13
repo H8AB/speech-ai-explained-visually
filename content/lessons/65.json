@@ -1,0 +1,52 @@
+{
+  "id": "65",
+  "number": 65,
+  "unit": "T05-L5",
+  "prerequisites": [
+    "T05-L4",
+    "T10-L4"
+  ],
+  "season": 6,
+  "math": [
+    "M08"
+  ],
+  "clips": [
+    "dry",
+    "faint",
+    "onlyfan"
+  ],
+  "demo": "case65",
+  "sources": [
+    "HALL"
+  ],
+  "evidence": "R13",
+  "zh": {
+    "title": "大模型语音识别与内容臆造",
+    "question": "明明是空调声，字幕怎么多了一句话？",
+    "steps": [
+      "清晰语音　对照原话检查错字。",
+      "微弱语音　仔细回听有没有漏掉的词。",
+      "只有底噪　记录凭空多出的文字。"
+    ],
+    "gist": "对于没有人说话的片段，单独统计误出字的次数。",
+    "mechanism": "识别模型同时利用声音线索和语言规律。录音太弱或没有人说话时，听起来顺口的文字也可能缺少声音依据。要把漏听、替换和凭空补出内容分别记录。",
+    "example": "先听清晰人声，再听人声减到十分之一的混音，最后单听风扇。若 50 段纯背景中有 3 段被写出一句话，按片段算误出字比例是 6%。这些片段参考字数为零，单独算字错率就没法除。",
+    "boundary": "此处输出是假设，听到的三条声轨来自同一组素材。另有讲话很轻或停顿很长的样本，筛掉所有低音量片段也会漏掉真话。",
+    "application": "保留无声区段的时间索引，让审阅者回听有争议的字幕，再统计每小时需要复核几处。"
+  },
+  "en": {
+    "title": "Invented words in transcripts",
+    "question": "Why did a transcript put words in an empty room?",
+    "steps": [
+      "Clear speech • Compare the words with a reference.",
+      "Faint speech • Replay possible omissions.",
+      "Noise alone • Count words with no spoken source."
+    ],
+    "gist": "Report false transcripts on non-speech clips separately.",
+    "mechanism": "A plausible sentence may have little acoustic support when speech is faint or absent. Separate omissions, substitutions and unsupported insertions.",
+    "example": "Compare a clear voice, the voice at one tenth amplitude with a fan, then the fan alone. If 3 of 50 noise-only clips produce words, the clip-level false transcript rate is 6%. Character error rate has a zero denominator here.",
+    "boundary": "These are hypothetical outputs. Rejecting all quiet audio would also drop real speech.",
+    "application": "Keep timestamps for disputed captions and measure how much review is needed per hour."
+  },
+  "status": "published"
+}

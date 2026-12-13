@@ -17,7 +17,7 @@
     "NIST"
   ],
   "evidence": "R03",
-  "status": "local",
+  "status": "published",
   "zh": {
     "title": "中文转写的字错率",
     "question": "只错一个字，为什么整条提醒都错了？",

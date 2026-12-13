@@ -1,0 +1,52 @@
+{
+  "id": "47",
+  "number": 47,
+  "unit": "T08-L4",
+  "prerequisites": [
+    "T08-L3",
+    "T11-L3"
+  ],
+  "season": 4,
+  "math": [
+    "M07"
+  ],
+  "clips": [
+    "gallery",
+    "warnen"
+  ],
+  "demo": "case47",
+  "sources": [
+    "WAIT",
+    "TRANS"
+  ],
+  "evidence": "R02",
+  "zh": {
+    "title": "同声传译的等待策略",
+    "question": "听见“三号厅”，要马上说出口吗？",
+    "steps": [
+      "原话　三号厅先别进，请去二号厅。",
+      "抢先说　只报出厅号，听众可能已经往前走。",
+      "等到关键动词　先把禁止进入的意思说全。"
+    ],
+    "gist": "多等几个字会增加延迟，也可能省下一次更正。",
+    "mechanism": "同声传译一边接收上文，一边决定现在能说哪些词。中文说到“三号厅”时，后面可能是“往里走”，也可能是“先别进”。译文一旦播出，听众就已经接收到了。",
+    "example": "第一种策略先报厅号，随后补上禁止进入的意思。第二种等到“先别进”，直接说“Do not enter Hall Three”。第三种等整句说完，再连同“请去二号厅”一起译。用时间标注可以比较各自最早拿到哪些信息。",
+    "boundary": "示例刻意在词组之间留空。对同一场导览，设备播放、翻译计算和人声生成还会各占时间。播放器只量原声边界。",
+    "application": "在容易听反的地点、方向或否定词上，除平均延迟外再记下错误已经播出多少次。"
+  },
+  "en": {
+    "title": "Timing simultaneous interpretation",
+    "question": "Should an interpreter say “Hall Three” right away?",
+    "steps": [
+      "Source • Hall Three? Do not go in yet. Please go to Hall Two.",
+      "Early delivery • A place name alone may send people there.",
+      "Wait for context • Give the restriction with the place."
+    ],
+    "gist": "A short wait can prevent a spoken correction.",
+    "mechanism": "A simultaneous interpreter must decide how much source speech to hear before speaking. A place name alone leaves the instruction open.",
+    "example": "On hearing “Hall Three,” an early system can name it and add the restriction later. Waiting for the next phrase allows “Do not enter Hall Three.” Waiting for the entire utterance adds the correct destination in one pass.",
+    "boundary": "The gaps are deliberate. The player measures source boundaries. A live system also spends time computing, synthesizing and playing audio.",
+    "application": "Track premature spoken directions alongside delay, especially around negation."
+  },
+  "status": "published"
+}

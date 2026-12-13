@@ -13,7 +13,7 @@
     "AWS"
   ],
   "evidence": "R01",
-  "status": "local",
+  "status": "published",
   "zh": {
     "title": "实时字幕与转写结果",
     "question": "刚显示的字为什么还会变？",

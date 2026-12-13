@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in English. Warm ivory paper, sharp near-black bold typography, deep teal ink with small burnt orange and gold accents. Rich, intricate screen printed editorial illustrations with precise engraved lines, gentle paper grain, charming modern characters, clear reading order. Full bleed for reading on phones. No logos, invented writing or unrelated elements.
+Illustrate the actual process: Quiet home caller, then same woman at busy railway station, then reports side by side. No charts or other numbers.
+Top bold main title and question, then three distinct illustrated scenes for the next three lines in vertical reading order. Bottom deep teal band with the takeaway. Every line below must appear exactly once in large, correctly spelled type. No extra characters, axes, labels or numbers. Do not print the enclosing guillemets.
+«Evaluating speech by group»
+«Why does a service rated 95% struggle at the station?»
+«Quiet • 89 successes in 90 attempts.»
+«Noisy • 6 successes in 10 attempts.»
+«Overall • 95 successes in 100 attempts.»
+«The noisy group scored 60% on just ten attempts.»
+No text cropping. No gibberish. Any waveforms are schematic. 

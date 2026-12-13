@@ -17,7 +17,7 @@
     "VAD"
   ],
   "evidence": "R09",
-  "status": "local",
+  "status": "published",
   "zh": {
     "title": "语音端点检测",
     "question": "停顿到哪一刻，系统才会断句？",
