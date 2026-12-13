@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图解智能语音 · 开源课程规划</title>
+<meta name="description" content="一条日程提醒怎样从声音变成行动？试听停顿与断句示例，查阅十二个方向、六个层次的智能语音课程。">
+<style>@@STYLE@@</style></head><body id="top">
+<header class="wrap">
+<div class="mast"><a href="#top" class="mark" aria-label="回到开头"><svg width="40" height="28" viewBox="0 0 40 28" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" d="M2 12v4 M8 8v12 M14 2v24 M20 7v14 M26 12v4 M32 5v18 M38 10v8"/></svg> SPEECH AI <span>/</span> EXPLAINED VISUALLY</a><span class="muted">开源课程规划　·　2026.12.12</span></div>
+<div class="hero">
+<div><div class="kicker">课程规划　/　第一版</div>
+<h1>图解智能语音</h1>
+<p class="lead">语音助手听对了每个字，为什么还是设错了提醒？跟着一句话，从麦克风一路看到日程里的那条记录。</p>
+<p class="muted">从零开始，按兴趣选读。规划 12 个方向、6 个层次，共 72 个基础单元。</p>
+<div class="actions"><a class="solid" href="#map">浏览课程地图 ↓</a><a class="secondary" href="#pilot">首期 12 课</a></div></div>
+<div class="player" id="demo">
+<div class="phead"><span class="tag">合成语音　/　日程提醒</span><span class="tnum" id="elapsed">0.00 秒</span></div>
+<div class="quote">明天上午<span>……</span>十点提醒我开会。</div>
+<div class="wave"><svg viewBox="0 0 1000 124" aria-label="两段语音之间留有 600 毫秒静音，橙色竖线标出系统提交时间。" role="img" preserveAspectRatio="none" id="wave"></svg><div class="cursor"></div></div>
+<div class="playerline"><button type="button" id="play" aria-pressed="false">▶　播放</button><span id="event">句中停顿 600 毫秒</span><button type="button" id="replay" aria-label="从头重播">↺ 重播</button></div>
+<div class="tune"><label for="delay">停顿多久就算说完？</label><output id="tval" for="delay"></output></div>
+<input id="delay" type="range" min="200" max="1000" step="50" value="400">
+<div class="presets"><button data-wait="400">等 400 毫秒</button><button data-wait="800">等 800 毫秒</button><span>橙线表示提交</span></div>
+<div class="outcome" id="verdict" aria-live="polite"></div>
+<audio preload="metadata" id="clip" src="@@WAV@@"></audio>
+</div></div>
+</header>
+<noscript>课程地图和音频演示需要启用 JavaScript。完整课程资料也可直接阅读随附的 curriculum/blueprint.json。</noscript>
+<div class="wrap layout">
+<aside><nav aria-label="规划目录" id="nav"></nav><a class="up" href="#top">↑ 返回试听</a></aside>
+<main>
+<section id="sample" data-nav="中文样课">
+<div class="kicker">01　/　中文样课原型</div>
+<h2>语音对话中的停顿与断句</h2>
+<div class="sample-grid">
+<figure><button id="zoom" title="放大主图"><img id="poster" src="@@POSTER@@" alt="说到明天上午，用户停了600毫秒。等400毫秒时系统把明天上午单独提交。等800毫秒时用户先说出后半句，整句话一起提交。"></button>
+<figcaption>第 6 课主图草案，图内波形为示意。<button id="big">放大</button> · <a id="download" download="pause-zh.png">下载</a></figcaption></figure>
+<div class="explain"><h3>一句话，系统分两次处理</h3>
+<p>你说“明天上午”，停下来想了想，接着说“十点提醒我开会”。后半句还没说出口，手机已经在问“明天几点？”它可能听清了前四个字，只是太早认定你说完了。</p>
+<div id="steps"></div>
+<p>把等待时间调长，能让这次停顿过去。代价也很具体，等你真的说完，系统还得再等一会儿才提交。</p>
+<a href="#demo">回到上方，换个等待时间试听 ↑</a>
+<details><summary>提交后，助手一定会开口吗？</summary><p>语音检测先判断有没有人声。断句规则再决定什么时候把片段交给下一步。对话系统可以接着等，也可以追问。只有日程服务确认写入正确的日期、时间和内容，才能说提醒设好了。</p><p>有些系统还会判断句意是否完整。遇到“明天上午”这样的话，多等一会儿有道理。对方也可能只是在回答“你什么时候有空”，这时四个字就已经答完了。</p><a href="https://developers.openai.com/api/docs/guides/realtime-vad">查看一种接口的断句方式 ↗</a></details>
+<details><summary>提交时刻怎么算？示例声音从哪里来？</summary><div id="calc"></div>
+<p>示例用 <a href="https://github.com/espeak-ng/espeak-ng">eSpeak NG</a> 合成两段普通话，以 22050 赫兹采样。中间插入 13230 个零值样本，正好 600 毫秒。上方波形按音频峰值绘制，尾部留出等待时间。</p>
+<p>这段合成音有明显的机器音色。演示用标好的两段边界计算，忽略段内短停顿。静音时长正好达到门槛时若同时听到人声，本例先处理人声。参数均为教学假设。演示不访问麦克风，不运行识别模型，也不会创建日程。</p></details></div>
+</div></section>
+<section id="levels" data-nav="六个层次">
+<div class="kicker">02　/　学习层次</div><h2>同一处停顿，分六次讲清楚</h2>
+<p class="intro">第一次读，先听出问题。再读时，可以沿同一段声音找到是哪条规则改变了结果。这里的例子都来自这条日程提醒。</p>
+<div id="levels-content"></div></section>
+<section id="map" data-nav="课程地图">
+<div class="kicker">03　/　课程地图</div><h2>12 个方向，72 个基础单元</h2>
+<p class="intro">每个方向从 L0 讲到 L5，按层次筛选可以比较不同方向。点击课名查看知识点、图解构思、前置课和来源。全部单元处于规划阶段。</p>
+<div class="filters"><input type="search" id="q" placeholder="搜主题、场景或编号" aria-label="搜索课程"><select id="track" aria-label="课程方向"></select><select id="level" aria-label="层次"></select><select id="season" aria-label="期次"></select><button id="reset">重置</button></div>
+<div class="mapinfo"><span id="count" aria-live="polite"></span><span><i></i> 首期课程　·　点击看详情</span></div>
+<div id="matrix"></div>
+<div class="printonly" id="printmap"></div>
+</section>
+<section id="pilot" data-nav="首期与后续五期">
+<div class="kicker">04　/　出版顺序</div><h2>首期 12 课，从开口到设好提醒</h2><p class="intro">先给读者看完整过程，再回头解释最容易出错的几步。第 6 课和第 9 课共用上方的试听示例。展开每课可看分镜与要讲清的结论。</p><div id="list"></div>
+<h3 class="sub">第二期到第六期</h3><div id="rest"></div>
+</section>
+<section id="cases" data-nav="案例与学习路线">
+<div class="kicker">05　/　学习路线</div><h2>四段日常对话，四种核对方法</h2>
+<p class="intro">同一段话在不同的课里反复出现。保留原话、错误和改动，读者可以回到上一张图，找出结论为什么变了。</p>
+<div id="casegrid" class="grid"></div><h3 class="sub">从你正在做的事开始</h3>
+<div id="pathlist"></div></section>
+<section id="craft" data-nav="图解与基础知识">
+<div class="kicker">06　/　图解与写作</div><h2>不用打开声音，也能读懂一堂语音课</h2>
+<div class="grid" id="edit"></div><h3 class="sub">需要用到数学时，再看这八张图</h3><div id="math"></div><h3 class="sub">想再往深处读，可以选哪些专题？</h3><p class="intro">这里先列 11 个候选专题，分别归入已有单元，单独统计。等基础课完成，再根据读者反馈决定先做哪一篇。</p><div id="topics"></div></section>
+<section id="industry" data-nav="产业与 AI 进展">
+<div class="kicker">07　/　工作与产业</div><h2>不同的工作，怎样算做得好？</h2><div class="grid" id="use"></div>
+<h3 class="sub">哪些新进展会改变一堂课的讲法？</h3>
+<p class="intro">资料核对至 2026 年 12 月 12 日。每条记录都关联具体的课。展开可查原文、适用条件、核对日与复核日。</p><div id="evstatus"></div><div id="refs"></div>
+<h3 class="sub">什么时候该更新？</h3><div id="update" class="grid"></div></section>
+<section id="school" data-nav="大学课程参考">
+<div class="kicker">08　/　大学课程参考</div><h2>从四门公开课程借鉴什么</h2><p class="intro">用公开大纲核对基础知识和学习顺序。例句、分镜和阅读路线围绕中文使用场景重新编排。所列为参考版本，与院校没有合作或认证关系。</p><div id="uni" class="grid"></div></section>
+<section id="github" data-nav="开源与制作计划">
+<div class="kicker">09　/　制作与开源</div><h2>用 12 周试做首期</h2><p id="budget" class="intro"></p><div id="weeks"></div>
+<h3 class="sub">准备开源的仓库</h3><div id="publishing"></div>
+<details><summary>首期发布前的核对清单</summary><ul id="quality"></ul></details>
+<button id="json" class="solid">下载课程蓝图 JSON ↓</button>
+</section>
+<footer>图解智能语音　/　课程规划 v0.1　<a href="#top">回到开头 ↑</a></footer>
+</main>
+</div>
+<dialog id="unit" aria-label="课程详情"><div class="dhead"><button id="back">← 上一单元</button><button class="close" aria-label="关闭详情">关闭 ×</button></div><div class="inner"></div></dialog>
+<dialog id="view" aria-label="主图大图"><div class="dhead"><button id="actual">按原始尺寸查看</button><button class="close">关闭 ×</button></div><div class="scroll"></div></dialog>
+<script type="application/json" id="blueprint">@@DATA@@</script>
+<script type="application/json" id="audio-meta">@@AUDIO_META@@</script>
+<script>@@SCRIPT@@</script>
+</body></html>

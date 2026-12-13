@@ -1,0 +1,11 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in English. A consistent series for general readers. Warm ivory paper, sharp black bold clean typography, deep teal ink with small vermilion and golden accents. Exquisite screen-printed editorial illustrations with precise engraved lines and subtle paper grain. High information density but uncluttered, aligned, large enough on a phone. Full bleed. No branding, no decorative template cards or invented writing.
+Illustrate the actual process: Vintage microphone cutaway, series of discrete dots sampled along a single smooth curve. Below show two separated bursts on a timeline and highlight the gap.
+Top bold left-aligned main title, deck, then illustrated reading sequence in order down the page, one illustration for each step. Bottom deep teal band with pale takeaway. Preserve exact punctuation, numbers and units. Typeset only these exact lines, no other text or page number. Do NOT print the enclosing quotation marks.
+«Digital recording and waveforms»
+«Does a flat stretch mean the speaker is done?»
+«Microphone • Air pressure changes become an electrical signal.»
+«Sampling • Measure at regular intervals.»
+«Waveform • Time runs across. Height shows amplitude.»
+«Pause • Silence can fall between “tomorrow” and “at ten”.»
+«A quiet gap needs context. The waveform is a sketch.»
+Check all words for accuracy before rendering. Keep every line once, no truncation, no tiny footnotes. All waveforms schematic, not to scale.

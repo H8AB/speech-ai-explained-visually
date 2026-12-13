@@ -1,0 +1,52 @@
+{
+  "id": "23",
+  "number": 23,
+  "unit": "T06-L2",
+  "prerequisites": [
+    "T06-L1",
+    "T10-L1"
+  ],
+  "season": 2,
+  "math": [
+    "M05"
+  ],
+  "clips": [
+    "four"
+  ],
+  "demo": "cluster",
+  "sources": [
+    "DIAR"
+  ],
+  "evidence": "R01",
+  "status": "local",
+  "zh": {
+    "title": "说话人特征与聚类",
+    "question": "四段发言，怎样归到两个人名下？",
+    "steps": [
+      "切片　按顺序取出四段发言。",
+      "表示　为每一段提取描述声音特点的向量。",
+      "聚类　相近的片段暂时分成一组。",
+      "回到录音　把组号贴回各自的时间位置。"
+    ],
+    "gist": "距离图是示意。片段太短或有人抢话，分组就可能出错。",
+    "mechanism": "在短片段里提取描述说话人特点的向量，再把相近的片段合在一起，这一步叫聚类。每个组得到临时编号。最后仍要把编号放回原来的时间顺序，否则只知道分了几组，不知道谁接了哪一句话。",
+    "example": "用四个教学坐标演示。第 1 至 4 段依次放在（1，1）、（6，5）、（2，1）、（6，6）。第 1 和第 3 段相距 1，第 2 和第 4 段也相距 1。把距离不超过 1.5 的点连起来，每个相连的整体算一组，按时间读回去就是甲、乙、甲、乙。",
+    "boundary": "这里用的是二维欧氏距离和连通分组。调大门槛，只要出现一条跨组连线，两组就会合并。真实系统常用更高维表示，还需处理非常短的回答和重叠片段。",
+    "application": "长会议里，同一人可能换到另一支话筒。抽查时应跨越换设备的位置，看看系统是否把同一人拆成了两人。"
+  },
+  "en": {
+    "title": "Speaker embeddings and clustering",
+    "question": "How do four clips become two speaker tracks?",
+    "steps": [
+      "Segment • Take four clips in order.",
+      "Embed • Represent each voice with a vector.",
+      "Cluster • Group nearby vectors provisionally.",
+      "Return to time • Put each group label back on its original clip."
+    ],
+    "gist": "Schematic distances. Short clips and overlapping voices can lead to errors.",
+    "mechanism": "A speaker embedding summarizes voice cues in a segment. Clustering groups nearby embeddings. A temporary label goes back to each segment’s original time so we can tell which reply followed which question.",
+    "example": "Place four clips at (1,1), (6,5), (2,1) and (6,6). The distance from 1 to 3 is one, as is the distance from 2 to 4. Join points at most 1.5 units apart. Each connected component becomes one group. Read back in order to get A, B, A, B.",
+    "boundary": "These are teaching coordinates and Euclidean distances. A single bridge between groups can merge them when the threshold rises. Real systems may use many dimensions and other clustering rules.",
+    "application": "Check recordings across a microphone change. A long-meeting system can split one person into two when the channel changes."
+  }
+}

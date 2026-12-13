@@ -1,0 +1,51 @@
+{
+  "id": "13",
+  "number": 13,
+  "unit": "T01-L1",
+  "prerequisites": [
+    "T01-L0"
+  ],
+  "season": 2,
+  "math": [
+    "M01"
+  ],
+  "clips": [
+    "tones",
+    "contour"
+  ],
+  "demo": "tones",
+  "sources": [
+    "TONE",
+    "MIT"
+  ],
+  "evidence": "R10",
+  "status": "local",
+  "zh": {
+    "title": "基频、音色与声调",
+    "question": "“妈、麻、马、骂”是怎样区分的？",
+    "steps": [
+      "基频　声带每秒振动的次数，是音高的重要线索。",
+      "声调　妈平，麻升，马先降后升，骂降。",
+      "音色　两个人即使唱同一个音，声音也有不同的质感。"
+    ],
+    "gist": "这里比较单独读出的四个字。连读时，声调会变。",
+    "mechanism": "同一个人说普通话的“妈”和“骂”，声母和韵母相同，听者却能识别不同的词。带声部分的声带振动不断改变快慢，留下随时间变化的基频轮廓。听者还会结合这个人的音域判断高低。音色则和不同频率成分的相对强弱、声音起落方式等有关。",
+    "example": "先听四个单独合成的字，再听把发音简化成元音的四条曲线。第二组中，平调保持 222 赫兹，升调从 150 升到 226 赫兹，曲折调从 152 降到 105 再升到 171 赫兹，降调从 228 降到 113 赫兹。这些数是合成参数。",
+    "boundary": "普通话第三声在连读时常常只表现为低音。两个人的音域也可能差得很远。只根据某一刻是 150 赫兹，无法指定一个声调。",
+    "application": "自动字幕若要保留拖长和强调，要结合整个词的音高、时长和上下文。把升调一律标成疑问句，会把本来的字调当成语气。"
+  },
+  "en": {
+    "title": "Pitch, timbre and Mandarin tones",
+    "question": "How do four tones change the meaning of ma?",
+    "steps": [
+      "Fundamental frequency • Vocal fold vibration gives a cue to pitch.",
+      "Tone • mā stays high, má rises, mǎ dips then rises, mà falls.",
+      "Timbre • Two voices can sound different on the same note."
+    ],
+    "gist": "These are isolated tones. Their shapes can change in connected speech.",
+    "mechanism": "Mandarin mā and mà share a consonant and vowel. A changing rate of vocal fold vibration gives the voiced portion a frequency contour. Listeners interpret it relative to the speaker’s range. Timbre also depends on the balance of frequency components and how the sound develops.",
+    "example": "First hear four isolated synthetic syllables. Then hear the simplified contours on a vowel. The level tone stays at 222 Hz. The rising tone runs from 150 to 226. The dip goes from 152 down to 105 and up to 171. The falling contour goes from 228 to 113. These are design settings.",
+    "boundary": "A third tone can stay low in connected speech. Speakers have different ranges. A single reading of 150 Hz cannot name a tone.",
+    "application": "Expressive captions need word duration and context. Treating every rise as a question would mistake a lexical tone for a sentence cue."
+  }
+}

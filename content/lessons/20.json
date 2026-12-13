@@ -1,0 +1,50 @@
+{
+  "id": "20",
+  "number": 20,
+  "unit": "T05-L1",
+  "prerequisites": [
+    "T05-L0",
+    "T02-L2"
+  ],
+  "season": 2,
+  "math": [],
+  "clips": [
+    "slow",
+    "fast"
+  ],
+  "demo": "frames",
+  "sources": [
+    "DSP",
+    "BOOK"
+  ],
+  "evidence": "R07",
+  "status": "local",
+  "zh": {
+    "title": "语音识别的输入与输出",
+    "question": "说“十点”只写两个字，为什么要看许多帧？",
+    "steps": [
+      "输入　一小段声音是一帧，相邻帧可以重叠。",
+      "特征　每帧记录不同频带里的能量等线索。",
+      "输出　“十点”写成两个字，每个字都可能跨越多帧。"
+    ],
+    "gist": "说得慢，帧数会变多。文字可以一样。",
+    "mechanism": "模型收到的声音通常比写出来的文字密得多。以一种特征提取方式为例，每次取 25 毫秒，每隔 10 毫秒向前移一次。把每帧内不同频带的能量存成一行，按时间排起来得到一张数字表。识别器再从这张表中推断文字。",
+    "example": "快读和慢读都说“十点”。两份录音分别有 8165 和 15262 个样本。每帧取 400 个，每次移 160 个，不在两端补零。快读可以取 49 个完整帧，慢读可以取 93 个。两段都只需要写两个汉字。",
+    "boundary": "语音帧的边界不一定与汉字边界重合。模型可能把相邻几帧合并后再处理，输出也可能是词、字或更小的符号。因此不能把帧数直接当成模型输出长度。",
+    "application": "想给字幕标时间，可以先得到文字，再估计文字落在录音的哪一段。已有稿件若漏了一个词，对齐结果也会受影响。"
+  },
+  "en": {
+    "title": "From speech frames to text",
+    "question": "Why do two Chinese characters take so many frames?",
+    "steps": [
+      "Input • A frame is a short slice of sound. Neighbors can overlap.",
+      "Features • Each frame can describe energy across frequency bands.",
+      "Output • 十点 means ten o’clock. Each character can span many frames."
+    ],
+    "gist": "Slower speech can produce more frames for exactly the same words.",
+    "mechanism": "A spoken input is much denser than its spelling. One front end takes a 25 ms slice every 10 ms. Each row stores features such as energy in different bands. The recognizer receives a time-ordered table and estimates a much shorter text sequence.",
+    "example": "The fast and slow clips both say 十点, ten o’clock. They contain 8,165 and 15,262 samples. With 400 samples per frame, a 160-sample hop and no padding, they yield 49 and 93 complete frames. Both transcripts have two Chinese characters.",
+    "boundary": "Frame boundaries need not coincide with character boundaries. The network can combine frames internally. Output symbols may represent characters, words or word pieces.",
+    "application": "One way to time captions is to transcribe first and align the words afterward. An omission in the supplied transcript can distort that alignment."
+  }
+}

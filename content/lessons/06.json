@@ -1,0 +1,45 @@
+{
+  "id": "06",
+  "number": 6,
+  "unit": "T04-L0",
+  "prerequisites": [],
+  "season": 1,
+  "math": [],
+  "clips": [
+    "reminder"
+  ],
+  "demo": "pause",
+  "sources": [
+    "VAD"
+  ],
+  "evidence": "R09",
+  "status": "local",
+  "zh": {
+    "title": "语音对话中的停顿与断句",
+    "question": "为什么我还没说完，助手就接话了？",
+    "steps": [
+      "明天上午……十点提醒我开会。中途停顿 600 毫秒。",
+      "等 400 毫秒，停顿还没结束，系统就把前半句单独提交了。",
+      "等 800 毫秒，说话的人先接着说，计时重新开始。"
+    ],
+    "gist": "多等一会儿，能少切错一些句子，也会让人等得更久。",
+    "mechanism": "听到“明天上午”，人常会顺势等下去。一个只看静音长度的系统，能看到的线索少得多。它先判断最近一小段有没有人声，等到连续安静的时间达到设定值，就把已经收到的语音交给下一步处理。",
+    "example": "录音里，“上午”和“十点”之间有 600 毫秒的空隙。设成 400 毫秒，系统先提交“明天上午”。再过 200 毫秒才听到“十点”。设成 800 毫秒，后半句先到，系统取消这次等待，把两部分保留在一起。",
+    "boundary": "提交语音和开口回答是两件事。助手可以收到半句后继续听。反过来，如果对方刚问“你什么时候有空”，只答“明天上午”也可能已经完整。",
+    "application": "有些接口提供结合语义判断轮次结束的模式。面对长停顿、口吃或犹豫，保留按键结束和延长等待的选择，能让用户自己掌握节奏。"
+  },
+  "en": {
+    "title": "Pauses and turn-taking in voice assistants",
+    "question": "Why did the assistant speak too soon?",
+    "steps": [
+      "Tomorrow morning … a 600 ms pause … remind me at ten.",
+      "Wait 400 ms • The first part goes through on its own.",
+      "Wait 800 ms • Speech resumes first. The request stays together."
+    ],
+    "gist": "Waiting longer delays the reply too. Some systems also consider meaning.",
+    "mechanism": "A listener hearing “tomorrow morning” may expect more. A silence timer has less information. It checks whether recent audio contains speech. After an uninterrupted quiet interval reaches the configured length, it submits the audio collected so far.",
+    "example": "Our recording pauses for 600 ms. With a 400 ms limit, the first phrase goes through 200 ms before the speaker resumes. With an 800 ms limit, speech returns first. The timer is canceled and the two parts stay together.",
+    "boundary": "Submitting a segment and speaking back are separate decisions. The assistant can still wait. In answer to “When are you free?” the very same phrase could already be complete.",
+    "application": "Some interfaces use meaning to decide when a turn ends. A longer wait or a manual finish button gives people control when they need more time."
+  }
+}

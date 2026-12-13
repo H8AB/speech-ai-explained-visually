@@ -1,0 +1,51 @@
+{
+  "id": "33",
+  "number": 33,
+  "unit": "T08-L2",
+  "prerequisites": [
+    "T08-L1",
+    "T07-L2"
+  ],
+  "season": 3,
+  "math": [],
+  "clips": [
+    "warn",
+    "warnen"
+  ],
+  "demo": "translate",
+  "sources": [
+    "TRANS"
+  ],
+  "evidence": "R02",
+  "status": "local",
+  "zh": {
+    "title": "语音翻译的两种路径",
+    "question": "译声听起来很顺，方向就一定对吗？",
+    "steps": [
+      "原话　别进三号厅，请去二号厅。",
+      "分步翻译　语音识别、文字翻译、语音合成。",
+      "直接翻译　输入语音，生成另一种语言的语音。",
+      "核对意思　“别”有没有保留？目的地还是二号厅吗？"
+    ],
+    "gist": "两条路径都要核对否定词、数字和方向。",
+    "mechanism": "分步翻译先得到原文，再译成目标语言文字，最后合成声音。编辑可以逐段对照中间稿。直接语音翻译把声音作为输入和输出，调用者未必能看到中间文字。模型内部仍会构造表示，甚至利用文本训练。仅凭接口看不出内部所有步骤。",
+    "example": "听中文“别进三号厅，请去二号厅”，再听英语版本。先检查动作“进入”，再核对它前面有没有否定。接着分清三号厅是禁止进入的地方，二号厅才是目的地。假如英文只漏掉 not，两个厅号仍然正确，第一句的行动指示却完全反了。",
+    "boundary": "两份音频是按人工写好的对应稿分别合成的，不能用于比较翻译模型的得分。已经播出的错误也无法像屏幕字幕那样直接抹去，需要及时明确地更正。",
+    "application": "实时语音翻译模型卡列出功能和覆盖范围。场馆选型还要拿实际语言对、展品名称、否定句和背景噪声分别验证。"
+  },
+  "en": {
+    "title": "Two routes to speech translation",
+    "question": "Does smooth translation get the direction right?",
+    "steps": [
+      "Original • Do not enter Hall 3. Go to Hall 2.",
+      "Cascaded • Transcribe, translate the text, then synthesize speech.",
+      "Direct • Generate translated speech from the original audio.",
+      "Check • Did the warning survive? Is Hall 2 still the destination?"
+    ],
+    "gist": "Check negation, numbers and directions on both routes.",
+    "mechanism": "A cascade transcribes, translates the text and synthesizes the result. Editors can inspect intermediate scripts. A direct speech translation interface accepts and returns audio. Its model can still build internal representations or learn from text. The interface alone cannot reveal every step.",
+    "example": "Listen to “Do not enter Hall 3. Please go to Hall 2.” Check the action, its negation, the prohibited hall and the destination. Losing only “not” leaves both numbers intact while reversing the first instruction.",
+    "boundary": "We synthesized two prepared scripts. These clips illustrate meaning checks and cannot rank translation models. Spoken mistakes need an audible correction because earlier audio cannot be erased for the listener.",
+    "application": "A model card describes capabilities. Test the actual language pair, exhibit names, warnings and gallery noise before choosing a system."
+  }
+}

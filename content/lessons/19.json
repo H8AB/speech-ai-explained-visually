@@ -1,0 +1,53 @@
+{
+  "id": "19",
+  "number": 19,
+  "unit": "T10-L1",
+  "prerequisites": [
+    "T10-L0",
+    "T02-L2"
+  ],
+  "season": 2,
+  "math": [
+    "M05"
+  ],
+  "clips": [
+    "four"
+  ],
+  "demo": "vector",
+  "sources": [
+    "DIAR",
+    "DSP"
+  ],
+  "evidence": "R07",
+  "status": "local",
+  "zh": {
+    "title": "语音特征与向量",
+    "question": "机器说两段声音很像，像在哪里？",
+    "steps": [
+      "先看任务　要找同一个词，还是同一个人？",
+      "提取特征　把一段声音表示成一串数，这就是向量。",
+      "按内容分　两个人说“开会”，可以靠得很近。",
+      "按音色分　同一个人说不同的词，也可能靠得很近。"
+    ],
+    "gist": "相似度的含义，取决于向量保留了什么信息。",
+    "mechanism": "一帧声音可以用一列数字描述，例如低频和高频两个频带各有多少能量。把这些数按固定顺序放在一起，就得到一个向量。语音模型还可以把连续许多帧变换成另一组数。训练目标会影响它保留什么差别，忽略什么差别。",
+    "example": "想象甲说“开会”和“散会”，乙也说一遍“开会”。如果表示主要保留词的内容，两次“开会”容易靠近。如果表示主要保留说话人的特点，甲说的两个词反而更近。页面上的两种分组演示，分别按词语和发言人归类。你还可以听听另一组例子里两个人说的四句话。",
+    "boundary": "坐标轴不一定能分别解释成性别、年龄或口音。即使两个点重合，也可能是二维投影挤掉了差别。应先问比较任务是什么，再看分数有多大。",
+    "application": "同一套工具可能有转写和强制对齐两个模型。对齐需要把已有的字配到声音上，分人需要保留说话者特征。一个任务的分数不能替另一个任务做保证。"
+  },
+  "en": {
+    "title": "Speech features and vectors",
+    "question": "What makes two recordings similar?",
+    "steps": [
+      "Choose a task • Same word or same speaker?",
+      "Features • Represent a clip with a list of numbers called a vector.",
+      "Content • Two people saying “meeting” may be close.",
+      "Voice • Different words from one person may be close."
+    ],
+    "gist": "Similarity depends on what the representation preserves.",
+    "mechanism": "A frame can be a vector of numbers, such as energy in a low band and a high band. A learned representation transforms many frames into another list of numbers. Its training objective determines which differences are useful.",
+    "example": "Imagine A saying “meet” and “adjourn,” then B saying “meet.” A content representation may place both instances of “meet” nearby. A speaker representation may bring A’s two words together instead. Switch between grouping by words and grouping by speaker. The audio gives a separate example with four utterances.",
+    "boundary": "An axis need not correspond to age, gender or accent. A two-dimensional projection can even hide differences between points. Identify the intended comparison before interpreting a similarity score.",
+    "application": "Aligning known words to audio and tracking a speaker call for different evidence. A strong result on one task does not validate the other."
+  }
+}

@@ -1,0 +1,11 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. A consistent series for general readers. Warm ivory paper, sharp black bold clean typography, deep teal ink with small vermilion and golden accents. Exquisite screen-printed editorial illustrations with precise engraved lines and subtle paper grain. High information density but uncluttered, aligned, large enough on a phone. Full bleed. No branding, no decorative template cards or invented writing.
+Illustrate the actual process: Precision infographic about pause timing. Three vertically stacked moments with distinct icons. Short timer orange, resumed voice teal, canceled timer with soft diagonal stroke. Never show a cut at 800 milliseconds.
+Top bold left-aligned main title, deck, then illustrated reading sequence in order down the page, one illustration for each step. Bottom deep teal band with pale takeaway. Preserve exact punctuation, numbers and units. Typeset only these exact lines, no other text or page number. Do NOT print the enclosing quotation marks.
+«断句等待时间的计算»
+«多等 400 毫秒，哪一步变了？»
+«把“上午”说完的时刻记为零。»
+«第 400 毫秒　短等待已经结束，先交出“明天上午”。»
+«第 600 毫秒　“十点”开始，比短等待晚了 200 毫秒。»
+«等 800 毫秒　新话音先到，取消这次计时。»
+«最后一个字说完后，长等待也会多花 400 毫秒。»
+Check all words for accuracy before rendering. Keep every line once, no truncation, no tiny footnotes. All waveforms schematic, not to scale.

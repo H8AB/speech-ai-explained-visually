@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in English. A consistent series for general readers. Warm ivory paper, sharp black bold clean typography, deep teal ink with small vermilion and golden accents. Exquisite screen-printed editorial illustrations with precise engraved lines and subtle paper grain. High information density but uncluttered, aligned, large enough on a phone. Full bleed. No branding, no decorative template cards or invented writing.
+Illustrate the actual process: Two coworkers and a meeting mic. Two timeline rows clearly overlap in a vertical shaded strip. Below illustrate a mixed waveform and two imperfect stems, handwritten check being held for review.
+Top bold left-aligned main title, deck, then illustrated reading sequence in order down the page, one illustration for each step. Bottom deep teal band with pale takeaway. Preserve exact punctuation, numbers and units. Typeset only these exact lines, no other text or page number. Do NOT print the enclosing quotation marks.
+«Overlapping speech in meeting minutes»
+«Who made the promise when two voices overlapped?»
+«Diarization • Mark who spoke when.»
+«Separation • Estimate individual voices from the mixture.»
+«Minutes • Keep the overlap and original words. Ask when ownership is uncertain.»
+«Detecting two voices does not recover every word.»
+Check all words for accuracy before rendering. Keep every line once, no truncation, no tiny footnotes. All waveforms schematic, not to scale.

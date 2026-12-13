@@ -1,0 +1,51 @@
+{
+  "id": "22",
+  "number": 22,
+  "unit": "T05-L3",
+  "prerequisites": [
+    "T05-L2"
+  ],
+  "season": 2,
+  "math": [
+    "M06"
+  ],
+  "clips": [
+    "mistake"
+  ],
+  "demo": "cer",
+  "sources": [
+    "NIST"
+  ],
+  "evidence": "R03",
+  "status": "local",
+  "zh": {
+    "title": "中文转写的字错率",
+    "question": "只错一个字，为什么整条提醒都错了？",
+    "steps": [
+      "原话　明天上午十点开会",
+      "转写　明天上午九点开会",
+      "对齐　八个字中，“十”被替换成“九”。",
+      "字错率　1 ÷ 8 = 12.5%"
+    ],
+    "gist": "时间错了一小时。还要单独核对日期和时间。",
+    "mechanism": "先约定中文数字和阿拉伯数字怎么处理，是否计入标点、空格和大小写差异，再比较两份文字。把参考文本改成识别文本时，需要的最少替换、删除和插入次数之和，除以参考字符数，就是这里使用的字错率。",
+    "example": "参考是“明天上午十点开会”。按汉字计共 8 个。把“十”换成“九”是一次替换，结果为 1 ÷ 8 = 12.5%。漏掉“十”是一次删除。在“十”后多写一个“一”是一次插入，虽然输出变成 9 个字，分母仍然是 8。",
+    "boundary": "几个版本的字错率相同，错误类型却不同。插入很多字时，字错率可以超过 100%。参考为空时不能直接相除，纯静音应另报误出字情况。",
+    "application": "比较不同方言的转写时，书写规范会改变计分。除了总成绩，还要说明哪些方言、哪些说话人和哪些数字写法参加了评测。"
+  },
+  "en": {
+    "title": "Character error rate in Chinese",
+    "question": "How can one character ruin a reminder?",
+    "steps": [
+      "Reference • 明天上午十点开会",
+      "Transcript • 明天上午九点开会",
+      "Alignment • 十 (ten) became 九 (nine). One of eight characters changed.",
+      "Character error rate • 1 ÷ 8 = 12.5%"
+    ],
+    "gist": "The time is off by an hour. Check the time field separately.",
+    "mechanism": "Decide first how to handle numerals, punctuation, spaces and case. Character error rate uses the smallest number of substitutions, deletions and insertions that turn the reference into the hypothesis. Divide by the number of reference characters.",
+    "example": "Our reference 明天上午十点开会 contains eight characters. Replacing 十 with 九 costs one edit, so the rate is 1 ÷ 8 = 12.5%. Dropping 十 is one deletion. Adding 一 after 十 is one insertion. Even with nine output characters, the denominator remains eight.",
+    "boundary": "Equal rates can hide very different errors. Many insertions can push the rate above 100%. An empty reference needs a separate measure of spurious output.",
+    "application": "Dialect benchmarks depend on transcription conventions. Report represented speakers, dialect groups and numeral handling alongside the pooled score."
+  }
+}

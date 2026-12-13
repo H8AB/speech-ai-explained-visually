@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. A consistent series for general readers. Warm ivory paper, sharp black bold clean typography, deep teal ink with small vermilion and golden accents. Exquisite screen-printed editorial illustrations with precise engraved lines and subtle paper grain. High information density but uncluttered, aligned, large enough on a phone. Full bleed. No branding, no decorative template cards or invented writing.
+Illustrate the actual process: Cluster three paper snippets by matching visual color and sound textures. Anonymous speakers with A and B tags, then a meeting host checking a roster. Do not imply biometrics can prove identity.
+Top bold left-aligned main title, deck, then illustrated reading sequence in order down the page, one illustration for each step. Bottom deep teal band with pale takeaway. Preserve exact punctuation, numbers and units. Typeset only these exact lines, no other text or page number. Do NOT print the enclosing quotation marks.
+«说话人标签与身份核验»
+«录音里的“甲”一定是小林吗？»
+«区分发言人　把听起来像同一个人的片段归到一起。»
+«临时标签　甲、乙只在这份记录里有意义。»
+«核对姓名　还要有可靠的参会信息或本人确认。»
+«能分出两个人，不代表已经知道他们是谁。»
+Check all words for accuracy before rendering. Keep every line once, no truncation, no tiny footnotes. All waveforms schematic, not to scale.

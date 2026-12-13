@@ -1,0 +1,52 @@
+{
+  "id": "26",
+  "number": 26,
+  "unit": "T01-L3",
+  "prerequisites": [
+    "T01-L2"
+  ],
+  "season": 3,
+  "math": [
+    "M01"
+  ],
+  "clips": [
+    "stress"
+  ],
+  "demo": "stress",
+  "sources": [
+    "MIT",
+    "TONE"
+  ],
+  "evidence": "R10",
+  "status": "local",
+  "zh": {
+    "title": "语调与句子重音",
+    "question": "同样一句话，重音落在哪里？",
+    "steps": [
+      "“十点开会。”　有人听成九点。",
+      "强调“十点”　纠正时间。",
+      "强调“开会”　说明安排的是会议。",
+      "听重音　时长、强度和音高都能提供线索。"
+    ],
+    "gist": "重音要结合上下文理解。普通话的字调也在起作用。",
+    "mechanism": "“十点开会”可以回答“九点吗”，也可以回答“十点做什么”。说话人会把一部分说得更突出，这就是句子重音。它常常伴随音节拉长、强度变化和局部音高范围扩大。普通话本身有声调，强调一个词时还需要保留它的字调线索。",
+    "example": "第一句刻意拉长“十点”，让它比“开会”更突出。第二句把相同的处理移到“开会”。两次都在词组中间留 80 毫秒，分别提高重点部分的合成音高设置，并把非重点部分的数字振幅缩到原来的六成。文字相同，听者注意的地方变了。",
+    "boundary": "这是把多个线索合在一起的示范，不能据此算出每种线索各贡献多少。无声的辅音处没有稳定的声带周期，在基频曲线上应该留空。",
+    "application": "语音转成一行字后，强调的位置容易消失。字幕可以补上显著的拖长或重读，但把它直接解释成生气或催促，仍需要更多语境。"
+  },
+  "en": {
+    "title": "Intonation and sentence stress",
+    "question": "Which part of the message is being corrected?",
+    "steps": [
+      "“Meeting at ten.” Someone heard nine.",
+      "Stress “ten” • Correct the time.",
+      "Stress “meeting” • Clarify the activity.",
+      "Listen for changes in duration, intensity and pitch."
+    ],
+    "gist": "Context matters. In Mandarin, pitch also carries lexical tone.",
+    "mechanism": "“Meeting at ten” can answer “At nine?” or “What happens at ten?” Speakers make one part prominent through duration, level and pitch movement. Mandarin emphasis interacts with lexical tone, so the same strategy will not fit every syllable.",
+    "example": "In the first Mandarin version, 十点, “ten,” is longer and more prominent. In the second, 开会, “meet,” takes focus. Both have an 80 ms phrase gap. We raised the synthesis pitch setting on the focus and scaled the other part to 60% of its own amplitude.",
+    "boundary": "Several cues change together. The clips cannot isolate their individual effects. A pitch contour should leave a gap when an unvoiced sound has no reliable periodic vibration.",
+    "application": "Captions can label a stretched or stressed word. An emotion such as anger still needs more context than stress alone."
+  }
+}

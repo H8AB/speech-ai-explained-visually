@@ -1,0 +1,45 @@
+{
+  "id": "11",
+  "number": 11,
+  "unit": "T07-L0",
+  "prerequisites": [],
+  "season": 1,
+  "math": [],
+  "clips": [
+    "digits"
+  ],
+  "demo": "digits",
+  "sources": [
+    "READ"
+  ],
+  "evidence": "R08",
+  "status": "local",
+  "zh": {
+    "title": "文字转语音与数字读法",
+    "question": "为什么“10:00”和“010”读起来不一样？",
+    "steps": [
+      "时刻　10:00 读作“十点”。",
+      "展柜　10 号展柜读作“十号展柜”。",
+      "编号　010 逐位读作“零一零”。"
+    ],
+    "gist": "先判断数字的用途，再决定读法。编号开头的零要保留。",
+    "mechanism": "语音合成面对的原稿经常混着数值、单位、字母和标点。把它们转换成适合朗读的文字，叫文本规范化。选择规则时要看附近的词，有时还要知道这个值来自工单里的哪一栏。",
+    "example": "“10:00”在提醒里读“十点”。“10 号展柜”有顺序含义，可以读“十号展柜”。导览设备的编号“010”按约定读成“零一零”。若先把编号转成整数，开头的零被丢掉，合成器拿到的就只剩下 10。",
+    "boundary": "保留原始写法和朗读写法两列。屏幕显示 B12，语音可以按馆方约定读成字母 B 加“一二”。有些场馆会读“十二”，发布前需要统一。",
+    "application": "流式合成如果看到“10”就立刻开口，后到的冒号或单位可能迫使它改读。允许系统等到数字所在的短语结束，有时更稳妥。"
+  },
+  "en": {
+    "title": "Reading numbers aloud",
+    "question": "How should a voice read 10:00 and 010?",
+    "steps": [
+      "Time • 10:00 becomes “ten o’clock”.",
+      "Exhibit • Case 10 becomes “case ten”.",
+      "Code • 010 becomes “zero one zero”."
+    ],
+    "gist": "Work out what the number means. Keep the leading zero in a code.",
+    "mechanism": "Scripts mix digits, units, letters and punctuation. Text normalization turns those written forms into words a voice can pronounce. Context matters. The field a number came from can be as useful as its neighbors in the text.",
+    "example": "In a reminder, 10:00 is ten o’clock. Exhibit case 10 is case ten. The device code 010 is zero one zero. If a database first converts that code to an integer, the leading zero disappears before the speech engine sees it.",
+    "boundary": "Keep both display text and spoken text. A museum can display B12 and say “B one two.” Another may choose “B twelve.” Agree on one convention for the guide.",
+    "application": "A streaming voice that starts as soon as it sees 10 can be caught out by a later colon or unit. Sometimes waiting through the phrase prevents an audible correction."
+  }
+}

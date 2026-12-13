@@ -1,0 +1,50 @@
+{
+  "id": "12",
+  "number": 12,
+  "unit": "T11-L0",
+  "prerequisites": [
+    "T09-L1"
+  ],
+  "season": 1,
+  "math": [],
+  "clips": [
+    "mistake",
+    "reminder"
+  ],
+  "demo": "receipt",
+  "sources": [
+    "BOOK"
+  ],
+  "evidence": "R05",
+  "status": "local",
+  "zh": {
+    "title": "语音识别错误与任务结果",
+    "question": "助手说“设好了”，日程里真的有吗？",
+    "steps": [
+      "要求　明天上午十点提醒我开会。",
+      "听错时间　写入了九点，提醒会早一小时。",
+      "写入失败　听对了十点，日程里却没有记录。",
+      "办理成功　查到明天上午十点的开会提醒。"
+    ],
+    "gist": "听写、回答和实际记录，分开核对。",
+    "mechanism": "“明天上午十点开会”和“明天上午九点开会”各有八个字，只有第五个字不同。对读者来说，这个差别是一小时。检查系统时，可以分别问三件事。字写对了多少？关键时间对了吗？日程里有没有且只有一条符合原意的记录？",
+    "example": "假设用户要十点开会。甲系统听成九点并写入，记录存在但时间错。乙系统听对十点却没有写入权限，草稿正确但没有提醒。丙系统查回十点的记录，日期和内容也相符。这三个结果中，只有最后一个满足这次请求。",
+    "boundary": "如果用户后来主动取消，日程为空反而可能正确。判断成功前，要确定最后一次有效指令。留存证据时也应尽量减少与任务无关的私人录音。",
+    "application": "能执行操作的语音助手需要核对最终状态。服务超时后先查原请求的结果，可以避免助手为了补救又创建第二条相同提醒。"
+  },
+  "en": {
+    "title": "Speech recognition and task success",
+    "question": "The assistant says “Done.” What did it save?",
+    "steps": [
+      "Request • A meeting reminder for tomorrow at 10 a.m.",
+      "Wrong time • A 9 a.m. record is an hour early.",
+      "Failed save • The words were right, but no entry exists.",
+      "Success • The calendar shows the right date, time and task."
+    ],
+    "gist": "Check the transcript, the reply and the saved entry separately.",
+    "mechanism": "The Mandarin sentences for the meeting at ten and the meeting at nine differ in just the fifth of eight characters. To the user it is an hour. Score the words, the time field and the number of matching entries separately.",
+    "example": "System A saves nine instead of ten. The item exists with the wrong time. System B gets ten right but lacks permission to save. Its draft is correct and the calendar is empty. System C reads back a single item with the intended date, time and subject. Only C meets this request.",
+    "boundary": "A later cancellation changes the target. An empty calendar can then be correct. Judge the final valid instruction and keep only the evidence required for that check.",
+    "application": "Voice agents that act need a way to verify the final state. If a save times out, check for the original entry before retrying to avoid duplicate reminders."
+  }
+}

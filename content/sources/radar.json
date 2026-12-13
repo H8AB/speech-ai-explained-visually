@@ -1,0 +1,298 @@
+{
+  "R01": {
+    "id": "R01",
+    "date": "2026-12-10",
+    "title": "实时字幕和会后转写要分开验收",
+    "kind": "厂商发布",
+    "reference": "Google · Gemini Transcribe 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "claim": "Google 分别介绍了面向实时流式输入的 Gemini Transcribe Live 1 和面向批处理的 Gemini Transcribe 1。",
+    "use": "同一段电话，实时字幕标出多久能看到稳定文字，离线工单核对姓名和编号是否齐全。",
+    "limit": "发布说明只表明产品定位，无法据此推算普通话客服电话的字错率。",
+    "units": [
+      "T05-L0",
+      "T05-L4",
+      "T12-L1"
+    ],
+    "verified_at": "2026-12-12",
+    "review_on": "2027-01-11",
+    "lessons": [
+      "05",
+      "14",
+      "16",
+      "17",
+      "23",
+      "24"
+    ],
+    "en": {
+      "kind": "Product announcement",
+      "claim": "Google presented separate models for live streaming and long-form batch transcription.",
+      "limit": "A product description cannot predict the error rate of a particular Mandarin call center."
+    }
+  },
+  "R02": {
+    "id": "R02",
+    "date": "2026-12-02",
+    "title": "实时语音翻译怎样处理改口",
+    "kind": "厂商模型卡",
+    "reference": "Google DeepMind · Gemini 4 Audio",
+    "url": "https://deepmind.google/models/model-cards/gemini-4-audio/",
+    "claim": "模型卡分别介绍实时多模态交互和实时语音到语音翻译。",
+    "use": "把“别进三号厅”里的否定和更正标到译声开始播放的时刻，检查听众先听到了哪条指示。",
+    "limit": "语种覆盖数无法说明特定语言对、专名和嘈杂环境下的表现。",
+    "units": [
+      "T08-L2",
+      "T08-L4",
+      "T10-L5"
+    ],
+    "verified_at": "2026-12-12",
+    "review_on": "2027-01-11",
+    "lessons": [
+      "33"
+    ],
+    "en": {
+      "kind": "Vendor model card",
+      "claim": "Google DeepMind describes real-time interaction and speech-to-speech translation as distinct uses.",
+      "limit": "Language coverage does not establish accuracy on your language pair, names or acoustic conditions."
+    }
+  },
+  "R03": {
+    "id": "R03",
+    "date": "2026-09-03",
+    "title": "识别出方言类别后，还要检查转写",
+    "kind": "评测预印本",
+    "reference": "ChinaVoices Challenge 2026",
+    "url": "https://arxiv.org/abs/2609.03471",
+    "claim": "报告用相同的评测音频考察方言分类与语音识别，覆盖 16 个方言类别。",
+    "use": "给同一条录音并列两个问题，系统判断它属于哪组，系统把地址写对了没有。",
+    "limit": "比赛划分与真实用户构成可能不同，不能用类别数代替可用性。",
+    "units": [
+      "T08-L0",
+      "T08-L1",
+      "T08-L5",
+      "T11-L3"
+    ],
+    "verified_at": "2026-12-12",
+    "review_on": "2027-03-12",
+    "lessons": [
+      "18",
+      "22",
+      "31",
+      "32"
+    ],
+    "en": {
+      "kind": "Benchmark preprint",
+      "claim": "ChinaVoices uses shared evaluation audio to test dialect identification and recognition across 16 categories.",
+      "limit": "Competition categories and speakers may differ from the target community."
+    },
+    "name_en": "ChinaVoices Challenge 2026"
+  },
+  "R04": {
+    "id": "R04",
+    "date": "2026-05-08",
+    "title": "手机、音箱和车载设备的使用条件",
+    "kind": "产业公开资料",
+    "reference": "工信部电子信息司 · 人工智能终端智能化分级",
+    "url": "https://www.miit.gov.cn/gyhxxhb/jgsj/dzxxsnew/bzgf/art/2026/art_d5c1209b889b45fa97d4562845b1e184.html",
+    "claim": "发布说明列出了移动终端、汽车座舱、音箱、耳机等产品类别。",
+    "use": "用同一条指令比较近距离说话、远距离说话和行车噪声下的拾音条件，再讨论断网后保留哪些功能。",
+    "limit": "这份资料描述终端分级的适用范围，未给出具体设备的语音性能排名。",
+    "units": [
+      "T03-L0",
+      "T03-L4",
+      "T12-L0",
+      "T12-L5"
+    ],
+    "verified_at": "2026-12-12",
+    "review_on": "2027-03-12",
+    "lessons": [
+      "04"
+    ],
+    "en": {
+      "kind": "Industry publication",
+      "claim": "China’s Ministry of Industry and Information Technology lists device categories including mobile terminals, speakers and car cabins.",
+      "limit": "This describes categories. It does not rank microphone quality."
+    },
+    "name_en": "MIIT · AI terminal categories"
+  },
+  "R05": {
+    "id": "R05",
+    "date": "2026-05-07",
+    "title": "语音助手开口前如何核对操作",
+    "kind": "厂商发布",
+    "reference": "OpenAI · Advancing voice intelligence",
+    "url": "https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api/",
+    "claim": "发布资料将语音推理与操作、实时翻译和实时转写列为不同用途。",
+    "use": "把转写文本、计划调用、服务回执与语音答复放在同一页，提醒读者分别核实。",
+    "limit": "示例展示一种产品路线，无法给出项目场景的端到端成功率。",
+    "units": [
+      "T09-L0",
+      "T09-L1",
+      "T09-L3",
+      "T11-L0"
+    ],
+    "verified_at": "2026-12-12",
+    "review_on": "2027-01-11",
+    "lessons": [
+      "01",
+      "10",
+      "12"
+    ],
+    "en": {
+      "kind": "Product announcement",
+      "claim": "OpenAI describes voice interaction with actions, real-time translation and transcription as different uses.",
+      "limit": "No task success rate for our hypothetical examples follows from the announcement."
+    }
+  },
+  "R06": {
+    "id": "R06",
+    "date": "2026-04-06",
+    "title": "说到一半改口，工具收到哪个日期",
+    "kind": "评测预印本",
+    "reference": "Full-Duplex-Bench v3",
+    "url": "https://arxiv.org/abs/2604.04847",
+    "claim": "研究用真人录音考察不流畅表达与连续工具调用，分别观察准确性、延迟和接话时机。",
+    "use": "画两张预约单，对照顾客改口发生在写入之前还是之后，逐一检查最终状态。",
+    "limit": "论文中的模型版本、录音和任务固定，结果不能直接搬到本地客服业务。",
+    "units": [
+      "T04-L5",
+      "T09-L3",
+      "T09-L5",
+      "T11-L4"
+    ],
+    "verified_at": "2026-12-12",
+    "review_on": "2027-03-12",
+    "lessons": [],
+    "en": {
+      "kind": "Benchmark preprint",
+      "claim": "Full-Duplex-Bench v3 examines disfluent speech and multi-step tool use.",
+      "limit": "The tested versions and scenarios limit generalization."
+    }
+  },
+  "R07": {
+    "id": "R07",
+    "date": "2026-01-29",
+    "title": "给已有文字标时间与听写的区别",
+    "kind": "开发团队仓库",
+    "reference": "Qwen · Qwen3-ASR",
+    "url": "https://github.com/QwenLM/Qwen3-ASR",
+    "claim": "仓库的发布记录列出语音识别模型和独立的强制对齐模型，后者将已知文字与音频对应。",
+    "use": "一列听写录音，另一列给已知讲稿标出起止时刻。故意缺一行稿，说明时间戳也需要复核。",
+    "limit": "这里采用仓库列出的发布日期。文字能对上时间不代表发言人身份已经核实。",
+    "units": [
+      "T05-L1",
+      "T05-L3",
+      "T06-L3",
+      "T08-L3"
+    ],
+    "verified_at": "2026-12-12",
+    "review_on": "2027-03-12",
+    "lessons": [
+      "15",
+      "19",
+      "20",
+      "21",
+      "27",
+      "34"
+    ],
+    "en": {
+      "kind": "Project repository",
+      "claim": "The release lists recognition models and a separate forced aligner for locating supplied text in audio.",
+      "limit": "We use the repository date. Aligned words do not establish speaker identity."
+    }
+  },
+  "R08": {
+    "id": "R08",
+    "date": "2026-01-22",
+    "title": "合成语音什么时候开始出声",
+    "kind": "开发团队仓库",
+    "reference": "Qwen · Qwen3-TTS",
+    "url": "https://github.com/QwenLM/Qwen3-TTS",
+    "claim": "项目说明介绍基于语音分词器的合成模型和流式生成方式。",
+    "use": "图中分别标出收到文本、首段音频可用和设备真正播放。另听一遍编号读法。",
+    "limit": "模型首包时间只是其中一段，不能当作用户从说完到听见回答的总时间。",
+    "units": [
+      "T07-L0",
+      "T07-L2",
+      "T07-L4",
+      "T12-L1"
+    ],
+    "verified_at": "2026-12-12",
+    "review_on": "2027-03-12",
+    "lessons": [
+      "11",
+      "25",
+      "28",
+      "29",
+      "30",
+      "35",
+      "36"
+    ],
+    "en": {
+      "kind": "Project repository",
+      "claim": "The Qwen3-TTS project describes a speech tokenizer and streaming speech generation.",
+      "limit": "The first model packet is only one part of the time until a reply is heard."
+    }
+  },
+  "R10": {
+    "id": "R10",
+    "date": "2025-05-15",
+    "title": "字幕怎样表示一句话的说法",
+    "kind": "产品功能说明",
+    "reference": "Android · Expressive Captions",
+    "url": "https://blog.google/company-news/outreach-and-initiatives/accessibility/android-gemini-ai-gaad-2025/",
+    "claim": "产品团队介绍了用字幕呈现拖长的声音和部分非言语声响的功能。",
+    "use": "给“啊”加一组时长对照，把音高、强弱、长短分开。再对照记录时长与推测情绪各有什么依据。",
+    "limit": "这是一个注明时间的设计案例，不推断所有设备或中文场景都支持。",
+    "units": [
+      "T01-L0",
+      "T02-L0",
+      "T01-L5",
+      "T11-L4"
+    ],
+    "verified_at": "2026-12-12",
+    "review_on": "2027-03-12",
+    "lessons": [
+      "02",
+      "03",
+      "13",
+      "26"
+    ],
+    "en": {
+      "kind": "Accessibility feature",
+      "claim": "Android describes how captions can represent a drawn-out word and some non-speech sounds.",
+      "limit": "This dated design example does not establish support for every device or language."
+    }
+  },
+  "R09": {
+    "id": "R09",
+    "date": null,
+    "title": "停顿多久才算说完",
+    "kind": "接口文档",
+    "reference": "OpenAI · Voice activity detection",
+    "url": "https://developers.openai.com/api/docs/guides/realtime-vad",
+    "claim": "在支持相应功能的会话中，文档区分按静音切段和结合语义判断是否说完两种模式。",
+    "use": "第六课并排画固定等待的两种后果。进阶课再加一句“嗯……”与一句“就这样”，比较语境。",
+    "limit": "文档随版本更新，未见固定发布日期。演示的 400、600、800 毫秒均为自定示例。",
+    "units": [
+      "T04-L0",
+      "T04-L1",
+      "T04-L2",
+      "T04-L3",
+      "T04-L4"
+    ],
+    "verified_at": "2026-12-12",
+    "review_on": "2027-01-11",
+    "lessons": [
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "en": {
+      "kind": "API documentation",
+      "claim": "For supported sessions the guide distinguishes silence-based and semantic turn detection.",
+      "limit": "The page has no fixed publication date. Our timer values are teaching assumptions."
+    }
+  }
+}

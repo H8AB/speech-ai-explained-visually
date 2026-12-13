@@ -1,0 +1,47 @@
+{
+  "id": "31",
+  "number": 31,
+  "unit": "T08-L0",
+  "prerequisites": [],
+  "season": 3,
+  "math": [],
+  "clips": [
+    "mixed"
+  ],
+  "demo": "mixed",
+  "sources": [
+    "BOOK"
+  ],
+  "evidence": "R03",
+  "status": "local",
+  "zh": {
+    "title": "口音、方言与语言切换",
+    "question": "一句“到 B 区看 AI 展”，有几种说法？",
+    "steps": [
+      "口音　同一个词，发音可以有差别。",
+      "方言　用词和语法也可能不同。",
+      "语言切换　一句话里可以交替使用几种语言。",
+      "字母与缩写　读出 B 和 AI，还要保留正确的展区名。"
+    ],
+    "gist": "只听到一个外语缩写，不能断定说话人换了语言。",
+    "mechanism": "“到 B 区看 AI 展”里有汉字，也有用英语字母读出的名称。口音通常指发音上的差异。方言之间还可能在用词和语法上不同。说话人在同一段交谈里切换语言，叫语码转换。一个早已习惯使用的外语缩写，单独看很难判断属于哪一种情况。",
+    "example": "本例把“到”“区看”“展”三段中文与 B、AI 两段字母读音拼接。游客可能说“去 B 区看人工智能展”。如果任务是带路，两种说法可以指向同一个展览。如果任务是逐字引用，就应保留原来用的是缩写还是全称。",
+    "boundary": "合成音刻意把边界分得很清楚。自然说话时，字母会受到前后发音影响。一条这样的例子不能代表某个地方的口音，更不能证明模型对各种方言都有效。",
+    "application": "评测方言功能时，先看参加测试的是哪些地区、哪些人、哪些说话场景。覆盖了多少类别，只回答了其中一个问题。"
+  },
+  "en": {
+    "title": "Accents, dialects and code-switching",
+    "question": "How many ways can a visitor ask for the AI exhibit?",
+    "steps": [
+      "Accent • The same word may sound different.",
+      "Dialect • Vocabulary and grammar may differ too.",
+      "Code-switching • Speakers can switch languages mid-sentence.",
+      "Initials • Preserve B and AI in the exhibit name."
+    ],
+    "gist": "One borrowed abbreviation is weak evidence of a language switch.",
+    "mechanism": "The exhibit request mixes Chinese words with the letters B and AI. An accent concerns pronunciation. Dialects may also differ in vocabulary and grammar. Code-switching refers to moving between languages in conversation. A familiar borrowed abbreviation alone is ambiguous evidence.",
+    "example": "We joined three Mandarin fragments with English renditions of B and AI. A visitor could replace AI with the full Mandarin term for artificial intelligence. Both might lead to the same exhibit. A verbatim transcript should preserve the visitor’s choice.",
+    "boundary": "Synthetic boundaries are unusually clean. Real speakers blend neighboring sounds. This example cannot represent a region or establish dialect coverage.",
+    "application": "When reviewing a dialect claim, look for the represented communities, speakers and recording conditions in addition to the category count."
+  }
+}

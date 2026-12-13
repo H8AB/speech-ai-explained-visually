@@ -1,0 +1,50 @@
+{
+  "id": "32",
+  "number": 32,
+  "unit": "T08-L1",
+  "prerequisites": [
+    "T08-L0",
+    "T05-L1"
+  ],
+  "season": 3,
+  "math": [],
+  "clips": [
+    "mixed"
+  ],
+  "demo": "mixed",
+  "sources": [
+    "BOOK"
+  ],
+  "evidence": "R03",
+  "status": "local",
+  "zh": {
+    "title": "语种识别与多语言转写",
+    "question": "识别出是中文，就能写对展区名吗？",
+    "steps": [
+      "原话　到 B 区看 AI 展。",
+      "语种识别　整句话以中文为主。",
+      "逐段转写　保留 B、AI 和周围的中文。",
+      "核对专名　对照展馆目录，确认展区和展名。"
+    ],
+    "gist": "语种标签答对了，字母和展名仍可能写错。",
+    "mechanism": "语种识别给一段声音选择一个或多个语言标签。语音识别则要把具体内容写下来。一段话的主要语言可以判断得很准，几个短促的字母却仍然可能漏掉。对于导览系统，决定目的地的恰恰可能就是那个字母。",
+    "example": "原话“到 B 区看 AI 展”。甲系统标注中文，写出“到 D 区看 AI 展”。乙系统同样标注中文，写出正确的 B 区。语种判断两次都对，展区只有一次正确。最后再用展馆目录核对，若两个展区都有类似展名，应向游客确认。",
+    "boundary": "目录可以提示罕见词，也可能把新展览硬改成旧展名。保留原始转写、匹配候选和最终选择，才能追查是哪一步改错。",
+    "application": "ChinaVoices 的比赛报告在同一批评测音频上分别考察方言分类和转写。这里借用这种分开计分的方法，示例中的 B 区和 D 区来自虚构场馆。"
+  },
+  "en": {
+    "title": "Language identification and transcription",
+    "question": "Does a language label guarantee the right exhibit name?",
+    "steps": [
+      "Speech • 到 B 区看 AI 展。",
+      "Language ID • Mandarin is the main language.",
+      "Transcription • Keep B and AI alongside the Chinese words.",
+      "Name check • Match both the section and the exhibit to the directory."
+    ],
+    "gist": "A correct language label can hide an incorrect exhibit name.",
+    "mechanism": "Language identification assigns one or more language labels. Speech recognition has to recover the words. A system may identify the main language while losing one short letter that determines the destination.",
+    "example": "Our visitor asks for the AI exhibit in section B. System A correctly labels the main language as Mandarin but writes section D. System B labels it Mandarin and keeps B. That gives two correct language labels and only one correct section. If both places have similar exhibit names, ask the visitor.",
+    "boundary": "A directory can rescue a rare name or force a new show into an old entry. Preserve the initial transcript, candidate matches and final choice.",
+    "application": "The ChinaVoices report uses the same evaluation audio for dialect identification and transcription. We borrow that separation of scores for a fictional museum."
+  }
+}

@@ -1,0 +1,2548 @@
+{
+  "project": {
+    "name": "图解智能语音",
+    "english_name": "Speech AI, Explained Visually",
+    "repository_suggestion": "speech-ai-explained-visually",
+    "version": "0.1.0-plan",
+    "as_of": "2026-12-12",
+    "status": "规划稿，含一份中文样课原型，尚未发布到 GitHub。",
+    "mission": "从听见一段声音，到判断一套语音系统能不能把事情办好。",
+    "audience": "面向好奇的普通读者、学生和使用语音工具的职场人士。入门无需编程，也不需要大学数学。",
+    "scope": "12 个方向，6 个层次，72 个基础单元。先做 6 期，每期 12 课。一个单元可有 1 至 3 篇图解，基础课、案例和专题分开统计。",
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "localization": "规划稿以中文为主。正式课程提供独立的中英文主图、正文、字幕和替代文本，切换语言保留进度。"
+  },
+  "levels": [
+    {
+      "id": "L0",
+      "name": "听见现象",
+      "question": "我听到了什么？",
+      "knowledge": "分清说话、拾音、字幕、回答和操作各自的结果。",
+      "thread": "“明天上午”刚说完，助手就插话了。"
+    },
+    {
+      "id": "L1",
+      "name": "认识概念",
+      "question": "机器看见了什么？",
+      "knowledge": "读懂波形、片段、说话人标签、临时文字和时间戳。",
+      "thread": "人声暂时消失，系统开始计时。说话的人可能只是在想时间。"
+    },
+    {
+      "id": "L2",
+      "name": "解释机制",
+      "question": "结果是怎样产生的？",
+      "knowledge": "跟着一段信号看分帧、判断、对齐、生成和状态变化。",
+      "thread": "静音持续到约定的时间，系统便把前面的语音交给下一步处理。中途又听见人声，就取消这次等待。"
+    },
+    {
+      "id": "L3",
+      "name": "看完整示例",
+      "question": "哪一步改变了结果？",
+      "knowledge": "用给定输入、参数和中间结果，逐步核对两种输出。需要的代码放在图后。",
+      "thread": "同样停 600 毫秒，等 400 毫秒会切开，等 800 毫秒能保留整句。"
+    },
+    {
+      "id": "L4",
+      "name": "比较方案",
+      "question": "为了少出一种错，会多付出什么？",
+      "knowledge": "同时看准确性、尾部延迟、能耗、隐私、人工复核和失败代价。",
+      "thread": "多等 400 毫秒，完整句说完后也要多等 400 毫秒才能提交。不同人停顿习惯不同。"
+    },
+    {
+      "id": "L5",
+      "name": "判断新进展",
+      "question": "新模型究竟改进了哪一步？",
+      "knowledge": "核实比较对象、数据范围、软硬件版本、评测口径和业务结果。",
+      "thread": "加入句意判断后，还要用犹豫、附和、改口和真正打断的录音，分别检查接话时机。"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "T01",
+      "name": "发音与听觉",
+      "en": "Speech production and perception",
+      "aim": "从人怎样说、怎样听，解释声音里有哪些线索。",
+      "case_ids": [
+        "A",
+        "D"
+      ],
+      "units": [
+        {
+          "id": "T01-L0",
+          "level": "L0",
+          "title": "人声的高低与强弱",
+          "knowledge": "声带振动、音高与响度。抬高声调和提高音量，听感会怎样变化？",
+          "visual": "同一个“啊”做两组对照，分别改变振动快慢和振幅。",
+          "prerequisites": [],
+          "math_cards": [],
+          "season": 1,
+          "sequence": 2,
+          "status": "planned"
+        },
+        {
+          "id": "T01-L1",
+          "level": "L1",
+          "title": "基频、音色与声调",
+          "knowledge": "基频描述周期性振动的快慢。普通话声调还要看音高随时间的变化。",
+          "visual": "把“妈、麻、马、骂”的示意曲线放在同一说话人的音域里。",
+          "prerequisites": [
+            "T01-L0"
+          ],
+          "math_cards": [
+            "M01"
+          ],
+          "season": 2,
+          "sequence": 13,
+          "status": "planned"
+        },
+        {
+          "id": "T01-L2",
+          "level": "L2",
+          "title": "元音的产生与共振峰",
+          "knowledge": "声源提供谐波，咽腔和口腔改变不同频率的强弱。共振峰反映声道特性。",
+          "visual": "把同一基频的“啊”和“衣”的口形与频谱峰并排画出。",
+          "prerequisites": [
+            "T01-L1",
+            "T02-L2"
+          ],
+          "math_cards": [
+            "M03"
+          ],
+          "season": 3,
+          "sequence": 25,
+          "status": "planned"
+        },
+        {
+          "id": "T01-L3",
+          "level": "L3",
+          "title": "语调与句子重音",
+          "knowledge": "重音常伴随时长、音高和强度的变化，听者还会使用上下文。",
+          "visual": "分别强调“十点”和“开会”，对齐音节边界与基频轨迹，清音处留空。",
+          "prerequisites": [
+            "T01-L2"
+          ],
+          "math_cards": [
+            "M01"
+          ],
+          "season": 3,
+          "sequence": 26,
+          "status": "planned"
+        },
+        {
+          "id": "T01-L4",
+          "level": "L4",
+          "title": "语音清晰度与听觉掩蔽",
+          "knowledge": "背景声与语音占用相近频段时，关键辅音可能被盖住。提高整体音量也会放大噪声。",
+          "visual": "导览耳机里，人声和展厅音乐一起变响，再与单独压低音乐比较。",
+          "prerequisites": [
+            "T01-L3",
+            "T03-L0"
+          ],
+          "math_cards": [
+            "M02"
+          ],
+          "season": 3,
+          "sequence": 35,
+          "status": "planned"
+        },
+        {
+          "id": "T01-L5",
+          "level": "L5",
+          "title": "语音情感识别的局限",
+          "knowledge": "语调、说话习惯和标注者判断可能混在一起。换人或换语言会影响推断。",
+          "visual": "同一句“行吧”配两段对话，区分可测的声音、听者印象与说话人自述。",
+          "prerequisites": [
+            "T01-L4",
+            "T11-L2"
+          ],
+          "math_cards": [
+            "M08"
+          ],
+          "season": 6,
+          "sequence": 61,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "name": "数字录音与频谱",
+      "en": "Digital audio and spectra",
+      "aim": "读懂音频文件，也读懂语音模型接收的输入。",
+      "case_ids": [
+        "A",
+        "B",
+        "D"
+      ],
+      "units": [
+        {
+          "id": "T02-L0",
+          "level": "L0",
+          "title": "数字录音与波形",
+          "knowledge": "麦克风把声压变化转换为电信号，采样后留下按时间排列的数值。",
+          "visual": "放大一小段录音，标出横轴时间、纵轴幅度和中间的停顿。",
+          "prerequisites": [],
+          "math_cards": [],
+          "season": 1,
+          "sequence": 3,
+          "status": "planned"
+        },
+        {
+          "id": "T02-L1",
+          "level": "L1",
+          "title": "采样率、位深与声道",
+          "knowledge": "每秒取多少次样、每个数用多少位、同时存几路声音，决定未压缩数据量。",
+          "visual": "16 千赫、16 位、单声道录 10 秒，算出 320000 字节，不计文件头。",
+          "prerequisites": [
+            "T02-L0"
+          ],
+          "math_cards": [
+            "M01"
+          ],
+          "season": 2,
+          "sequence": 14,
+          "status": "planned"
+        },
+        {
+          "id": "T02-L2",
+          "level": "L2",
+          "title": "短时频谱与声谱图",
+          "knowledge": "给一小段声音加窗，分解频率，再沿时间逐列排列。窗长会影响时间和频率分辨能力。",
+          "visual": "把波形中的一扇窗翻成一列色带，注明颜色表示的能量大小。",
+          "prerequisites": [
+            "T02-L1"
+          ],
+          "math_cards": [
+            "M03"
+          ],
+          "season": 2,
+          "sequence": 15,
+          "status": "planned"
+        },
+        {
+          "id": "T02-L3",
+          "level": "L3",
+          "title": "语音分帧与特征提取",
+          "knowledge": "16 千赫下每帧 25 毫秒，每次移 10 毫秒。每帧 400 个样本，相邻两帧重叠 240 个。",
+          "visual": "用一秒录音演示不补零、只留完整帧时得到 98 帧，再画出梅尔滤波器组。",
+          "prerequisites": [
+            "T02-L2"
+          ],
+          "math_cards": [
+            "M01",
+            "M03"
+          ],
+          "season": 3,
+          "sequence": 27,
+          "status": "planned"
+        },
+        {
+          "id": "T02-L4",
+          "level": "L4",
+          "title": "音频编码与传输带宽",
+          "knowledge": "区分原始采样、感知编码和网络封包。低码率、编解码延迟和听感要一起比较。",
+          "visual": "给同一场远程会议画出原始数据量、压缩后大小和额外包头。",
+          "prerequisites": [
+            "T02-L3",
+            "T12-L1"
+          ],
+          "math_cards": [
+            "M01"
+          ],
+          "season": 5,
+          "sequence": 56,
+          "status": "planned"
+        },
+        {
+          "id": "T02-L5",
+          "level": "L5",
+          "title": "神经音频编码与语音单元",
+          "knowledge": "编码器压缩音频，量化器选取码本条目。声音还原和保留语义是两种评测任务。",
+          "visual": "对比两条解码路径，列出帧率、每帧码本数、音质与转写误差。",
+          "prerequisites": [
+            "T02-L4",
+            "T10-L2"
+          ],
+          "math_cards": [
+            "M05"
+          ],
+          "season": 6,
+          "sequence": 62,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "name": "拾音、降噪与回声",
+      "en": "Microphones and audio enhancement",
+      "aim": "判断机器在嘈杂环境中到底收到了什么。",
+      "case_ids": [
+        "A",
+        "B",
+        "C"
+      ],
+      "units": [
+        {
+          "id": "T03-L0",
+          "level": "L0",
+          "title": "背景噪声与混响",
+          "knowledge": "风扇声叠进来是噪声，自己的声音被墙面反射后拖长是混响。两者常同时出现。",
+          "visual": "画一张房间剖面图，用路径和到达时间辨认直达声、反射声和风扇声。",
+          "prerequisites": [],
+          "math_cards": [],
+          "season": 1,
+          "sequence": 4,
+          "status": "planned"
+        },
+        {
+          "id": "T03-L1",
+          "level": "L1",
+          "title": "信噪比与麦克风距离",
+          "knowledge": "在同一测量窗口内比较语音和噪声功率。靠近话筒会改变直达声与背景声的比例。",
+          "visual": "在安静处和风口分别录音，保留相同增益，标明估计噪声的时间段。",
+          "prerequisites": [
+            "T03-L0",
+            "T02-L1"
+          ],
+          "math_cards": [
+            "M02"
+          ],
+          "season": 5,
+          "sequence": 49,
+          "status": "planned"
+        },
+        {
+          "id": "T03-L2",
+          "level": "L2",
+          "title": "麦克风阵列与回声消除",
+          "knowledge": "不同位置收到同一声音的时刻有差异。已知扬声器播了什么，还可估计回声并相减。",
+          "visual": "对齐两支话筒的近端语音，再单画远端播放参考和残余回声。",
+          "prerequisites": [
+            "T03-L1"
+          ],
+          "math_cards": [
+            "M04"
+          ],
+          "season": 5,
+          "sequence": 50,
+          "status": "planned"
+        },
+        {
+          "id": "T03-L3",
+          "level": "L3",
+          "title": "通话降噪前后的语音对比",
+          "knowledge": "降噪模型可能把轻声或辅音当成噪声。比较前后要对齐时间和响度。",
+          "visual": "用“十四”和“四十”展示干净声、混合声、处理结果及文字差异。",
+          "prerequisites": [
+            "T03-L2",
+            "T05-L3"
+          ],
+          "math_cards": [
+            "M02",
+            "M06"
+          ],
+          "season": 5,
+          "sequence": 51,
+          "status": "planned"
+        },
+        {
+          "id": "T03-L4",
+          "level": "L4",
+          "title": "远场拾音与设备选择",
+          "knowledge": "增加话筒、缩短距离、调整摆位和更换算法各有成本，双人同时说话时结果也会变。",
+          "visual": "在同一会议桌上标出近讲话筒、桌面阵列、吊顶话筒的拾音范围和失误点。",
+          "prerequisites": [
+            "T03-L3",
+            "T12-L2"
+          ],
+          "math_cards": [
+            "M02"
+          ],
+          "season": 5,
+          "sequence": 57,
+          "status": "planned"
+        },
+        {
+          "id": "T03-L5",
+          "level": "L5",
+          "title": "神经语音增强的评测",
+          "knowledge": "真实房间与模拟混响有差距。听感偏好、残余噪声和下游识别错误可能互相矛盾。",
+          "visual": "在陌生房间回放同一批语料，同时给出盲听结果与字错率，标注设备和样本量。",
+          "prerequisites": [
+            "T03-L4",
+            "T11-L4"
+          ],
+          "math_cards": [
+            "M08"
+          ],
+          "season": 6,
+          "sequence": 63,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "name": "语音检测与对话轮次",
+      "en": "Speech detection and turn-taking",
+      "aim": "把听到人声、说完一句和轮到谁接话分开。",
+      "case_ids": [
+        "A",
+        "C"
+      ],
+      "units": [
+        {
+          "id": "T04-L0",
+          "level": "L0",
+          "title": "语音对话中的停顿与断句",
+          "knowledge": "用户说“明天上午”后停了一下。按静音长度切分，可能把一句话分两次提交。",
+          "visual": "并排画出等待 400 和 800 毫秒时，系统第一次提交的语音里有哪些字。",
+          "prerequisites": [],
+          "math_cards": [],
+          "season": 1,
+          "sequence": 6,
+          "status": "planned"
+        },
+        {
+          "id": "T04-L1",
+          "level": "L1",
+          "title": "语音活动检测与唤醒词",
+          "knowledge": "语音活动检测（VAD）逐段判断有没有人声，唤醒词检测寻找特定短语。听到人声也可能只是电视在响。",
+          "visual": "同一段电视声与叫醒助手的指令下方，分别排列人声标记和唤醒结果。",
+          "prerequisites": [
+            "T04-L0",
+            "T02-L0"
+          ],
+          "math_cards": [],
+          "season": 1,
+          "sequence": 7,
+          "status": "planned"
+        },
+        {
+          "id": "T04-L2",
+          "level": "L2",
+          "title": "语音端点检测",
+          "knowledge": "连续无语音的时长达到门槛才提交。再开口会清除之前的累计值，噪声也可能干扰计时。",
+          "visual": "画出说话、等待、继续听、提交四个状态，标出计时开始和取消的条件。",
+          "prerequisites": [
+            "T04-L1"
+          ],
+          "math_cards": [
+            "M01"
+          ],
+          "season": 1,
+          "sequence": 8,
+          "status": "planned"
+        },
+        {
+          "id": "T04-L3",
+          "level": "L3",
+          "title": "断句等待时间的计算",
+          "knowledge": "把 600 毫秒停顿放在两段语音之间。等待 400 毫秒会在再次开口前 200 毫秒提交前半句，等待 800 毫秒时第二段先到。",
+          "visual": "同步显示播放位置、静音计时和每次提交的原文，并对照句尾等待。",
+          "prerequisites": [
+            "T04-L2"
+          ],
+          "math_cards": [
+            "M01"
+          ],
+          "season": 1,
+          "sequence": 9,
+          "status": "planned"
+        },
+        {
+          "id": "T04-L4",
+          "level": "L4",
+          "title": "语义断句与打断处理",
+          "knowledge": "结合句意完整性预测是否继续等待。用户改口时还要停止播放，标清哪些话已经被用户听到。",
+          "visual": "把“嗯”和“等等，改成周四”放进同一通电话，比较误停与漏停。",
+          "prerequisites": [
+            "T04-L3",
+            "T09-L3"
+          ],
+          "math_cards": [
+            "M07"
+          ],
+          "season": 5,
+          "sequence": 58,
+          "status": "planned"
+        },
+        {
+          "id": "T04-L5",
+          "level": "L5",
+          "title": "全双工语音对话评测",
+          "knowledge": "同时收听和说话时，附和、插话、旁人说话需要不同回应。平均响应速度掩盖误打断。",
+          "visual": "按交谈意图拆分时间轴，对照开口时刻、停止时刻和最终任务结果。",
+          "prerequisites": [
+            "T04-L4",
+            "T11-L4"
+          ],
+          "math_cards": [
+            "M08"
+          ],
+          "season": 6,
+          "sequence": 64,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "name": "语音识别与字幕",
+      "en": "Speech recognition and captions",
+      "aim": "弄清从声音到文字的过程，知道哪些字最值得回听。",
+      "case_ids": [
+        "A",
+        "B",
+        "C"
+      ],
+      "units": [
+        {
+          "id": "T05-L0",
+          "level": "L0",
+          "title": "实时字幕与转写结果",
+          "knowledge": "自动语音识别（ASR）把声音转成文字。边听边写时，后来的词可能让系统改写前文。",
+          "visual": "把“下周一”和“下周一早上”分三次显示，分清暂定文字、定稿和标点。",
+          "prerequisites": [],
+          "math_cards": [],
+          "season": 1,
+          "sequence": 5,
+          "status": "planned"
+        },
+        {
+          "id": "T05-L1",
+          "level": "L1",
+          "title": "语音识别的输入与输出",
+          "knowledge": "声音按帧表示，输出可以是字、词或更小的片段。说一个字要经历许多帧。",
+          "visual": "把“十点”两个字与多帧声学特征放在同一时间轴，标出长短不等的发音。",
+          "prerequisites": [
+            "T05-L0",
+            "T02-L2"
+          ],
+          "math_cards": [],
+          "season": 2,
+          "sequence": 20,
+          "status": "planned"
+        },
+        {
+          "id": "T05-L2",
+          "level": "L2",
+          "title": "语音识别中的对齐与解码",
+          "knowledge": "以连接时序分类（CTC）为例，先合并相邻重复标签，再去掉空白符。解码时还可比较多条候选路径。",
+          "visual": "对照“人 人”和“人 空白 人”两条路径。输出依次是“人”和“人人”。",
+          "prerequisites": [
+            "T05-L1",
+            "T10-L1"
+          ],
+          "math_cards": [
+            "M06"
+          ],
+          "season": 2,
+          "sequence": 21,
+          "status": "planned"
+        },
+        {
+          "id": "T05-L3",
+          "level": "L3",
+          "title": "中文转写的字错率",
+          "knowledge": "对齐参考文本和识别文本，统计替换、删除、插入。先统一数字写法与标点规则。",
+          "visual": "把“明天上午十点开会”听成“明天上午九点开会”，8 字错 1 字，时间字段也错了。",
+          "prerequisites": [
+            "T05-L2"
+          ],
+          "math_cards": [
+            "M06"
+          ],
+          "season": 2,
+          "sequence": 22,
+          "status": "planned"
+        },
+        {
+          "id": "T05-L4",
+          "level": "L4",
+          "title": "流式识别与整段转写",
+          "knowledge": "短窗口能早点出字，后面的上下文有助于改错。字幕频繁回改也会影响阅读。",
+          "visual": "同一通客服录音分别跑流式和离线流程，对比首字、稳定文字和最终工单时间。",
+          "prerequisites": [
+            "T05-L3",
+            "T11-L3"
+          ],
+          "math_cards": [
+            "M07"
+          ],
+          "season": 4,
+          "sequence": 44,
+          "status": "planned"
+        },
+        {
+          "id": "T05-L5",
+          "level": "L5",
+          "title": "大模型语音识别与内容臆造",
+          "knowledge": "语言先验有助于补足模糊词，也可能在长静音或噪声里生成没有人说过的话。",
+          "visual": "把低信噪比、纯背景声和清晰录音分组，对照漏字、凭空多出的句子及复核成本。",
+          "prerequisites": [
+            "T05-L4",
+            "T10-L4"
+          ],
+          "math_cards": [
+            "M08"
+          ],
+          "season": 6,
+          "sequence": 65,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "name": "说话人区分与语音分离",
+      "en": "Speaker diarization and separation",
+      "aim": "在多人录音里回答谁在什么时候说话，以及哪部分仍不确定。",
+      "case_ids": [
+        "B",
+        "C"
+      ],
+      "units": [
+        {
+          "id": "T06-L0",
+          "level": "L0",
+          "title": "会议录音中的说话人",
+          "knowledge": "逐字稿可以一字不错，却把同意和反对记在了相反的人名下。",
+          "visual": "给“我来发”和“不用”各加一条发言轨，保留重叠片段。",
+          "prerequisites": [],
+          "math_cards": [],
+          "season": 2,
+          "sequence": 16,
+          "status": "planned"
+        },
+        {
+          "id": "T06-L1",
+          "level": "L1",
+          "title": "说话人标签与身份核验",
+          "knowledge": "区分发言者只需临时编号。核验指定身份还要额外参考资料和决策规则。",
+          "visual": "展示发言者甲、乙两行，拿掉姓名栏后仍能读出发言顺序。",
+          "prerequisites": [
+            "T06-L0"
+          ],
+          "math_cards": [],
+          "season": 2,
+          "sequence": 17,
+          "status": "planned"
+        },
+        {
+          "id": "T06-L2",
+          "level": "L2",
+          "title": "说话人特征与聚类",
+          "knowledge": "把短片段表示成向量，根据相近程度分组。太短的片段和重叠语音会干扰分组。",
+          "visual": "将四段语音画成点，再把组号贴回时间轴。说明二维图只用于示意。",
+          "prerequisites": [
+            "T06-L1",
+            "T10-L1"
+          ],
+          "math_cards": [
+            "M05"
+          ],
+          "season": 2,
+          "sequence": 23,
+          "status": "planned"
+        },
+        {
+          "id": "T06-L3",
+          "level": "L3",
+          "title": "重叠语音与会议纪要",
+          "knowledge": "标记两人同时在说话，和把混合声拆成两路音频是不同任务。分离后仍可能串音。",
+          "visual": "从两条交叠的发言轨回到逐字稿，把无法确定归属的承诺标为待确认。",
+          "prerequisites": [
+            "T06-L2",
+            "T05-L3"
+          ],
+          "math_cards": [],
+          "season": 2,
+          "sequence": 24,
+          "status": "planned"
+        },
+        {
+          "id": "T06-L4",
+          "level": "L4",
+          "title": "说话人区分错误率",
+          "knowledge": "按参考说话时长计算漏检、误报与说话人混淆。说明怎样处理发言边界与重叠片段。",
+          "visual": "同一段会议按两套边界容差重算，指出变化来自评分规则还是模型。",
+          "prerequisites": [
+            "T06-L3",
+            "T11-L2"
+          ],
+          "math_cards": [
+            "M06"
+          ],
+          "season": 5,
+          "sequence": 59,
+          "status": "planned"
+        },
+        {
+          "id": "T06-L5",
+          "level": "L5",
+          "title": "多说话人语音模型",
+          "knowledge": "比较先分人再识别与联合输出带人名标签的文本，跟踪长会议中的标签漂移。",
+          "visual": "给会议中途加入、离开和重新加入的人留出三处核对点，同时检查名字与原话。",
+          "prerequisites": [
+            "T06-L4",
+            "T05-L4"
+          ],
+          "math_cards": [
+            "M08"
+          ],
+          "season": 6,
+          "sequence": 66,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "name": "语音合成与配音",
+      "en": "Speech synthesis and dubbing",
+      "aim": "从读对字到读出意思，分清自然、清楚和可靠。",
+      "case_ids": [
+        "A",
+        "D"
+      ],
+      "units": [
+        {
+          "id": "T07-L0",
+          "level": "L0",
+          "title": "文字转语音与数字读法",
+          "knowledge": "同样的数字写在时间、编号和数量里，读法可能不同。合成前需要识别用途。",
+          "visual": "“10:00”读“十点”，“10 号展柜”读“十号展柜”，编号“010”按位读。",
+          "prerequisites": [],
+          "math_cards": [],
+          "season": 1,
+          "sequence": 11,
+          "status": "planned"
+        },
+        {
+          "id": "T07-L1",
+          "level": "L1",
+          "title": "多音字与语音韵律",
+          "knowledge": "先确定读音和词界，再安排停顿、时长与重音。标点只提供部分线索。",
+          "visual": "用“银行行长”标出两个 háng 和一个 zhǎng，再比较两种意群划分。",
+          "prerequisites": [
+            "T07-L0",
+            "T01-L1"
+          ],
+          "math_cards": [],
+          "season": 3,
+          "sequence": 28,
+          "status": "planned"
+        },
+        {
+          "id": "T07-L2",
+          "level": "L2",
+          "title": "神经语音合成与声码器",
+          "knowledge": "以一种常见的文字转语音（TTS）架构为例，先预测音素时长和声学特征，再由声码器生成波形。",
+          "visual": "把“请往左走”的文本、音素、声谱图和波形逐列对齐，标出模型预测的部分。",
+          "prerequisites": [
+            "T07-L1",
+            "T02-L2",
+            "T10-L1"
+          ],
+          "math_cards": [
+            "M03"
+          ],
+          "season": 3,
+          "sequence": 29,
+          "status": "planned"
+        },
+        {
+          "id": "T07-L3",
+          "level": "L3",
+          "title": "展馆导览的配音过程",
+          "knowledge": "处理“3 号厅，B12 展柜”的读法，补充发音词典，再检查时长和画面。",
+          "visual": "从原稿到规范读法、分句、合成、试听和返修，保留一次编号读错的对照。",
+          "prerequisites": [
+            "T07-L2"
+          ],
+          "math_cards": [],
+          "season": 3,
+          "sequence": 30,
+          "status": "planned"
+        },
+        {
+          "id": "T07-L4",
+          "level": "L4",
+          "title": "合成语音的自然度与可懂度",
+          "knowledge": "声音听着流畅，听众仍可能抄错展柜编号。盲听偏好与关键信息复述应分开。",
+          "visual": "同一段导览在耳机与展厅外放，比较听感评分、专名听辨和参与人数。",
+          "prerequisites": [
+            "T07-L3",
+            "T01-L4"
+          ],
+          "math_cards": [
+            "M08"
+          ],
+          "season": 3,
+          "sequence": 36,
+          "status": "planned"
+        },
+        {
+          "id": "T07-L5",
+          "level": "L5",
+          "title": "生成式配音与声音授权",
+          "knowledge": "区分声音设计、个人声音辅助与模仿特定人物。记录用途、期限、撤回与素材来源。",
+          "visual": "用虚构讲解员比较音色相似、内容正确、授权充分三项独立条件。",
+          "prerequisites": [
+            "T07-L4",
+            "T11-L4"
+          ],
+          "math_cards": [],
+          "season": 6,
+          "sequence": 67,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "name": "方言、多语言与语音翻译",
+      "en": "Dialects and speech translation",
+      "aim": "从中文与外语混说的日常情况，理解语言差异与翻译延迟。",
+      "case_ids": [
+        "C",
+        "D"
+      ],
+      "units": [
+        {
+          "id": "T08-L0",
+          "level": "L0",
+          "title": "口音、方言与语言切换",
+          "knowledge": "同一词的发音会有地域差异，一句话里也可能夹着外语、品牌和编号。",
+          "visual": "导览语句“到 B 区看 AI 展”对照不同读法，保留原意相同的转写变体。",
+          "prerequisites": [],
+          "math_cards": [],
+          "season": 3,
+          "sequence": 31,
+          "status": "planned"
+        },
+        {
+          "id": "T08-L1",
+          "level": "L1",
+          "title": "语种识别与多语言转写",
+          "knowledge": "判别一段话属于哪种语言，和把每个词写下来是两项任务。整句标签容易遗漏句中切换。",
+          "visual": "给导览录音标出短语边界，标记专名、外来词与暂时判断不了的片段。",
+          "prerequisites": [
+            "T08-L0",
+            "T05-L1"
+          ],
+          "math_cards": [],
+          "season": 3,
+          "sequence": 32,
+          "status": "planned"
+        },
+        {
+          "id": "T08-L2",
+          "level": "L2",
+          "title": "语音翻译的两种路径",
+          "knowledge": "串联识别、文本翻译与合成时，中间结果可以检查。直接语音翻译可利用声音线索，仍要核实含义。",
+          "visual": "把同一句带否定词的指路语画成两条路径，指出各自能观察的中间结果。",
+          "prerequisites": [
+            "T08-L1",
+            "T07-L2"
+          ],
+          "math_cards": [],
+          "season": 3,
+          "sequence": 33,
+          "status": "planned"
+        },
+        {
+          "id": "T08-L3",
+          "level": "L3",
+          "title": "双语字幕的时间对齐",
+          "knowledge": "两种语言的语序和长度不同。译文要兼顾语义完整、屏幕停留和画面切换。",
+          "visual": "沿“别进三号厅，改去二号厅”的原声，标出否定词、目的地与字幕改写时刻。",
+          "prerequisites": [
+            "T08-L2",
+            "T05-L3"
+          ],
+          "math_cards": [
+            "M01"
+          ],
+          "season": 3,
+          "sequence": 34,
+          "status": "planned"
+        },
+        {
+          "id": "T08-L4",
+          "level": "L4",
+          "title": "同声传译的等待策略",
+          "knowledge": "等更多上下文能减少返工，却会让听众落后。已经播出的错误无法像字幕一样擦去。",
+          "visual": "展开一句先报展厅再纠正方向的话，比较先译、等半句、补充更正的听众经历。",
+          "prerequisites": [
+            "T08-L3",
+            "T11-L3"
+          ],
+          "math_cards": [
+            "M07"
+          ],
+          "season": 4,
+          "sequence": 47,
+          "status": "planned"
+        },
+        {
+          "id": "T08-L5",
+          "level": "L5",
+          "title": "方言与低资源语言评测",
+          "knowledge": "区分判断方言类别和听写原文，核实每组人数、说话人划分、书写规范及测试地域。",
+          "visual": "给同一组录音做两张成绩表，观察样本多的地区怎样影响总平均。",
+          "prerequisites": [
+            "T08-L4",
+            "T11-L4"
+          ],
+          "math_cards": [
+            "M08"
+          ],
+          "season": 6,
+          "sequence": 68,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "name": "语音助手与工具调用",
+      "en": "Voice assistants and tool use",
+      "aim": "从听懂指令到查到业务回执，辨认每一步的责任。",
+      "case_ids": [
+        "A",
+        "C"
+      ],
+      "units": [
+        {
+          "id": "T09-L0",
+          "level": "L0",
+          "title": "语音助手的工作过程",
+          "knowledge": "一句提醒要经过收音、理解、安排日程和回答。先按功能读图，同一个模型也能承担多步。",
+          "visual": "跟着“明天上午十点提醒我开会”，把波形、文字、待办事项和回执一一对应。",
+          "prerequisites": [],
+          "math_cards": [],
+          "season": 1,
+          "sequence": 1,
+          "status": "planned"
+        },
+        {
+          "id": "T09-L1",
+          "level": "L1",
+          "title": "语音指令中的时间与任务",
+          "knowledge": "识别动作、日期、时间和提醒内容。“明天”取决于发话时的当地日期，缺了时间要追问。",
+          "visual": "假设当地是 12 月 12 日，对比只听到“明天上午”和收到完整句子后的日程草稿。",
+          "prerequisites": [
+            "T09-L0",
+            "T04-L3",
+            "T05-L0"
+          ],
+          "math_cards": [],
+          "season": 1,
+          "sequence": 10,
+          "status": "planned"
+        },
+        {
+          "id": "T09-L2",
+          "level": "L2",
+          "title": "多轮对话与状态更新",
+          "knowledge": "把已知信息和待确认信息分开。听到“不，改周四”要替换旧日期，同时保留已有的地点。",
+          "visual": "展示改口前后的预约单，区分用户说过、系统推断和用户确认的字段。",
+          "prerequisites": [
+            "T09-L1",
+            "T10-L2"
+          ],
+          "math_cards": [],
+          "season": 4,
+          "sequence": 42,
+          "status": "planned"
+        },
+        {
+          "id": "T09-L3",
+          "level": "L3",
+          "title": "语音助手的工具调用与回执",
+          "knowledge": "检查参数与授权，提交请求，核实写入结果再回答。超时后先查询，避免重复改约。",
+          "visual": "画一次模拟改约，从周三改到周四，写入后回执丢失，再查到唯一一笔记录。",
+          "prerequisites": [
+            "T09-L2"
+          ],
+          "math_cards": [],
+          "season": 4,
+          "sequence": 43,
+          "status": "planned"
+        },
+        {
+          "id": "T09-L4",
+          "level": "L4",
+          "title": "语音对话系统的架构选择",
+          "knowledge": "比较分步识别与合成、直接语音对话和外接业务工具。考虑可追溯性、等待和人工接管。",
+          "visual": "同一改约来电走两条路径，标出哪里能回听、修正、暂停执行或转人工。",
+          "prerequisites": [
+            "T09-L3",
+            "T05-L4",
+            "T11-L4"
+          ],
+          "math_cards": [
+            "M07"
+          ],
+          "season": 4,
+          "sequence": 48,
+          "status": "planned"
+        },
+        {
+          "id": "T09-L5",
+          "level": "L5",
+          "title": "实时语音智能体的可靠性",
+          "knowledge": "连续对话中用户可能改口、取消或插话。检查最终状态是否符合最后一次有效意图。",
+          "visual": "把自我纠正发生在提交前和提交后各画一次，分别核对撤销、回执和任务成功。",
+          "prerequisites": [
+            "T09-L4",
+            "T04-L5"
+          ],
+          "math_cards": [
+            "M08"
+          ],
+          "season": 6,
+          "sequence": 69,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "name": "语音模型与训练数据",
+      "en": "Speech models and training data",
+      "aim": "让读者看见模型如何从样本学到规律，也看见数据缺了什么。",
+      "case_ids": [
+        "B",
+        "C"
+      ],
+      "units": [
+        {
+          "id": "T10-L0",
+          "level": "L0",
+          "title": "语音模型的训练样本",
+          "knowledge": "录音、文字、时间与说话环境组成样本。训练集里安静的朗读多，嘈杂的对话少，应用效果会受影响。",
+          "visual": "把录音棚朗读和远程会议的语速、停顿、设备与重叠人声并排。",
+          "prerequisites": [],
+          "math_cards": [],
+          "season": 2,
+          "sequence": 18,
+          "status": "planned"
+        },
+        {
+          "id": "T10-L1",
+          "level": "L1",
+          "title": "语音特征与向量",
+          "knowledge": "从一帧能量到一段声音的数字表示，模型可以保留不同线索。相似需要先说明比较任务。",
+          "visual": "同一个人说不同词、两个人说同一个词，分别按内容和音色分组。",
+          "prerequisites": [
+            "T10-L0",
+            "T02-L2"
+          ],
+          "math_cards": [
+            "M05"
+          ],
+          "season": 2,
+          "sequence": 19,
+          "status": "planned"
+        },
+        {
+          "id": "T10-L2",
+          "level": "L2",
+          "title": "语音模型的训练与推理",
+          "knowledge": "用给定目标计算损失，沿梯度下降方向小步更新模型参数。推理使用已学参数。再看如何从未转写语音构造预测目标。",
+          "visual": "逐帧遮住一小段声音，对照自监督预训练、带标注微调和上线预测。",
+          "prerequisites": [
+            "T10-L1",
+            "T05-L2"
+          ],
+          "math_cards": [
+            "M05",
+            "M06"
+          ],
+          "season": 4,
+          "sequence": 37,
+          "status": "planned"
+        },
+        {
+          "id": "T10-L3",
+          "level": "L3",
+          "title": "训练集与测试集划分",
+          "knowledge": "把同一通话切片后随机分组，可能让测试出现训练时听过的声音和背景。",
+          "visual": "用六通电话演示按片段划分与按说话人划分，标明重复样本和预留测试组。",
+          "prerequisites": [
+            "T10-L2"
+          ],
+          "math_cards": [
+            "M08"
+          ],
+          "season": 4,
+          "sequence": 38,
+          "status": "planned"
+        },
+        {
+          "id": "T10-L4",
+          "level": "L4",
+          "title": "语音模型适配与术语表",
+          "knowledge": "比较热词提示、外部词表和参数微调。解决生僻词误识别后，还要检查普通词有没有变差。",
+          "visual": "在含专名和不含专名的两组来电中，追踪修正次数和新增误报。",
+          "prerequisites": [
+            "T10-L3",
+            "T11-L3"
+          ],
+          "math_cards": [
+            "M08"
+          ],
+          "season": 4,
+          "sequence": 45,
+          "status": "planned"
+        },
+        {
+          "id": "T10-L5",
+          "level": "L5",
+          "title": "多模态语音模型与语音表征",
+          "knowledge": "连续声学特征、离散音频单元和文本表示保留的信息不同。比较模型是否真正使用音频线索。",
+          "visual": "让同一文字配两种语调，再去掉音频做对照，查看回答是否仍有依据。",
+          "prerequisites": [
+            "T10-L4",
+            "T02-L5",
+            "T09-L5"
+          ],
+          "math_cards": [
+            "M05"
+          ],
+          "season": 6,
+          "sequence": 70,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "name": "质量评测、隐私与无障碍",
+      "en": "Evaluation, privacy and accessibility",
+      "aim": "看谁用得好、谁容易遇到问题，以及哪些证据可以保留。",
+      "case_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "units": [
+        {
+          "id": "T11-L0",
+          "level": "L0",
+          "title": "语音识别错误与任务结果",
+          "knowledge": "听错语气词和听错时间都可能只差一个字，后果却不同。系统说“好了”还需要记录来证实。",
+          "visual": "并列原话、识别文字、助手答复与最终日程，分别判断逐字稿、时间与写入结果。",
+          "prerequisites": [
+            "T09-L1"
+          ],
+          "math_cards": [],
+          "season": 1,
+          "sequence": 12,
+          "status": "planned"
+        },
+        {
+          "id": "T11-L1",
+          "level": "L1",
+          "title": "语音数据的用途与授权",
+          "knowledge": "录音、转写、说话人特征和摘要是不同资料。说明用途、知情选择、访问范围和保留时长。",
+          "visual": "沿一次客服电话标记哪些资料用于办事、哪些另需确认用途、哪些可以不保存。",
+          "prerequisites": [
+            "T11-L0"
+          ],
+          "math_cards": [],
+          "season": 4,
+          "sequence": 39,
+          "status": "planned"
+        },
+        {
+          "id": "T11-L2",
+          "level": "L2",
+          "title": "字错率与任务成功率",
+          "knowledge": "字错率按参考字数计算，业务成功率按合格任务总数计算。先约定拒绝、取消和转人工的口径。",
+          "visual": "两个系统都错一个字，一个改错称呼，另一个改错日期，各自核对最终工单。",
+          "prerequisites": [
+            "T11-L1",
+            "T05-L3"
+          ],
+          "math_cards": [
+            "M06"
+          ],
+          "season": 4,
+          "sequence": 40,
+          "status": "planned"
+        },
+        {
+          "id": "T11-L3",
+          "level": "L3",
+          "title": "语音服务的分组评测",
+          "knowledge": "按设备、语言和噪声分组。小组样本少，几个错误就可能大幅改变比例。",
+          "visual": "示例中安静组 90 次中成功 89 次，嘈杂组 10 次中成功 6 次，整体 95% 掩盖了后者的 60%。",
+          "prerequisites": [
+            "T11-L2",
+            "T10-L3"
+          ],
+          "math_cards": [
+            "M08"
+          ],
+          "season": 4,
+          "sequence": 41,
+          "status": "planned"
+        },
+        {
+          "id": "T11-L4",
+          "level": "L4",
+          "title": "无障碍交互与人工接管",
+          "knowledge": "长停顿、口吃或无法听清语音时，保留文字确认、延长等待、键盘改正和人工渠道。",
+          "visual": "比较一位需要长停顿的用户在自动断句、按键结束、文字改约下的完整操作。",
+          "prerequisites": [
+            "T11-L3",
+            "T09-L3"
+          ],
+          "math_cards": [],
+          "season": 4,
+          "sequence": 46,
+          "status": "planned"
+        },
+        {
+          "id": "T11-L5",
+          "level": "L5",
+          "title": "合成语音识别与可信来源",
+          "knowledge": "检测分数、来源标记和当事人授权回答不同问题。新设备和再压缩会改变检测结果。",
+          "visual": "用已知来源的合成样本与授权实录说明误判和漏判，标出证据不足时的人工确认。",
+          "prerequisites": [
+            "T11-L4",
+            "T07-L5"
+          ],
+          "math_cards": [
+            "M06",
+            "M08"
+          ],
+          "season": 6,
+          "sequence": 71,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "name": "设备、部署与产业成本",
+      "en": "Devices, deployment and economics",
+      "aim": "把产品表现拆到话筒、模型服务、业务流程和长期维护上。",
+      "case_ids": [
+        "A",
+        "B",
+        "C"
+      ],
+      "units": [
+        {
+          "id": "T12-L0",
+          "level": "L0",
+          "title": "本地语音与云端服务",
+          "knowledge": "录音、唤醒、转写和日程写入可以在不同地方完成。失去网络后，部分功能仍能用。",
+          "visual": "断开网络后，逐项查看保存录音、生成字幕、同步提醒和显示回执。",
+          "prerequisites": [],
+          "math_cards": [],
+          "season": 5,
+          "sequence": 52,
+          "status": "planned"
+        },
+        {
+          "id": "T12-L1",
+          "level": "L1",
+          "title": "语音服务的延迟与吞吐量",
+          "knowledge": "首个结果要等多久、一小时能处理多少录音，是两种指标。区分实时播放和离线积压。",
+          "visual": "两段录音同时排队，用横条表示等待、计算和输出时间。",
+          "prerequisites": [
+            "T12-L0"
+          ],
+          "math_cards": [
+            "M07"
+          ],
+          "season": 5,
+          "sequence": 53,
+          "status": "planned"
+        },
+        {
+          "id": "T12-L2",
+          "level": "L2",
+          "title": "实时语音的网络传输",
+          "knowledge": "小块发送让接收端早点处理，网络抖动可能导致断续。缓冲能平滑播放，也会增加等待。",
+          "visual": "把发送、到达和播放三排时间对齐，找出迟到的数据包和空出来的时段。",
+          "prerequisites": [
+            "T12-L1",
+            "T03-L2"
+          ],
+          "math_cards": [
+            "M07"
+          ],
+          "season": 5,
+          "sequence": 54,
+          "status": "planned"
+        },
+        {
+          "id": "T12-L3",
+          "level": "L3",
+          "title": "语音服务的单位成本",
+          "knowledge": "汇总设备分摊、推理、存储和复核费用。分母用达到质量要求的成品时长。",
+          "visual": "假设 10 小时录音花 120 元，8 小时成品可用，每可用小时 15 元。",
+          "prerequisites": [
+            "T12-L2"
+          ],
+          "math_cards": [
+            "M07"
+          ],
+          "season": 5,
+          "sequence": 55,
+          "status": "planned"
+        },
+        {
+          "id": "T12-L4",
+          "level": "L4",
+          "title": "端侧、云端与混合部署",
+          "knowledge": "考虑设备算力、峰值并发、网络中断、数据留存、服务替换和人工兜底。",
+          "visual": "为会议室比较三种部署，把成本、断网后可用功能和替换代价列在一起。",
+          "prerequisites": [
+            "T12-L3",
+            "T02-L4",
+            "T03-L4",
+            "T06-L4"
+          ],
+          "math_cards": [
+            "M07"
+          ],
+          "season": 5,
+          "sequence": 60,
+          "status": "planned"
+        },
+        {
+          "id": "T12-L5",
+          "level": "L5",
+          "title": "语音产业分工与服务采购",
+          "knowledge": "沿设备、数据、模型、接口和行业软件追踪责任，核对版本寿命、开放范围与迁移成本。",
+          "visual": "用同一批会议录音列出供应商替换前后要重测的功能、要迁出的数据和要重算的费用。",
+          "prerequisites": [
+            "T12-L4"
+          ],
+          "math_cards": [
+            "M07",
+            "M08"
+          ],
+          "season": 6,
+          "sequence": 72,
+          "status": "planned"
+        }
+      ]
+    }
+  ],
+  "math_cards": [
+    {
+      "id": "M01",
+      "title": "采样与时间换算",
+      "example": "每秒取 16000 个样本，10 毫秒就是 160 个。分清样本序号和时长。",
+      "units": [
+        "T04-L2",
+        "T04-L3",
+        "T01-L1",
+        "T02-L1",
+        "T01-L3",
+        "T02-L3",
+        "T08-L3",
+        "T02-L4"
+      ]
+    },
+    {
+      "id": "M02",
+      "title": "功率比与分贝",
+      "example": "同一测量条件下，信号功率为噪声的 10 倍，信噪比为 10 分贝。幅度比换算另有条件。",
+      "units": [
+        "T01-L4",
+        "T03-L1",
+        "T03-L3",
+        "T03-L4"
+      ]
+    },
+    {
+      "id": "M03",
+      "title": "频率、加窗与傅里叶变换",
+      "example": "在一小段声音里寻找不同快慢的振动。窗越长，越难确定短促变化发生的时刻。",
+      "units": [
+        "T02-L2",
+        "T01-L2",
+        "T02-L3",
+        "T07-L2"
+      ]
+    },
+    {
+      "id": "M04",
+      "title": "时间差与相关性",
+      "example": "给两路相同的短音错开 3 个采样点，逐格平移，找到最吻合的位置。",
+      "units": [
+        "T03-L2"
+      ]
+    },
+    {
+      "id": "M05",
+      "title": "向量与相似度",
+      "example": "画两根方向相同、长度不同的箭头。余弦相似度相同，数值可以不同。",
+      "units": [
+        "T10-L1",
+        "T06-L2",
+        "T10-L2",
+        "T02-L5",
+        "T10-L5"
+      ]
+    },
+    {
+      "id": "M06",
+      "title": "概率、损失与编辑距离",
+      "example": "同一个正确字的预测概率从 0.2 到 0.8，负对数损失下降。输出文字是否改变还取决于其他候选。用编辑距离数实际错字。",
+      "units": [
+        "T05-L2",
+        "T05-L3",
+        "T10-L2",
+        "T11-L2",
+        "T03-L3",
+        "T06-L4",
+        "T11-L5"
+      ]
+    },
+    {
+      "id": "M07",
+      "title": "队列、延迟与分位数",
+      "example": "把 100 次等待从短到长排列，按最近秩法看第 95 个数。并行步骤只算实际经过的时间。",
+      "units": [
+        "T05-L4",
+        "T08-L4",
+        "T09-L4",
+        "T12-L1",
+        "T12-L2",
+        "T12-L3",
+        "T04-L4",
+        "T12-L4",
+        "T12-L5"
+      ]
+    },
+    {
+      "id": "M08",
+      "title": "抽样与不确定性",
+      "example": "9 人中 8 人完成，和 900 人中 800 人完成，比例相同，估计精度不同。重复录音还要按人分组。",
+      "units": [
+        "T07-L4",
+        "T10-L3",
+        "T11-L3",
+        "T10-L4",
+        "T01-L5",
+        "T03-L5",
+        "T04-L5",
+        "T05-L5",
+        "T06-L5",
+        "T08-L5",
+        "T09-L5",
+        "T11-L5",
+        "T12-L5"
+      ]
+    }
+  ],
+  "pilot": [
+    {
+      "subtitle": "一句话怎样变成日程里的提醒？",
+      "illustration": "先画手机旁的四份记录，分别是用户原话、机器转写、日程草稿和日程回执。",
+      "takeaway": "四份记录可以逐一核实。",
+      "unit": "T09-L0",
+      "no": 1,
+      "title": "语音助手的工作过程",
+      "evidence": [
+        "R05"
+      ]
+    },
+    {
+      "subtitle": "同一个“啊”，说高一点和说响一点有什么不同？",
+      "illustration": "让两组波形共享时间标尺，一组改变周期，另一组只改变幅度。",
+      "takeaway": "振动更快与振幅更大是两件事。",
+      "unit": "T01-L0",
+      "no": 2,
+      "title": "人声的高低与强弱",
+      "evidence": [
+        "R10"
+      ]
+    },
+    {
+      "subtitle": "屏幕上的波形为什么在这里变平了？",
+      "illustration": "放大“上午”和“十点”之间的录音，再展开一小段采样点。",
+      "takeaway": "波形能标出安静的一段，读不出说话人的打算。",
+      "unit": "T02-L0",
+      "no": 3,
+      "title": "数字录音与波形",
+      "evidence": [
+        "R10"
+      ]
+    },
+    {
+      "subtitle": "在厨房里说话，助手还听见了什么？",
+      "illustration": "画出人声、风扇和墙面反射怎样一起到达手机。",
+      "takeaway": "把风扇关掉，墙面的反射依然存在。",
+      "unit": "T03-L0",
+      "no": 4,
+      "title": "背景噪声与混响",
+      "evidence": [
+        "R04"
+      ]
+    },
+    {
+      "subtitle": "为什么刚显示的字还会变？",
+      "illustration": "让字幕随“十点提醒我开会”逐步出现，把临时结果与最后保留的文字分开。",
+      "takeaway": "读取时间字段应看最终确认的内容。",
+      "unit": "T05-L0",
+      "no": 5,
+      "title": "实时字幕与转写结果",
+      "evidence": [
+        "R01"
+      ]
+    },
+    {
+      "subtitle": "为什么我还没说完，助手就接话了？",
+      "illustration": "同一处 600 毫秒停顿，比较系统等 400 和 800 毫秒时分别收到了什么。",
+      "takeaway": "停下来想一想也会被当成说完了。",
+      "unit": "T04-L0",
+      "no": 6,
+      "title": "语音对话中的停顿与断句",
+      "prototype": "中文主图与共用时间轴",
+      "evidence": [
+        "R09"
+      ]
+    },
+    {
+      "subtitle": "电视里有人说话，手机也该回应吗？",
+      "illustration": "把人声、唤醒词和当前会话状态分成三行，划出各自生效的区间。",
+      "takeaway": "检测到人声只是一个线索。",
+      "unit": "T04-L1",
+      "no": 7,
+      "title": "语音活动检测与唤醒词",
+      "evidence": [
+        "R09"
+      ]
+    },
+    {
+      "subtitle": "计时从哪里开始，什么时候清零？",
+      "illustration": "沿着第六课的录音，把系统当前的状态标在每段声音下。",
+      "takeaway": "听到新的人声后，下一次停顿重新计时。",
+      "unit": "T04-L2",
+      "no": 8,
+      "title": "语音端点检测",
+      "evidence": [
+        "R09"
+      ]
+    },
+    {
+      "subtitle": "多等 400 毫秒，整句话会怎样变化？",
+      "illustration": "播放同一条录音，暂停在第一次提交处，对照系统收到的文字和真实时刻。",
+      "takeaway": "句中能少断一次，句末也会多等一会儿。",
+      "unit": "T04-L3",
+      "no": 9,
+      "title": "断句等待时间的计算",
+      "prototype": "断句计算演示",
+      "evidence": [
+        "R09"
+      ]
+    },
+    {
+      "subtitle": "只听见“明天上午”，还缺哪些信息？",
+      "illustration": "对照两份日程草稿，标出日期基准、时间、动作和内容。",
+      "takeaway": "缺少关键字段时，先问清楚。",
+      "unit": "T09-L1",
+      "no": 10,
+      "title": "语音指令中的时间与任务",
+      "evidence": [
+        "R05"
+      ]
+    },
+    {
+      "subtitle": "为什么“10:00”和“010”读起来不一样？",
+      "illustration": "从显示的数字到读法再到回答录音，标出时刻和编号的区别。",
+      "takeaway": "读法取决于数字在这句话里表示什么。",
+      "unit": "T07-L0",
+      "no": 11,
+      "title": "文字转语音与数字读法",
+      "evidence": [
+        "R08"
+      ]
+    },
+    {
+      "subtitle": "助手说“设好了”，日程里真的有吗？",
+      "illustration": "并排画三种结局，分别是听错时间、写入失败、成功写入且回执一致。",
+      "takeaway": "核对提醒日期与时间，才能确认事情办对了。",
+      "unit": "T11-L0",
+      "no": 12,
+      "title": "语音识别错误与任务结果",
+      "evidence": [
+        "R05"
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "name": "第一次了解语音 AI",
+      "goal": "用一条提醒看清助手从听到做到的过程。",
+      "focus": [
+        "T09-L0",
+        "T04-L0",
+        "T04-L3",
+        "T09-L1",
+        "T11-L0"
+      ],
+      "with_prerequisites": [
+        "T09-L0",
+        "T02-L0",
+        "T05-L0",
+        "T04-L0",
+        "T04-L1",
+        "T04-L2",
+        "T04-L3",
+        "T09-L1",
+        "T11-L0"
+      ]
+    },
+    {
+      "name": "经常用录音整理工作",
+      "goal": "判断纪要中哪一句可以引用，哪一句需要回听。",
+      "focus": [
+        "T02-L0",
+        "T05-L0",
+        "T05-L3",
+        "T06-L0",
+        "T06-L3",
+        "T11-L1"
+      ],
+      "with_prerequisites": [
+        "T09-L0",
+        "T02-L0",
+        "T05-L0",
+        "T04-L0",
+        "T04-L1",
+        "T04-L2",
+        "T04-L3",
+        "T09-L1",
+        "T11-L0",
+        "T02-L1",
+        "T02-L2",
+        "T06-L0",
+        "T06-L1",
+        "T10-L0",
+        "T10-L1",
+        "T05-L1",
+        "T05-L2",
+        "T05-L3",
+        "T06-L2",
+        "T06-L3",
+        "T11-L1"
+      ]
+    },
+    {
+      "name": "做内容、配音与无障碍服务",
+      "goal": "让听众听清编号，也让静音阅读的人明白是谁说了什么。",
+      "focus": [
+        "T01-L1",
+        "T07-L1",
+        "T07-L3",
+        "T08-L3",
+        "T07-L4",
+        "T11-L4"
+      ],
+      "with_prerequisites": [
+        "T09-L0",
+        "T01-L0",
+        "T02-L0",
+        "T03-L0",
+        "T05-L0",
+        "T04-L0",
+        "T04-L1",
+        "T04-L2",
+        "T04-L3",
+        "T09-L1",
+        "T07-L0",
+        "T11-L0",
+        "T01-L1",
+        "T02-L1",
+        "T02-L2",
+        "T10-L0",
+        "T10-L1",
+        "T05-L1",
+        "T05-L2",
+        "T05-L3",
+        "T01-L2",
+        "T01-L3",
+        "T07-L1",
+        "T07-L2",
+        "T07-L3",
+        "T08-L0",
+        "T08-L1",
+        "T08-L2",
+        "T08-L3",
+        "T01-L4",
+        "T07-L4",
+        "T10-L2",
+        "T10-L3",
+        "T11-L1",
+        "T11-L2",
+        "T11-L3",
+        "T09-L2",
+        "T09-L3",
+        "T11-L4"
+      ]
+    },
+    {
+      "name": "开发和采购语音产品",
+      "goal": "比较端侧与云端方案，给出验收口径和替换成本。",
+      "focus": [
+        "T10-L2",
+        "T11-L3",
+        "T09-L3",
+        "T09-L4",
+        "T12-L3",
+        "T12-L4",
+        "T12-L5"
+      ],
+      "with_prerequisites": [
+        "T09-L0",
+        "T02-L0",
+        "T03-L0",
+        "T05-L0",
+        "T04-L0",
+        "T04-L1",
+        "T04-L2",
+        "T04-L3",
+        "T09-L1",
+        "T11-L0",
+        "T02-L1",
+        "T02-L2",
+        "T06-L0",
+        "T06-L1",
+        "T10-L0",
+        "T10-L1",
+        "T05-L1",
+        "T05-L2",
+        "T05-L3",
+        "T06-L2",
+        "T06-L3",
+        "T02-L3",
+        "T10-L2",
+        "T10-L3",
+        "T11-L1",
+        "T11-L2",
+        "T11-L3",
+        "T09-L2",
+        "T09-L3",
+        "T05-L4",
+        "T11-L4",
+        "T09-L4",
+        "T03-L1",
+        "T03-L2",
+        "T03-L3",
+        "T12-L0",
+        "T12-L1",
+        "T12-L2",
+        "T12-L3",
+        "T02-L4",
+        "T03-L4",
+        "T06-L4",
+        "T12-L4",
+        "T12-L5"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "school": "麻省理工学院",
+      "course": "6.541J · Speech Communication",
+      "term": "2004 年春季",
+      "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/pages/calendar/",
+      "lesson": "发音生理、声学和感知之间的联系。",
+      "adaptation": "先比较普通话元音与声调，再用听觉掩蔽解释展厅里的导览为什么难听清。",
+      "units": [
+        "T01-L0",
+        "T01-L2",
+        "T01-L4"
+      ],
+      "verified_at": "2026-12-12",
+      "review_on": "2027-12-12"
+    },
+    {
+      "school": "普林斯顿大学",
+      "course": "ELE 201 · Information Signals",
+      "term": "2016–17 学年春季",
+      "url": "https://www.princeton.edu/~cuff/ele201/",
+      "lesson": "采样、量化、傅里叶变换与滤波。",
+      "adaptation": "从一秒录音算出帧数，再逐列画出声谱图，公式按需展开。",
+      "units": [
+        "T02-L1",
+        "T02-L2",
+        "T02-L3",
+        "T03-L2"
+      ],
+      "verified_at": "2026-12-12",
+      "review_on": "2027-12-12"
+    },
+    {
+      "school": "斯坦福大学",
+      "course": "CS224S · Spoken Language Processing",
+      "term": "2025 年春季",
+      "url": "https://web.stanford.edu/class/cs224s/index.html",
+      "lesson": "口语对话系统、语音识别、合成和非英语语音。",
+      "adaptation": "用一条中文提醒串起听写、断句和多轮确认，再把检查延伸到业务回执。",
+      "units": [
+        "T04-L3",
+        "T05-L2",
+        "T07-L2",
+        "T09-L3"
+      ],
+      "verified_at": "2026-12-12",
+      "review_on": "2027-12-12"
+    },
+    {
+      "school": "卡内基梅隆大学",
+      "course": "18-781 · Speech Recognition and Understanding",
+      "term": "公开课程说明，未注明学期",
+      "url": "https://courses.ece.cmu.edu/18781",
+      "lesson": "表示、算法、实验策略和界面设计。",
+      "adaptation": "从相同输入的两次运行出发，分别查找识别、分人和界面造成的错误。",
+      "units": [
+        "T05-L2",
+        "T06-L3",
+        "T10-L3",
+        "T11-L3"
+      ],
+      "verified_at": "2026-12-12",
+      "review_on": "2027-12-12"
+    }
+  ],
+  "cases": [
+    {
+      "id": "A",
+      "name": "日程提醒",
+      "sentence": "明天上午……十点提醒我开会。",
+      "question": "说话的人停下来想了一下，助手该等多久？",
+      "evidence": "原声、提交的两段文字、提醒草稿与日程回执。",
+      "route": [
+        "T09-L0",
+        "T04-L0",
+        "T04-L3",
+        "T09-L1",
+        "T11-L0",
+        "T09-L3"
+      ],
+      "with_prerequisites": [
+        "T09-L0",
+        "T02-L0",
+        "T05-L0",
+        "T04-L0",
+        "T04-L1",
+        "T04-L2",
+        "T04-L3",
+        "T09-L1",
+        "T11-L0",
+        "T02-L1",
+        "T02-L2",
+        "T10-L0",
+        "T10-L1",
+        "T05-L1",
+        "T05-L2",
+        "T10-L2",
+        "T09-L2",
+        "T09-L3"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "多人会议",
+      "sentence": "甲说“我发初稿”，乙接着说“我来审”。",
+      "question": "两人说话重叠了，谁该收到哪一条待办？",
+      "evidence": "发言时间轴、逐字稿、未确定的归属和人工更正记录。",
+      "route": [
+        "T06-L0",
+        "T06-L1",
+        "T06-L2",
+        "T06-L3",
+        "T06-L4",
+        "T06-L5"
+      ],
+      "with_prerequisites": [
+        "T09-L0",
+        "T02-L0",
+        "T05-L0",
+        "T04-L0",
+        "T04-L1",
+        "T04-L2",
+        "T04-L3",
+        "T09-L1",
+        "T11-L0",
+        "T02-L1",
+        "T02-L2",
+        "T06-L0",
+        "T06-L1",
+        "T10-L0",
+        "T10-L1",
+        "T05-L1",
+        "T05-L2",
+        "T05-L3",
+        "T06-L2",
+        "T06-L3",
+        "T10-L2",
+        "T10-L3",
+        "T11-L1",
+        "T11-L2",
+        "T11-L3",
+        "T05-L4",
+        "T06-L4",
+        "T06-L5"
+      ]
+    },
+    {
+      "id": "C",
+      "name": "客服改约",
+      "sentence": "周三下午……不，改到周四。",
+      "question": "顾客说了两次日期，工单最终写入了哪一天？",
+      "evidence": "改口前后的字段、最后一次确认、服务回执和转人工记录。",
+      "route": [
+        "T05-L0",
+        "T05-L3",
+        "T09-L2",
+        "T09-L3",
+        "T09-L4",
+        "T09-L5"
+      ],
+      "with_prerequisites": [
+        "T09-L0",
+        "T02-L0",
+        "T05-L0",
+        "T04-L0",
+        "T04-L1",
+        "T04-L2",
+        "T04-L3",
+        "T09-L1",
+        "T11-L0",
+        "T02-L1",
+        "T02-L2",
+        "T10-L0",
+        "T10-L1",
+        "T05-L1",
+        "T05-L2",
+        "T05-L3",
+        "T10-L2",
+        "T10-L3",
+        "T11-L1",
+        "T11-L2",
+        "T11-L3",
+        "T09-L2",
+        "T09-L3",
+        "T05-L4",
+        "T11-L4",
+        "T09-L4",
+        "T04-L4",
+        "T04-L5",
+        "T09-L5"
+      ]
+    },
+    {
+      "id": "D",
+      "name": "双语导览",
+      "sentence": "先别进三号厅，请从二号厅入口排队。",
+      "question": "译文里漏了一个“别”，游客会走到哪里？",
+      "evidence": "原声、译文、已播出的部分、字幕时间和纠正提示。",
+      "route": [
+        "T07-L0",
+        "T07-L3",
+        "T08-L0",
+        "T08-L2",
+        "T08-L3",
+        "T08-L4"
+      ],
+      "with_prerequisites": [
+        "T09-L0",
+        "T01-L0",
+        "T02-L0",
+        "T05-L0",
+        "T04-L0",
+        "T04-L1",
+        "T04-L2",
+        "T04-L3",
+        "T09-L1",
+        "T07-L0",
+        "T11-L0",
+        "T01-L1",
+        "T02-L1",
+        "T02-L2",
+        "T10-L0",
+        "T10-L1",
+        "T05-L1",
+        "T05-L2",
+        "T05-L3",
+        "T07-L1",
+        "T07-L2",
+        "T07-L3",
+        "T08-L0",
+        "T08-L1",
+        "T08-L2",
+        "T08-L3",
+        "T10-L2",
+        "T10-L3",
+        "T11-L1",
+        "T11-L2",
+        "T11-L3",
+        "T08-L4"
+      ]
+    }
+  ],
+  "editorial": [
+    {
+      "title": "从一个听得见的问题开始",
+      "text": "主标题直写知识主题，副标题放熟悉的问题。先给出一小段话，让读者知道是哪几个字、哪一次停顿或哪一项操作值得留意。"
+    },
+    {
+      "title": "让主图讲完一个过程",
+      "text": "用原创 GPT 图文主图画出输入、变化原因、中间状态、结果和一处反例。当下的产品情境进入图里。实测曲线从数据绘制，插画里的波形一律注明示意。"
+    },
+    {
+      "title": "把声音、文字和动作对齐",
+      "text": "整组示例共用时间零点。图例同时用颜色、线型和文字。可播放原声和单独片段，保留逐字稿、图像说明及键盘控制。默认静音，读者主动播放。"
+    },
+    {
+      "title": "给愿意深读的人保留细节",
+      "text": "正文、完整算例、代码、术语和来源默认折叠。保留中间值、单位、假设、不成立的情形和工程取舍。按需要链接前置课与数学图解，不安排作业或测验。"
+    },
+    {
+      "title": "让两种语言都说得自然",
+      "text": "正式发布时中英文分别写稿、生成主图和校读。中文声调例子在英文版保留原音，配拼音和释义。另选英语例子时重算时长，不沿用中文时间戳。"
+    },
+    {
+      "title": "先核实声音能用在哪里",
+      "text": "默认用合成或已明确授权的声音。逐项记录录音、剪辑、公开传播、再分发和撤回范围。示例只用虚构信息。无权分发的素材不进公开仓库。"
+    }
+  ],
+  "updates": [
+    {
+      "title": "每次发稿",
+      "text": "查原始资料，记下发布时间或版本、核对日、复核日、适用条件和关联单元。产品说明、论文结果与本项目的教学建议分栏填写。"
+    },
+    {
+      "title": "每周检查",
+      "text": "仓库启用工作流后，每周列出到期资料。网页按读者设备日期显示待复核。脚本只检查日期和结构，编辑还要打开原文比较变动。"
+    },
+    {
+      "title": "每月与每季",
+      "text": "接口、产品和模型卡每 30 天检查一次。研究报告、仓库记录和行业资料每 90 天复查，课程页每年回看。事件日期不随复查改写。"
+    },
+    {
+      "title": "发现变更时",
+      "text": "模型停用、数字更正或授权变更立即复核。先撤下有问题的示例，列出受影响的图、音、文本和语言版本。经复算、校读后合并，保留旧结论与改动原因。"
+    }
+  ],
+  "github": {
+    "repository": "speech-ai-explained-visually",
+    "status": "本地规划，未建远程仓库，未启动定时任务。",
+    "branch": "建议 main 分支，docs/ 作为 GitHub Pages 的静态发布目录。",
+    "licenses": "建议代码采用 MIT，原创文稿和自有图解考虑 CC BY 4.0。正式授权前逐项确认贡献者、图像、录音和数据集的使用范围，第三方素材单列。",
+    "flow": "按单元编号提议题，提交来源、脚本、双语稿与图音文件。复核者重算示例，校对标题和图中箭头，再按期打版本标签。",
+    "urls": "正式课程建议使用 /zh/lessons/001/ 与 /en/lessons/001/，标题变化时保留原地址。"
+  },
+  "roadmap": [
+    {
+      "period": "第 1–2 周",
+      "title": "校对样课与术语",
+      "deliverable": "重听第六课的示例，核对第九课的计算。请初学者和常用语音工具的人各读一遍，记录他们在哪一帧失去线索。"
+    },
+    {
+      "period": "第 3–6 周",
+      "title": "完成前六课",
+      "deliverable": "每周规划一到两课，制作中文主图、英文主图、音频与可读文本。第六课回到开头的那条提醒。"
+    },
+    {
+      "period": "第 7–10 周",
+      "title": "完成后六课",
+      "deliverable": "用同一条提醒讲清断句、缺失信息、播报和回执。把声音、业务状态和数字逐一对齐。"
+    },
+    {
+      "period": "第 11–12 周",
+      "title": "核验并准备公开",
+      "deliverable": "检查移动端、键盘、静音阅读、双语切换、许可、来源与错误反馈入口。通过后发布首期，按反馈决定第二期节奏。"
+    }
+  ],
+  "capacity": "首期预算按 12 个基础单元、24 张本地化主图和 12 组可访问的图文说明计算。共用音频按片段登记。先测前两课实际工时，再调整制作节奏。",
+  "success_metrics": [
+    "同一课只看主图和字幕，也能分清输入、变化和后果。试读时记录具体误读，优先改图。",
+    "每课至少一个能核对的完整例子。图中数值、示例输出和两种语言的结论一致。",
+    "每段声音有来源、可用范围与文字等价内容。每条时效资料有复核人可追溯的修改记录。",
+    "公开版本不留失效的前置链接，不把过期结论标成最新。"
+  ],
+  "later_expansion": "六期完成后，先把四条案例分别整理成完整复盘，再根据读者的误解补专题。每篇绑定原单元，区分主归属和相关单元。",
+  "seasons": [
+    {
+      "name": "语音助手与日程提醒",
+      "focus": "一句话说到一半停了，助手该不该接话？",
+      "outcome": "从一段合成语音追到提醒记录，辨认断句、听错时间和写入失败。",
+      "id": 1,
+      "units": [
+        "T09-L0",
+        "T01-L0",
+        "T02-L0",
+        "T03-L0",
+        "T05-L0",
+        "T04-L0",
+        "T04-L1",
+        "T04-L2",
+        "T04-L3",
+        "T09-L1",
+        "T07-L0",
+        "T11-L0"
+      ],
+      "status": "planned",
+      "evidence": [
+        "R01",
+        "R04",
+        "R05",
+        "R08",
+        "R10",
+        "R09"
+      ]
+    },
+    {
+      "name": "会议录音与实时字幕",
+      "focus": "两个人几乎同时说话，会议纪要能写谁答应了吗？",
+      "outcome": "把声音、说话人和原文放在同一条时间轴上，留下需要复核的片段。",
+      "id": 2,
+      "units": [
+        "T01-L1",
+        "T02-L1",
+        "T02-L2",
+        "T06-L0",
+        "T06-L1",
+        "T10-L0",
+        "T10-L1",
+        "T05-L1",
+        "T05-L2",
+        "T05-L3",
+        "T06-L2",
+        "T06-L3"
+      ],
+      "status": "planned",
+      "evidence": [
+        "R07"
+      ]
+    },
+    {
+      "name": "语音合成与双语导览",
+      "focus": "展品编号读对了，游客为什么还会走错展厅？",
+      "outcome": "用同一份讲稿对照读音、停顿、专名翻译与画面同步。",
+      "id": 3,
+      "units": [
+        "T01-L2",
+        "T01-L3",
+        "T02-L3",
+        "T07-L1",
+        "T07-L2",
+        "T07-L3",
+        "T08-L0",
+        "T08-L1",
+        "T08-L2",
+        "T08-L3",
+        "T01-L4",
+        "T07-L4"
+      ],
+      "status": "planned",
+      "evidence": [
+        "R02",
+        "R03",
+        "R07",
+        "R08"
+      ]
+    },
+    {
+      "name": "语音模型与客服改约",
+      "focus": "来电人中途改口，系统最后写入哪个日期？",
+      "outcome": "比较训练样本、电话转写、模型调用和业务回执，核算一次成功改约。",
+      "id": 4,
+      "units": [
+        "T10-L2",
+        "T10-L3",
+        "T11-L1",
+        "T11-L2",
+        "T11-L3",
+        "T09-L2",
+        "T09-L3",
+        "T05-L4",
+        "T10-L4",
+        "T11-L4",
+        "T08-L4",
+        "T09-L4"
+      ],
+      "status": "planned",
+      "evidence": [
+        "R01",
+        "R02",
+        "R03",
+        "R05",
+        "R06",
+        "R10"
+      ]
+    },
+    {
+      "name": "收音、部署与服务成本",
+      "focus": "会议室换了设备，原来好用的系统还能用吗？",
+      "outcome": "沿着话筒、网络和服务日志定位延迟，算出可用一小时字幕的成本。",
+      "id": 5,
+      "units": [
+        "T03-L1",
+        "T03-L2",
+        "T03-L3",
+        "T12-L0",
+        "T12-L1",
+        "T12-L2",
+        "T12-L3",
+        "T02-L4",
+        "T03-L4",
+        "T04-L4",
+        "T06-L4",
+        "T12-L4"
+      ],
+      "status": "planned",
+      "evidence": [
+        "R01",
+        "R04",
+        "R08",
+        "R09"
+      ]
+    },
+    {
+      "name": "语音 AI 的研究与产业应用",
+      "focus": "一份成绩出色的模型报告，能说明它适合自己的场景吗？",
+      "outcome": "分别查证十二类主张，给出适用条件、缺失证据与重新评估的理由。",
+      "id": 6,
+      "units": [
+        "T01-L5",
+        "T02-L5",
+        "T03-L5",
+        "T04-L5",
+        "T05-L5",
+        "T06-L5",
+        "T07-L5",
+        "T08-L5",
+        "T09-L5",
+        "T10-L5",
+        "T11-L5",
+        "T12-L5"
+      ],
+      "status": "planned",
+      "evidence": [
+        "R02",
+        "R03",
+        "R04",
+        "R06",
+        "R10"
+      ]
+    }
+  ],
+  "industries": [
+    {
+      "title": "设备厂商与家庭用户",
+      "need": "厨房远场提醒，风扇与电视同时响。",
+      "choice": "换话筒位置、调整唤醒，还是把识别迁到设备上？",
+      "measure": "每小时误唤醒、漏唤醒、耗电与断网可用性。"
+    },
+    {
+      "title": "会议软件与项目团队",
+      "need": "参会者要找谁答应了哪件事。",
+      "choice": "直播时先出字幕，会后再分人和复核。",
+      "measure": "字幕稳定时间、承诺归属错误与每小时人工校订时间。"
+    },
+    {
+      "title": "客服平台与门店",
+      "need": "顾客改口，客服需要确认哪张订单被改了。",
+      "choice": "让模型整理字段，业务系统保留确认、回执和转人工通道。",
+      "measure": "每百通错误写入数、接管率和每次成功办理的成本。"
+    },
+    {
+      "title": "内容团队与场馆",
+      "need": "游客边走边听，展品更新后要局部重配。",
+      "choice": "专名词典、合成配音与双语人工复审如何分工？",
+      "measure": "编号读对率、更新一段所需时间、字幕可用性与声音授权范围。"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "R01",
+      "date": "2026-12-10",
+      "title": "实时字幕和会后转写要分开验收",
+      "kind": "厂商发布",
+      "reference": "Google · Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "claim": "Google 分别介绍了面向实时流式输入的 Gemini Transcribe Live 1 和面向批处理的 Gemini Transcribe 1。",
+      "use": "同一段电话，实时字幕标出多久能看到稳定文字，离线工单核对姓名和编号是否齐全。",
+      "limit": "发布说明只表明产品定位，无法据此推算普通话客服电话的字错率。",
+      "units": [
+        "T05-L0",
+        "T05-L4",
+        "T12-L1"
+      ],
+      "verified_at": "2026-12-12",
+      "review_on": "2027-01-11"
+    },
+    {
+      "id": "R02",
+      "date": "2026-12-02",
+      "title": "实时语音翻译怎样处理改口",
+      "kind": "厂商模型卡",
+      "reference": "Google DeepMind · Gemini 4 Audio",
+      "url": "https://deepmind.google/models/model-cards/gemini-4-audio/",
+      "claim": "模型卡分别介绍实时多模态交互和实时语音到语音翻译。",
+      "use": "把“别进三号厅”里的否定和更正标到译声开始播放的时刻，检查听众先听到了哪条指示。",
+      "limit": "语种覆盖数无法说明特定语言对、专名和嘈杂环境下的表现。",
+      "units": [
+        "T08-L2",
+        "T08-L4",
+        "T10-L5"
+      ],
+      "verified_at": "2026-12-12",
+      "review_on": "2027-01-11"
+    },
+    {
+      "id": "R03",
+      "date": "2026-09-03",
+      "title": "识别出方言类别后，还要检查转写",
+      "kind": "评测预印本",
+      "reference": "ChinaVoices Challenge 2026",
+      "url": "https://arxiv.org/abs/2609.03471",
+      "claim": "报告用相同的评测音频考察方言分类与语音识别，覆盖 16 个方言类别。",
+      "use": "给同一条录音并列两个问题，系统判断它属于哪组，系统把地址写对了没有。",
+      "limit": "比赛划分与真实用户构成可能不同，不能用类别数代替可用性。",
+      "units": [
+        "T08-L0",
+        "T08-L1",
+        "T08-L5",
+        "T11-L3"
+      ],
+      "verified_at": "2026-12-12",
+      "review_on": "2027-03-12"
+    },
+    {
+      "id": "R04",
+      "date": "2026-05-08",
+      "title": "手机、音箱和车载设备的使用条件",
+      "kind": "产业公开资料",
+      "reference": "工信部电子信息司 · 人工智能终端智能化分级",
+      "url": "https://www.miit.gov.cn/gyhxxhb/jgsj/dzxxsnew/bzgf/art/2026/art_d5c1209b889b45fa97d4562845b1e184.html",
+      "claim": "发布说明列出了移动终端、汽车座舱、音箱、耳机等产品类别。",
+      "use": "用同一条指令比较近距离说话、远距离说话和行车噪声下的拾音条件，再讨论断网后保留哪些功能。",
+      "limit": "这份资料描述终端分级的适用范围，未给出具体设备的语音性能排名。",
+      "units": [
+        "T03-L0",
+        "T03-L4",
+        "T12-L0",
+        "T12-L5"
+      ],
+      "verified_at": "2026-12-12",
+      "review_on": "2027-03-12"
+    },
+    {
+      "id": "R05",
+      "date": "2026-05-07",
+      "title": "语音助手开口前如何核对操作",
+      "kind": "厂商发布",
+      "reference": "OpenAI · Advancing voice intelligence",
+      "url": "https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api/",
+      "claim": "发布资料将语音推理与操作、实时翻译和实时转写列为不同用途。",
+      "use": "把转写文本、计划调用、服务回执与语音答复放在同一页，提醒读者分别核实。",
+      "limit": "示例展示一种产品路线，无法给出项目场景的端到端成功率。",
+      "units": [
+        "T09-L0",
+        "T09-L1",
+        "T09-L3",
+        "T11-L0"
+      ],
+      "verified_at": "2026-12-12",
+      "review_on": "2027-01-11"
+    },
+    {
+      "id": "R06",
+      "date": "2026-04-06",
+      "title": "说到一半改口，工具收到哪个日期",
+      "kind": "评测预印本",
+      "reference": "Full-Duplex-Bench v3",
+      "url": "https://arxiv.org/abs/2604.04847",
+      "claim": "研究用真人录音考察不流畅表达与连续工具调用，分别观察准确性、延迟和接话时机。",
+      "use": "画两张预约单，对照顾客改口发生在写入之前还是之后，逐一检查最终状态。",
+      "limit": "论文中的模型版本、录音和任务固定，结果不能直接搬到本地客服业务。",
+      "units": [
+        "T04-L5",
+        "T09-L3",
+        "T09-L5",
+        "T11-L4"
+      ],
+      "verified_at": "2026-12-12",
+      "review_on": "2027-03-12"
+    },
+    {
+      "id": "R07",
+      "date": "2026-01-29",
+      "title": "给已有文字标时间与听写的区别",
+      "kind": "开发团队仓库",
+      "reference": "Qwen · Qwen3-ASR",
+      "url": "https://github.com/QwenLM/Qwen3-ASR",
+      "claim": "仓库的发布记录列出语音识别模型和独立的强制对齐模型，后者将已知文字与音频对应。",
+      "use": "一列听写录音，另一列给已知讲稿标出起止时刻。故意缺一行稿，说明时间戳也需要复核。",
+      "limit": "这里采用仓库列出的发布日期。文字能对上时间不代表发言人身份已经核实。",
+      "units": [
+        "T05-L1",
+        "T05-L3",
+        "T06-L3",
+        "T08-L3"
+      ],
+      "verified_at": "2026-12-12",
+      "review_on": "2027-03-12"
+    },
+    {
+      "id": "R08",
+      "date": "2026-01-22",
+      "title": "合成语音什么时候开始出声",
+      "kind": "开发团队仓库",
+      "reference": "Qwen · Qwen3-TTS",
+      "url": "https://github.com/QwenLM/Qwen3-TTS",
+      "claim": "项目说明介绍基于语音分词器的合成模型和流式生成方式。",
+      "use": "图中分别标出收到文本、首段音频可用和设备真正播放。另听一遍编号读法。",
+      "limit": "模型首包时间只是其中一段，不能当作用户从说完到听见回答的总时间。",
+      "units": [
+        "T07-L0",
+        "T07-L2",
+        "T07-L4",
+        "T12-L1"
+      ],
+      "verified_at": "2026-12-12",
+      "review_on": "2027-03-12"
+    },
+    {
+      "id": "R10",
+      "date": "2025-05-15",
+      "title": "字幕怎样表示一句话的说法",
+      "kind": "产品功能说明",
+      "reference": "Android · Expressive Captions",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/accessibility/android-gemini-ai-gaad-2025/",
+      "claim": "产品团队介绍了用字幕呈现拖长的声音和部分非言语声响的功能。",
+      "use": "给“啊”加一组时长对照，把音高、强弱、长短分开。再对照记录时长与推测情绪各有什么依据。",
+      "limit": "这是一个注明时间的设计案例，不推断所有设备或中文场景都支持。",
+      "units": [
+        "T01-L0",
+        "T02-L0",
+        "T01-L5",
+        "T11-L4"
+      ],
+      "verified_at": "2026-12-12",
+      "review_on": "2027-03-12"
+    },
+    {
+      "id": "R09",
+      "date": null,
+      "title": "停顿多久才算说完",
+      "kind": "接口文档",
+      "reference": "OpenAI · Voice activity detection",
+      "url": "https://developers.openai.com/api/docs/guides/realtime-vad",
+      "claim": "在支持相应功能的会话中，文档区分按静音切段和结合语义判断是否说完两种模式。",
+      "use": "第六课并排画固定等待的两种后果。进阶课再加一句“嗯……”与一句“就这样”，比较语境。",
+      "limit": "文档随版本更新，未见固定发布日期。演示的 400、600、800 毫秒均为自定示例。",
+      "units": [
+        "T04-L0",
+        "T04-L1",
+        "T04-L2",
+        "T04-L3",
+        "T04-L4"
+      ],
+      "verified_at": "2026-12-12",
+      "review_on": "2027-01-11"
+    }
+  ],
+  "topics": [
+    {
+      "unit": "T03-L2",
+      "title": "回声、时延与自适应滤波",
+      "detail": "会议软件知道自己刚播了什么，却不知道墙面反射要走多久。把播放参考、估计的回声和残差对齐，说明房间变化后为什么需要重新估计。"
+    },
+    {
+      "unit": "T04-L2",
+      "title": "人声边界与对话轮次",
+      "detail": "把 20 毫秒一帧的检测结果拼起来。对比短促咳嗽和说话前吸气，解释为什么不能靠一个音量阈值判断谁该开口。"
+    },
+    {
+      "unit": "T05-L2",
+      "title": "两种流式识别方法",
+      "detail": "先用 CTC 解释声音与文字的对齐，再看循环神经网络转导器（RNN-T）怎样利用已输出的字。区分音频帧、空白符和实际字幕。"
+    },
+    {
+      "unit": "T06-L2",
+      "title": "说话人区分与分离",
+      "detail": "让两个人同时读不同数字。先标出两人都在说话的区间，再比较分离得到的两路音频中还混入了哪些字。"
+    },
+    {
+      "unit": "T07-L2",
+      "title": "生成式语音合成",
+      "detail": "把逐步预测下一个音频符号和从噪声逐步生成声音特征画成两条路线。记录首段音频到达的时刻和整句的读音。"
+    },
+    {
+      "unit": "T08-L2",
+      "title": "语音翻译中的语序变化",
+      "detail": "用“我昨天买的书”和英语 the book I bought yesterday，标出译者等到哪个词才知道中心词是什么。"
+    },
+    {
+      "unit": "T09-L3",
+      "title": "改约超时与重复请求",
+      "detail": "画出同一次改约使用同一个请求编号的过程。区分服务已经写入但回执丢失、服务尚未写入这两种情况。"
+    },
+    {
+      "unit": "T10-L2",
+      "title": "注意力机制与语音上下文",
+      "detail": "用 Transformer 的自注意力示意一帧声音怎样参考前后片段。遮住未来的帧，对比流式模型能看到的范围。注意力权重本身不足以解释整个判断。"
+    },
+    {
+      "unit": "T10-L4",
+      "title": "预训练、微调与提示词",
+      "detail": "在同一批客服录音上变更一个条件，分开统计模型更新、词表修改与输入提示的成本和影响。"
+    },
+    {
+      "unit": "T11-L2",
+      "title": "错误指标与评测协议",
+      "detail": "中文按字计算时，明确数字、标点和中英文混排的处理。英文按词计算时，先说明怎样分词，再比较同一套规则下的结果。"
+    },
+    {
+      "unit": "T12-L4",
+      "title": "模型量化与端侧部署",
+      "detail": "用同一台设备对照不同权重精度，分别量内存、实时速度、耗电与专名错字。参数更少也可能受内存带宽限制。"
+    }
+  ],
+  "sample": {
+    "unit": "T04-L0",
+    "related": [
+      "T04-L2",
+      "T04-L3",
+      "T09-L1"
+    ],
+    "transcript": [
+      "明天上午",
+      "十点提醒我开会"
+    ],
+    "pause_ms": 600,
+    "thresholds_ms": [
+      400,
+      800
+    ],
+    "rule": "无语音时长达到阈值就提交。若重新开口与阈值同时到达，本例约定先处理语音，再判断超时。",
+    "scope": "按标注边界模拟。没有运行语音识别或调用日程服务。",
+    "audio": "assets/reminder.wav",
+    "poster": "assets/pause-zh.png",
+    "source": "R09"
+  }
+}

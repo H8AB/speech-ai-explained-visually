@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. A consistent series for general readers. Warm ivory paper, sharp black bold clean typography, deep teal ink with small vermilion and golden accents. Exquisite screen-printed editorial illustrations with precise engraved lines and subtle paper grain. High information density but uncluttered, aligned, large enough on a phone. Full bleed. No branding, no decorative template cards or invented writing.
+Illustrate the actual process: Gallery visitor with headphones. Two-channel analog audio mixer, teal narration vs amber music. First show both high then only music lowered. No numeric settings.
+Top bold left-aligned main title, deck, then illustrated reading sequence in order down the page, one illustration for each step. Bottom deep teal band with pale takeaway. Preserve exact punctuation, numbers and units. Typeset only these exact lines, no other text or page number. Do NOT print the enclosing quotation marks.
+«语音清晰度与听觉掩蔽»
+«把导览音量调大，为什么还听不清？»
+«背景音乐　和人声占用相近的频段，容易盖住轻辅音。»
+«一起调大　音乐和人声同时变响，强弱比例没变。»
+«单独压低音乐　给关键的语音线索留出空间。»
+«先分清哪一路声音需要调整，再听展柜编号是否清楚。»
+Check all words for accuracy before rendering. Keep every line once, no truncation, no tiny footnotes. All waveforms schematic, not to scale.

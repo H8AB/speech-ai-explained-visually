@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in English. A consistent series for general readers. Warm ivory paper, sharp black bold clean typography, deep teal ink with small vermilion and golden accents. Exquisite screen-printed editorial illustrations with precise engraved lines and subtle paper grain. High information density but uncluttered, aligned, large enough on a phone. Full bleed. No branding, no decorative template cards or invented writing.
+Illustrate the actual process: Split scene of a narrator at studio microphone and three remote participants on mismatched equipment. Keep a separate sealed meeting folder for evaluation.
+Top bold left-aligned main title, deck, then illustrated reading sequence in order down the page, one illustration for each step. Bottom deep teal band with pale takeaway. Preserve exact punctuation, numbers and units. Typeset only these exact lines, no other text or page number. Do NOT print the enclosing quotation marks.
+«Training data for speech models»
+«Why does a model trained on reading stumble in a meeting?»
+«Training example • Audio with its transcript and recording conditions.»
+«Studio • One speaker reads in a quiet room.»
+«Online meeting • Devices differ. People hesitate and overlap.»
+«Test on held-out meetings to measure the cost of changing conditions.»
+Check all words for accuracy before rendering. Keep every line once, no truncation, no tiny footnotes. All waveforms schematic, not to scale.

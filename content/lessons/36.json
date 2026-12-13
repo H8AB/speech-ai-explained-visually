@@ -1,0 +1,54 @@
+{
+  "id": "36",
+  "number": 36,
+  "unit": "T07-L4",
+  "prerequisites": [
+    "T07-L3",
+    "T01-L4"
+  ],
+  "season": 3,
+  "math": [
+    "M08"
+  ],
+  "clips": [
+    "code",
+    "codeen",
+    "duck"
+  ],
+  "demo": "ratings",
+  "sources": [
+    "ITU"
+  ],
+  "evidence": "R08",
+  "status": "local",
+  "zh": {
+    "title": "合成语音的自然度与可懂度",
+    "question": "声音听起来舒服，编号就一定听得清吗？",
+    "steps": [
+      "同一段导览　展柜编号是 B12。",
+      "听感评价　请听众在不知道版本的情况下比较自然度。",
+      "听辨记录　另请听众写下听到的编号。",
+      "核对结果　把听感偏好和编号正确率分开报告。"
+    ],
+    "gist": "换到展厅外放，还要在真实的背景声中复查。",
+    "mechanism": "自然度是听众觉得声音有多像自然说话。可懂度关心听众实际听对了多少内容。两者有关联，但一个读得顺的声音也可能把 B12 说得像 B21。比较两个声音时，隐藏版本名称、平衡先后顺序、保持播放条件可比。编号听写应在听众看到答案之前进行。",
+    "example": "用一组虚构数字演示。20 位听众中 14 位偏好甲，另外 6 位偏好乙。换用未展示答案、难度相当的不同编号，每个版本各得到 20 次听写。甲有 16 次全对，乙有 19 次全对。甲的偏好比例为 70%，两版编号正确率分别为 80% 和 95%。",
+    "boundary": "这些数没有来自真实试听。页面三段语音只用于说明要核对的内容，换语言也不能当作公平的声音对照。样本少、重复听同一个编号或提前看到字幕，都会影响解释。",
+    "application": "展馆既要让游客愿意听下去，又要让他们找对展柜。录用声音前，分别报告耳机和外放的听感与关键编号正确率，保留原始人数和场景。"
+  },
+  "en": {
+    "title": "Naturalness and intelligibility",
+    "question": "Does a natural voice make the code easy to hear?",
+    "steps": [
+      "Same guide • The target code is B12.",
+      "Naturalness • Compare voices without revealing their labels.",
+      "Intelligibility • Ask listeners to write the code they heard.",
+      "Results • Report preferences and correct codes separately."
+    ],
+    "gist": "Repeat the check through gallery speakers with real background sound.",
+    "mechanism": "Naturalness asks how speech sounds to a listener. Intelligibility asks what the listener understood. Hide version names, balance playback order and match listening conditions. Collect code transcriptions before revealing the answers.",
+    "example": "In a fictional panel, 14 of 20 listeners prefer A and six prefer B. On separate, matched, unseen codes, A gets 16 of 20 exactly right and B gets 19 of 20. A wins 70% of preferences. Exact code accuracy is 80% for A and 95% for B.",
+    "boundary": "These numbers are illustrative. The three clips demonstrate what to check. Changing languages makes them unsuitable for a controlled voice comparison. Small samples, repeated codes and early captions can bias the results.",
+    "application": "Visitors should enjoy the guide and find the right case. Report both outcomes for headphones and gallery speakers, with counts and listening conditions."
+  }
+}

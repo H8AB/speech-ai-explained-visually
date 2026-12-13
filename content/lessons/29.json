@@ -1,0 +1,52 @@
+{
+  "id": "29",
+  "number": 29,
+  "unit": "T07-L2",
+  "prerequisites": [
+    "T07-L1",
+    "T02-L2",
+    "T10-L1"
+  ],
+  "season": 3,
+  "math": [
+    "M03"
+  ],
+  "clips": [
+    "left"
+  ],
+  "demo": "vocoder",
+  "sources": [
+    "TTS",
+    "GAN"
+  ],
+  "evidence": "R08",
+  "status": "local",
+  "zh": {
+    "title": "神经语音合成与声码器",
+    "question": "“请往左走”怎样变成声音？",
+    "steps": [
+      "文字处理　选好读音，决定停顿位置。",
+      "声学模型　预测发音时长和随时间变化的频谱。",
+      "声码器　根据声学特征生成可以播放的波形。"
+    ],
+    "gist": "这是一种常见的合成路径。读音选错了，声音再自然也会读错。",
+    "mechanism": "以一种常见的神经语音合成系统为例，文字处理先确定“请往左走”的音素和短语边界。声学模型决定每个音素大约占多少帧，并预测随时间变化的梅尔频谱。声码器接过这些声学特征，生成扬声器能播放的密集波形样本。",
+    "example": "用一组教学参数追踪形状。假设发音特征合计占 120 帧，每帧对应 10 毫秒，时长约 1.2 秒。每帧 80 个值，共 9600 个特征值。如果输出采样率为 24000 赫兹，1.2 秒对应 28800 个样本。声码器需要学习怎样从较粗的描述恢复细节。",
+    "boundary": "页面的实际录音用另一种合成器制作，约 1.404 秒。上面的数字用于讲解神经合成结构。也有系统直接预测音频符号或波形，未必提供同样的频谱接口。",
+    "application": "阅读流式合成报告时，要区分第一批音频何时生成、设备何时开始播放和整句何时结束。首段很快，后续仍可能断续。"
+  },
+  "en": {
+    "title": "Neural speech synthesis and vocoders",
+    "question": "How does “Please turn left” become sound?",
+    "steps": [
+      "Text processing • Choose sounds and phrase breaks.",
+      "Acoustic model • Predict durations and a time-varying spectrum.",
+      "Vocoder • Generate a playable waveform from acoustic features."
+    ],
+    "gist": "One common design. A natural voice can still use the wrong pronunciation.",
+    "mechanism": "One common neural pipeline chooses the speech sounds and phrase breaks for “Please turn left.” An acoustic model predicts how many frames the sounds occupy and a mel spectrogram over time. A vocoder turns those features into waveform samples for playback.",
+    "example": "Suppose a model predicts 120 frames at 10 ms per frame. That is about 1.2 seconds. With 80 features per frame the table holds 9,600 values. At 24,000 output samples per second, the voice needs 28,800 samples. The vocoder learns how to supply fine acoustic detail.",
+    "boundary": "Our actual clip uses a different synthesizer and lasts about 1.404 seconds. The numbers describe a teaching model. Some systems generate audio tokens or waveforms through other interfaces.",
+    "application": "Measure first generated audio, first audible playback and completion separately. A quick first packet can still be followed by gaps."
+  }
+}

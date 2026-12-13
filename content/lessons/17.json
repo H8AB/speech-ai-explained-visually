@@ -1,0 +1,47 @@
+{
+  "id": "17",
+  "number": 17,
+  "unit": "T06-L1",
+  "prerequisites": [
+    "T06-L0"
+  ],
+  "season": 2,
+  "math": [],
+  "clips": [
+    "four"
+  ],
+  "demo": "identity",
+  "sources": [
+    "DIAR"
+  ],
+  "evidence": "R01",
+  "status": "local",
+  "zh": {
+    "title": "说话人标签与身份核验",
+    "question": "录音里的“甲”一定是小林吗？",
+    "steps": [
+      "区分发言人　把听起来像同一个人的片段归到一起。",
+      "临时标签　甲、乙只在这份记录里有意义。",
+      "核对姓名　还要有可靠的参会信息或本人确认。"
+    ],
+    "gist": "能分出两个人，不代表已经知道他们是谁。",
+    "mechanism": "说话人区分只需要在一份录音里把看起来来自同一人的片段归起来。身份核验另有一个前提，有人提出“这是小林”的主张，系统要用经过授权且来源可靠的参考资料去比较。即使比较分数很高，也需要考虑认错人的后果。",
+    "example": "这份记录中，第 1、3 段属于甲，第 2、4 段属于乙。把甲改叫 A，把乙改叫 B，分组没变。现在参会名单上有小林和小周。名单本身仍然允许两种对应方式，只有额外确认“发初稿的是小林”，才有依据给那条任务加上姓名。",
+    "boundary": "下次会议的甲可能是另一个人。录音环境改变也会影响声音特征。普通会议纪要没有必要为了补全姓名长期保存每个人的声音特征。",
+    "application": "转写产品中的发言编号适合用来导航。把任务同步进项目系统前，请负责人核对原句与账号，尤其是共用会议室设备时。"
+  },
+  "en": {
+    "title": "Speaker labels and identity checks",
+    "question": "Is Speaker A really Lin?",
+    "steps": [
+      "Diarization • Group segments that may come from the same speaker.",
+      "Local labels • A and B apply to this recording.",
+      "Names • Check reliable meeting records or ask the speaker to confirm."
+    ],
+    "gist": "Separating voices does not establish identity.",
+    "mechanism": "Diarization groups clips within a recording. Verification starts with a claim such as “This is Lin” and compares evidence against an authorized, reliable reference. A high similarity score must be interpreted in light of the cost of a mistaken match.",
+    "example": "Here A owns clips 1 and 3. B owns 2 and 4. Renaming the groups leaves them intact. A roster with Lin and Zhou still allows two assignments. Confirmation that Lin volunteered to send the draft provides the missing link for that task.",
+    "boundary": "A may refer to someone else next time. A room change can alter voice features. A minutes service can often avoid keeping persistent voice profiles.",
+    "application": "Use speaker numbers for navigation. Before syncing a task to an account, verify the quote and the intended owner, particularly in shared meeting rooms."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "28",
+  "number": 28,
+  "unit": "T07-L1",
+  "prerequisites": [
+    "T07-L0",
+    "T01-L1"
+  ],
+  "season": 3,
+  "math": [],
+  "clips": [
+    "bank"
+  ],
+  "demo": "bank",
+  "sources": [
+    "READ",
+    "TONE"
+  ],
+  "evidence": "R08",
+  "status": "local",
+  "zh": {
+    "title": "多音字与语音韵律",
+    "question": "“银行行长”里的字应该怎么读？",
+    "steps": [
+      "看词义　银行是一家金融机构，行长是它的负责人。",
+      "定读音　银行读 yín háng，行长读 háng zhǎng。",
+      "安排停顿　“银行行长”连着读，再接“今天到访”。"
+    ],
+    "gist": "一个字有多种读音，合成语音要先看它所在的词。",
+    "mechanism": "“银行行长”里连续出现两个“行”。先把它分成“银行”和“行长”，第一个词指金融机构，第二个词指负责这家机构的人。两个“行”都读 háng，“长”在这个职务里读 zhǎng。单独看到一个字，往往还不能选定读音。",
+    "example": "原稿“银行行长今天到访”可以先标成“银行｜行长｜今天｜到访”。朗读时把前两个词连成一个职务短语，再在“今天”前稍停。本例拼成“yín háng háng zhǎng”，在两个词之间只留 50 毫秒，在整个职务后留 210 毫秒。",
+    "boundary": "用“行走”的 xíng 去替换这里的 háng 就会读错。反过来，把字典中所有“行”一律改读 háng，也会破坏其他句子。纠音规则要带上词或具体语境。",
+    "application": "展馆批量配音前，可以把地名、人名和职务做成词级读音表。改一条规则后，再试听包含同一个字的其他句子。"
+  },
+  "en": {
+    "title": "Pronunciation and phrasing in Mandarin",
+    "question": "How should a voice read 银行行长?",
+    "steps": [
+      "Meaning • 银行 means bank. 行长 means its president.",
+      "Sounds • 银行 is yín háng. 行长 is háng zhǎng.",
+      "Phrasing • Keep the job title together before the rest of the sentence."
+    ],
+    "gist": "A character can have several readings. The surrounding words help choose one.",
+    "mechanism": "The Mandarin title 银行行长 contains two consecutive instances of 行. Split it into 银行, “bank,” and 行长, “bank president.” Both 行 characters are háng. In this job title 长 is zhǎng. Context resolves choices that a single character leaves open.",
+    "example": "The script means “The bank president is visiting today.” The title reads yín háng háng zhǎng. We inserted 50 ms between the two words and 210 ms after the whole title. A word boundary need not become a full pause.",
+    "boundary": "In 行走, “to walk,” 行 is xíng. Changing every occurrence to háng would fix the title and break unrelated words.",
+    "application": "Keep a phrase-level pronunciation list for names, places and titles. After an edit, replay other sentences containing the same character to catch unintended changes."
+  }
+}

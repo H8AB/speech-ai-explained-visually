@@ -1,0 +1,50 @@
+{
+  "id": "25",
+  "number": 25,
+  "unit": "T01-L2",
+  "prerequisites": [
+    "T01-L1",
+    "T02-L2"
+  ],
+  "season": 3,
+  "math": [
+    "M03"
+  ],
+  "clips": [
+    "vowels"
+  ],
+  "demo": "spectra",
+  "sources": [
+    "MIT"
+  ],
+  "evidence": "R08",
+  "status": "local",
+  "zh": {
+    "title": "元音的产生与共振峰",
+    "question": "同样的音高，为什么“啊”和“衣”不同？",
+    "steps": [
+      "声源　声带振动，提供基频和一系列谐波。",
+      "声道　改变舌位和口形，某些频率附近的声音会更突出。",
+      "共振峰　比较增强的频段，就能看到元音之间的差别。"
+    ],
+    "gist": "保持基频不变，改变声道形状，也能换一个元音。",
+    "mechanism": "人发有声元音时，声带的周期性振动提供基频和一串谐波。把咽腔和口腔看作会挑选频率的通道，舌头和下巴改变形状，通道对不同频率的响应就会改变。频谱外轮廓中因声道共振而鼓起来的区域，给出了共振峰的线索。",
+    "example": "这两个近似元音由同一组间隔 150 赫兹的谐波合成。第一段把较强的频带放在 750 和 1200 赫兹附近，第二段把它们移到 300 和 2250 赫兹附近。声谱图中横纹间距接近，深色带的位置却改变了。听起来从“啊”变成了接近“衣”的声音。",
+    "boundary": "这些数是合成时设定的频带中心，不是所有人发这两个元音的标准值。最强的单根谐波也不必正好落在共振峰中心。真实发音还会受相邻辅音、语速和个人声道长度影响。",
+    "application": "生成语音时，改变音高和保持元音清楚是两个目标。评价新声音时，可以用同一组元音检查它是否保留了需要的差别。"
+  },
+  "en": {
+    "title": "Vowels and formants",
+    "question": "How can two vowels share a pitch but sound different?",
+    "steps": [
+      "Source • Vocal folds provide a fundamental and harmonics.",
+      "Filter • Tongue and lip positions shape which frequencies stand out.",
+      "Formants • Peaks in the spectral envelope help distinguish vowels."
+    ],
+    "gist": "Keep pitch steady. Change the vocal tract and the vowel can change.",
+    "mechanism": "Voiced vowels start with periodic vibration and a set of harmonics. The throat and mouth act as a filter. Tongue and jaw positions change which frequencies the tract reinforces. Peaks in the broad spectral envelope give clues to its resonances, called formants.",
+    "example": "Both synthetic vowels use harmonics 150 Hz apart. Two emphasized bands near 750 and 1,200 Hz move to about 300 and 2,250 Hz. The spectrogram keeps similar stripe spacing while the darker regions shift. The sound changes from an approximation of ah toward ee.",
+    "boundary": "These are synthesis settings. Speakers differ, and the strongest individual harmonic need not land at a formant center. Neighboring sounds and speaking rate matter too.",
+    "application": "A generated voice can change pitch while keeping vowels distinct. Check those two goals separately on the same words."
+  }
+}

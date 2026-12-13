@@ -1,0 +1,47 @@
+{
+  "id": "18",
+  "number": 18,
+  "unit": "T10-L0",
+  "prerequisites": [],
+  "season": 2,
+  "math": [],
+  "clips": [
+    "plain",
+    "fan",
+    "over"
+  ],
+  "demo": "data",
+  "sources": [
+    "BOOK"
+  ],
+  "evidence": "R03",
+  "status": "local",
+  "zh": {
+    "title": "语音模型的训练样本",
+    "question": "念稿很准，开会为什么就不准了？",
+    "steps": [
+      "训练样本　录音配上对应的文字和环境记录。",
+      "录音棚　安静、单人、照稿念。",
+      "线上会议　设备不同，有人犹豫，还有人抢话。"
+    ],
+    "gist": "先在没参加训练的会议上测试，才能估计换场景的影响。",
+    "mechanism": "一条有监督的语音识别样本至少需要一段录音和与它对应的文字。标注者还要约定口头语、停顿、没听清的词和两人同时说话怎样记录。相同的一段声音，如果有时逐字记录、有时被润色成书面语，模型就会收到相互冲突的学习信号。",
+    "example": "设想有 100 条训练录音，其中 90 条是安静朗读，10 条是远程会议。实际服务每天收到 100 条，只有 20 条是朗读，另有 80 条会议。即使训练总量不变，也应该单独留出从未用于训练的会议，查看重叠、口音和设备改变后各错多少。",
+    "boundary": "同一通电话切出的片段若同时出现在训练和测试中，模型可能借助熟悉的声音或固定背景。按会议和说话人划分，同时记录录音用途和授权范围，更接近面对新用户的情况。",
+    "application": "方言评测会区分数据使用条件。比较模型之前，先确认双方能用哪些训练数据、测试人群是否相同。"
+  },
+  "en": {
+    "title": "Training data for speech models",
+    "question": "Why does a model trained on reading stumble in a meeting?",
+    "steps": [
+      "Training example • Audio with its transcript and recording conditions.",
+      "Studio • One speaker reads in a quiet room.",
+      "Online meeting • Devices differ. People hesitate and overlap."
+    ],
+    "gist": "Test on held-out meetings to measure the cost of changing conditions.",
+    "mechanism": "A supervised speech example needs a recording and matching words. Annotators also need rules for hesitations, uncertain words and overlap. Alternating between a literal transcript and polished prose gives conflicting targets for the same kind of sound.",
+    "example": "Imagine 90 studio readings and ten meetings in a training set of 100. In use, 80 of every 100 requests are meetings. Set aside genuinely unseen meetings and check overlap, accents and devices separately. More studio data alone cannot tell you the meeting error rate.",
+    "boundary": "Pieces of one call split between training and evaluation can leak familiar voices or background cues. Split by meeting and speaker, and record what uses the participants authorized.",
+    "application": "Dialect challenges may set different training-data rules. Compare systems under matched data conditions and on the same evaluation population."
+  }
+}

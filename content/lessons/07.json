@@ -1,0 +1,48 @@
+{
+  "id": "07",
+  "number": 7,
+  "unit": "T04-L1",
+  "prerequisites": [
+    "T04-L0",
+    "T02-L0"
+  ],
+  "season": 1,
+  "math": [],
+  "clips": [
+    "wake"
+  ],
+  "demo": "wake",
+  "sources": [
+    "VAD"
+  ],
+  "evidence": "R09",
+  "status": "local",
+  "zh": {
+    "title": "语音活动检测与唤醒词",
+    "question": "电视里有人说话，手机也该回应吗？",
+    "steps": [
+      "人声检测　先判断这一小段里有没有人在说话。",
+      "唤醒词检测　再看有没有听到约定的短语。",
+      "电视对白　有人声，也可能恰好说出唤醒词。"
+    ],
+    "gist": "听到唤醒词，还不能断定有人正在对设备下指令。",
+    "mechanism": "手机放在电视旁，节目里的人也在说话。语音活动检测，简称 VAD，隔一小段就要回答“这里像不像人声”。唤醒词检测关心的范围更窄，它要找一串特定的发音。两种判断可以串起来，也可以分别运行。",
+    "example": "听这三段合成语音。第一段电视说“今天有雨”，有人声，没说唤醒词。第二段用户说“你好，小助手”，两项都符合。第三段电视重复这句话，两项还是都符合。仅凭这两项，系统无法把后两段分开。",
+    "boundary": "把唤醒门槛调高，部分误唤醒会消失，远处轻声说话的人也更容易被漏掉。已经进入对话后，如果要求每句话都重复唤醒词，操作又会很别扭。",
+    "application": "实时语音服务提供的“开始说话”事件可以触发录音指示。产品还需决定是否进入会话，以及如何让用户看见并取消误唤醒。"
+  },
+  "en": {
+    "title": "Speech detection and wake words",
+    "question": "Should a voice on TV wake the assistant?",
+    "steps": [
+      "Speech detector • Is anyone speaking in this short segment?",
+      "Wake word detector • Does it contain the chosen phrase?",
+      "TV dialogue • It can contain speech and even the wake word."
+    ],
+    "gist": "A wake word alone cannot tell who meant to speak to the device.",
+    "mechanism": "A TV presenter speaks near a phone. Voice activity detection, or VAD, asks whether a short interval sounds like speech. A wake word detector looks for a particular sound sequence. A device can run them in series or separately.",
+    "example": "In the first clip the TV says “Rain today.” There is speech but no wake phrase. Next the user says “Hello, assistant.” Both conditions are met. Finally the TV repeats the phrase. Both conditions are still met. Those two decisions alone cannot distinguish the last two clips.",
+    "boundary": "A stricter trigger can reduce false wakes and miss quiet requests across a room. Requiring the wake word on every turn would make conversation awkward.",
+    "application": "An API speech-start event can light a recording indicator. Whether it opens a session and how a person cancels an accidental wake are product decisions."
+  }
+}

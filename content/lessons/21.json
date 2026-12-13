@@ -1,0 +1,52 @@
+{
+  "id": "21",
+  "number": 21,
+  "unit": "T05-L2",
+  "prerequisites": [
+    "T05-L1",
+    "T10-L1"
+  ],
+  "season": 2,
+  "math": [
+    "M06"
+  ],
+  "clips": [
+    "person"
+  ],
+  "demo": "ctc",
+  "sources": [
+    "CTC"
+  ],
+  "evidence": "R07",
+  "status": "local",
+  "zh": {
+    "title": "语音识别中的对齐与解码",
+    "question": "系统怎样分清拖长的字和重复的字？",
+    "steps": [
+      "第一步　合并相邻且相同的标签。",
+      "第二步　去掉空白符。",
+      "路径甲　人 人 → 人 → 人",
+      "路径乙　人 空白 人 → 人 空白 人 → 人人"
+    ],
+    "gist": "空白符把两个相同标签隔开。先后顺序很重要。",
+    "mechanism": "连接时序分类（CTC）允许不同长度的发音对应同样的文字。每一步给候选符号和一个特殊的空白符分配概率。一条路径就是每一步各选一个符号的结果。空白符表示这一步无须输出新标签，和录音里是否安静没有一一对应关系。",
+    "example": "路径“人、人”先合并相邻重复，得到一个“人”。另一条路径“人、空白、人”中的两个“人”被隔开，合并时都留下。第二步去掉空白，输出“人人”。如果把顺序反过来，后一条路径会错误地少一个字。",
+    "boundary": "多条路径可以得到同一段文字。计算某个文本的概率时，要把能产生它的路径概率加起来。只取每一步最可能的符号，得到的文本未必是总概率最高的文本。",
+    "application": "识别给出猜测的文字，强制对齐给定文字后寻找时间位置。两者都涉及时间和符号的关系，具体工具未必使用 CTC。"
+  },
+  "en": {
+    "title": "CTC alignment and decoding",
+    "question": "Is that a long sound or a repeated character?",
+    "steps": [
+      "First • Merge identical neighboring labels.",
+      "Second • Remove the blank symbol.",
+      "Path A • A A → A → A",
+      "Path B • A blank A → A blank A → AA"
+    ],
+    "gist": "A blank keeps the two labels apart during the merge. Order matters.",
+    "mechanism": "Connectionist temporal classification, or CTC, allows different durations for the same text. At each step a model assigns probabilities to labels and a special blank. A path picks one symbol at each step. A blank means no new label is needed there. It need not coincide with silence.",
+    "example": "For 人 人, merge adjacent repeats to get 人. In 人 blank 人 the two identical labels are separated, so both survive the merge. Removing the blank then gives 人人, meaning everyone. Dropping the blank first would erase a character. The poster uses A for the same rule.",
+    "boundary": "Several paths can yield one transcript. Its CTC probability sums over those paths. Picking the largest probability at each step may miss the most probable transcript.",
+    "application": "Recognition estimates text. Forced alignment starts with known text and locates it in time. Both connect symbols with audio, but an alignment tool may use another algorithm."
+  }
+}

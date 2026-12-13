@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. A consistent series for general readers. Warm ivory paper, sharp black bold clean typography, deep teal ink with small vermilion and golden accents. Exquisite screen-printed editorial illustrations with precise engraved lines and subtle paper grain. High information density but uncluttered, aligned, large enough on a phone. Full bleed. No branding, no decorative template cards or invented writing.
+Illustrate the actual process: Museum directional sign pointing left. Show a script on paper becoming colored spectrogram columns then waveform and a headphone earpiece. No equations.
+Top bold left-aligned main title, deck, then illustrated reading sequence in order down the page, one illustration for each step. Bottom deep teal band with pale takeaway. Preserve exact punctuation, numbers and units. Typeset only these exact lines, no other text or page number. Do NOT print the enclosing quotation marks.
+«神经语音合成与声码器»
+«“请往左走”怎样变成声音？»
+«文字处理　选好读音，决定停顿位置。»
+«声学模型　预测发音时长和随时间变化的频谱。»
+«声码器　根据声学特征生成可以播放的波形。»
+«这是一种常见的合成路径。读音选错了，声音再自然也会读错。»
+Check all words for accuracy before rendering. Keep every line once, no truncation, no tiny footnotes. All waveforms schematic, not to scale.

@@ -1,0 +1,51 @@
+{
+  "id": "10",
+  "number": 10,
+  "unit": "T09-L1",
+  "prerequisites": [
+    "T09-L0",
+    "T04-L3",
+    "T05-L0"
+  ],
+  "season": 1,
+  "math": [],
+  "clips": [
+    "reminder"
+  ],
+  "demo": "fields",
+  "sources": [
+    "BOOK"
+  ],
+  "evidence": "R05",
+  "status": "local",
+  "zh": {
+    "title": "语音指令中的时间与任务",
+    "question": "只听见“明天上午”，还缺什么？",
+    "steps": [
+      "假设今天是 12 月 12 日。",
+      "日期　明天是 12 月 13 日。",
+      "只说“上午”　还缺准确时间和提醒内容。",
+      "补上“十点提醒我开会”　时间是上午十点，内容是开会。"
+    ],
+    "gist": "先把缺少的信息问清楚，再保存提醒。",
+    "mechanism": "“明天”只有放回说话的日期和时区才有明确含义。“提醒我”给出了动作，“开会”说明要提醒什么。系统把这些信息分别存进草稿的不同栏目。处理到一半时，空着的栏目保留为空，避免把默认值误当成你说过的话。",
+    "example": "假设用户 12 月 12 日晚上在上海说出这句话。先听到“明天上午”，只能填入 12 月 13 日和上午这个范围。接着听到“十点提醒我开会”，时间可以确定为 10:00，动作和内容也齐了。若用户接着说“不，十一点”，只更新时刻，其他栏目仍保留。",
+    "boundary": "如果这条语音在午夜之后才被处理，按处理日期去算“明天”会多推一天。跨时区的行程还要确定用户想用哪里的本地时间。",
+    "application": "使用模型调用日历工具时，可以把必填项、信息来源和确认状态分别交给业务程序检查。格式合法的时间也可能是模型补出来的。"
+  },
+  "en": {
+    "title": "Time and intent in voice commands",
+    "question": "What is missing from “tomorrow morning”?",
+    "steps": [
+      "Suppose today is December 12.",
+      "Date • Tomorrow means December 13.",
+      "Morning • The exact time and task are still missing.",
+      "The rest of the request • A meeting reminder at 10 a.m."
+    ],
+    "gist": "Ask for missing details before saving.",
+    "mechanism": "“Tomorrow” needs a date and a time zone. “Remind me” supplies an action. “Meeting” gives it a purpose. A draft keeps these pieces separate. Leaving gaps visible prevents a default from silently turning into something the user supposedly said.",
+    "example": "Assume it is the evening of December 12 in Shanghai. “Tomorrow morning” gives December 13 and a broad period. “At ten” resolves the time to 10:00. The rest supplies the action and task. If the speaker adds “Actually, eleven,” change just the time.",
+    "boundary": "An overnight queue can push the date a day too far if the service uses processing time. For travel, establish which place’s local time the user means.",
+    "application": "When a model calls a calendar tool, the application can check required fields, their source and confirmation separately. A valid time format does not prove that a person supplied the time."
+  }
+}

@@ -1,0 +1,11 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. A consistent series for general readers. Warm ivory paper, sharp black bold clean typography, deep teal ink with small vermilion and golden accents. Exquisite screen-printed editorial illustrations with precise engraved lines and subtle paper grain. High information density but uncluttered, aligned, large enough on a phone. Full bleed. No branding, no decorative template cards or invented writing.
+Illustrate the actual process: Two tear-off calendar pages, unfilled reminder form then completed form, simple clock showing ten. No dates beyond the provided text.
+Top bold left-aligned main title, deck, then illustrated reading sequence in order down the page, one illustration for each step. Bottom deep teal band with pale takeaway. Preserve exact punctuation, numbers and units. Typeset only these exact lines, no other text or page number. Do NOT print the enclosing quotation marks.
+«语音指令中的时间与任务»
+«只听见“明天上午”，还缺什么？»
+«假设今天是 12 月 12 日。»
+«日期　明天是 12 月 13 日。»
+«只说“上午”　还缺准确时间和提醒内容。»
+«补上“十点提醒我开会”　时间是上午十点，内容是开会。»
+«先把缺少的信息问清楚，再保存提醒。»
+Check all words for accuracy before rendering. Keep every line once, no truncation, no tiny footnotes. All waveforms schematic, not to scale.

@@ -1,0 +1,47 @@
+{
+  "id": "04",
+  "number": 4,
+  "unit": "T03-L0",
+  "prerequisites": [],
+  "season": 1,
+  "math": [],
+  "clips": [
+    "plain",
+    "fan",
+    "room"
+  ],
+  "demo": "room",
+  "sources": [
+    "MIT"
+  ],
+  "evidence": "R04",
+  "status": "local",
+  "zh": {
+    "title": "背景噪声与混响",
+    "question": "关掉风扇，为什么说话还有拖尾？",
+    "steps": [
+      "直达声　人声直接传到手机。",
+      "背景噪声　风扇也在发声，混进了录音。",
+      "混响　墙面反射的声音晚一点到，和原声叠在一起。"
+    ],
+    "gist": "关风扇能减少噪声。让手机靠近说话人，直达声通常会更突出。",
+    "mechanism": "在厨房里说话，传到手机的声音有不同来路。你发出的声音直接到达麦克风，风扇加进另一种声响。瓷砖、台面和墙壁还会把你自己的声音反射回来。反射路径长短不一，许多延迟、衰减的副本叠在后面的字上，声音就有了拖尾。",
+    "example": "三段音频用同一份人声。第二段加入模拟的风扇声，第三段把人声与一组逐渐衰减的反射叠加。假设一条反射路径多走 3.4 米，按声速约每秒 340 米估算，它会晚到约 10 毫秒。这样的短延迟可能改变音色，不一定能听到独立的回声。",
+    "boundary": "关风扇只消除一个声源。把手机从餐桌另一头移近说话人，通常可以提高直达声占比。比较三段声音时重点听“十点”的边界，示例为避免过载调整过峰值，不能当作实测降噪效果。",
+    "application": "手机、音箱和汽车座舱的收音距离差别很大。换设备做验收时，应把位置、反射条件和背景声一起记下。"
+  },
+  "en": {
+    "title": "Background noise and reverberation",
+    "question": "Why does a voice still linger after the fan stops?",
+    "steps": [
+      "Direct sound • Your voice reaches the phone directly.",
+      "Noise • The fan adds another sound.",
+      "Reverberation • Reflections arrive later and overlap the direct sound."
+    ],
+    "gist": "Switch off the fan to cut noise. Moving closer usually makes the direct sound stand out.",
+    "mechanism": "In a tiled kitchen, your voice takes several routes to the phone. The fan adds a separate sound. Walls and counters send delayed copies of your own voice back to the microphone. The copies fade at different rates and spill over the next syllable. That lingering sound is reverberation.",
+    "example": "The three clips share a voice. The second adds simulated fan noise. The third combines the voice with a decaying pattern of reflections. A path 3.4 m longer adds about 10 ms at roughly 340 m/s. Such a short delay can color a voice without producing a separate audible echo.",
+    "boundary": "Turning the fan off removes one source. Bringing the phone closer usually increases the share of direct sound. Levels were adjusted to avoid clipping, so these examples cannot rate a noise remover.",
+    "application": "A phone, smart speaker and car cabin place their microphones at different distances. Record placement, reflections and noise whenever you compare devices."
+  }
+}

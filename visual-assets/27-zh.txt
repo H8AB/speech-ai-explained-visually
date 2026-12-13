@@ -1,0 +1,11 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. A consistent series for general readers. Warm ivory paper, sharp black bold clean typography, deep teal ink with small vermilion and golden accents. Exquisite screen-printed editorial illustrations with precise engraved lines and subtle paper grain. High information density but uncluttered, aligned, large enough on a phone. Full bleed. No branding, no decorative template cards or invented writing.
+Illustrate the actual process: Two translucent overlapping equal-length window strips offset by less than half their length, then a detail near the end showing a clipped partial frame. Show no invented calculations.
+Top bold left-aligned main title, deck, then illustrated reading sequence in order down the page, one illustration for each step. Bottom deep teal band with pale takeaway. Preserve exact punctuation, numbers and units. Typeset only these exact lines, no other text or page number. Do NOT print the enclosing quotation marks.
+«语音分帧与特征提取»
+«一秒录音为什么只有 98 个完整帧？»
+«采样率　每秒 16000 个样本。»
+«窗长　25 毫秒，每帧 400 个样本。»
+«帧移　10 毫秒，向前移 160 个样本。»
+«最后一帧　从第 970 毫秒到第 995 毫秒。»
+«从零开始，不补零。下一帧会越过录音结尾。»
+Check all words for accuracy before rendering. Keep every line once, no truncation, no tiny footnotes. All waveforms schematic, not to scale.

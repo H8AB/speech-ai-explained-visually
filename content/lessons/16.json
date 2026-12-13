@@ -1,0 +1,48 @@
+{
+  "id": "16",
+  "number": 16,
+  "unit": "T06-L0",
+  "prerequisites": [],
+  "season": 2,
+  "math": [],
+  "clips": [
+    "meet",
+    "over"
+  ],
+  "demo": "meeting",
+  "sources": [
+    "DIAR"
+  ],
+  "evidence": "R01",
+  "status": "local",
+  "zh": {
+    "title": "会议录音中的说话人",
+    "question": "每个字都听对了，纪要还会错吗？",
+    "steps": [
+      "甲说　我发初稿。",
+      "乙说　我来审。",
+      "听写　先记下说了什么。",
+      "发言归属　把每句话放回对应的发言人名下。"
+    ],
+    "gist": "把两个人的标签互换，文字没变，分工却反了。",
+    "mechanism": "“我发初稿。我来审。”如果这两句写在同一行，读者可能以为是一个人在安排自己的工作。把每段话和它来自的时间区间联系起来，再标出当时谁在说话，才知道这两件事怎样分工。给录音标记谁在什么时候说话，常称为说话人日志标注。",
+    "example": "按顺序播放时，甲的声音从 0 到约 1.177 秒。静了 320 毫秒，乙从约 1.497 秒开始，到约 2.251 秒结束。把两条承诺分别放在对应轨道上，得到甲发稿、乙审核。把轨道名称对换，逐字稿仍然一个字都没变。",
+    "boundary": "这两个角色用同一合成器的不同参数模拟，标签来自制作记录。真实会议里，一台电脑前可能坐着两个人。会议软件的登录名未必就是正在说话的人。",
+    "application": "带发言标签的会后转写可以帮人找到原声。生成待办列表时，最好让每条分工都能跳回相应的发言片段。"
+  },
+  "en": {
+    "title": "Who said what in a meeting?",
+    "question": "Can a perfect transcript still make bad minutes?",
+    "steps": [
+      "A says • I’ll send the draft.",
+      "B says • I’ll review it.",
+      "Transcription • Write down the words.",
+      "Attribution • Attach each promise to the right speaker."
+    ],
+    "gist": "Swap the speaker labels and every word stays right while both assignments change.",
+    "mechanism": "“I’ll send the draft. I’ll review it.” As a single line this could look like one person taking both jobs. Speaker diarization attaches activity to people over time. Linking each promise to an interval gives the transcript its missing structure.",
+    "example": "In the sequential mix, A speaks from zero to about 1.177 s. After 320 ms of quiet, B begins around 1.497 s and ends around 2.251 s. That gives A the draft and B the review. Swap the labels and the transcript remains letter-perfect.",
+    "boundary": "The two roles use different settings of one synthesizer. Their labels come from the production log. In a meeting, two people can share a laptop and one login.",
+    "application": "A transcript with speaker labels can help people find the audio. Each assignment in an AI-generated task list should link back to the relevant turn."
+  }
+}

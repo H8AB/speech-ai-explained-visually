@@ -1,0 +1,45 @@
+{
+  "id": "05",
+  "number": 5,
+  "unit": "T05-L0",
+  "prerequisites": [],
+  "season": 1,
+  "math": [],
+  "clips": [
+    "reminder"
+  ],
+  "demo": "caption",
+  "sources": [
+    "AWS"
+  ],
+  "evidence": "R01",
+  "status": "local",
+  "zh": {
+    "title": "实时字幕与转写结果",
+    "question": "刚显示的字为什么还会变？",
+    "steps": [
+      "先听到“十点”　字幕暂时写成“时点”。",
+      "再听到“提醒我”　上下文让“十点”更合理。",
+      "整句确认　明天上午十点提醒我开会。"
+    ],
+    "gist": "示例字幕会回改。提取日程时间时，要核对定稿。",
+    "mechanism": "手机一边听一边出字，前面的判断只能用已经收到的声音。中文里“时点”和“十点”读音相同，单靠这一小段，未必有足够线索。后面出现“提醒我开会”，系统就能重新比较候选文字。把未定的字先显示出来，可以少等一会儿，但读者会看到它改口。",
+    "example": "示例把收到的文字分成三次。第一次是“明天上午”，第二次暂写“明天上午时点”，第三次改成“明天上午十点提醒我开会”。同一个片段的新版要替换旧版。如果把三次返回的文字直接拼接，“明天上午”就会出现三次。",
+    "boundary": "定稿表示服务暂时结束了对这段文字的修订，仍可能把姓名和时间写错。需要保存日程时，可以在定稿旁单独亮出日期和时间，请人确认。",
+    "application": "实时转写关注首批文字何时出现、多久不再变化。会后批量转写可以利用更长的上下文。比较两者时应分别记录稳定时间和最终错误。"
+  },
+  "en": {
+    "title": "Live captions and final transcripts",
+    "question": "Why do words change as you speak?",
+    "steps": [
+      "First guess • The sound shí diǎn could mean a point in time.",
+      "More context • “Remind me” favors ten o’clock.",
+      "Final text • Remind me about the meeting tomorrow at ten."
+    ],
+    "gist": "A caption may change. Check the final time before saving it.",
+    "mechanism": "Live captions have to start with the sound available so far. The Mandarin expressions 时点 and 十点 both sound like shí diǎn. One means a point in time and the other means ten o’clock. The words that follow can change which spelling makes sense.",
+    "example": "Our simulated updates read “tomorrow morning,” then “tomorrow morning, point in time,” then “remind me about the meeting tomorrow morning at ten.” Each update replaces the previous version of the same segment. Appending them would repeat “tomorrow morning” three times.",
+    "boundary": "Final means the service has finished revising a segment. It can still contain a wrong name or time. A calendar interface can show the extracted time for confirmation.",
+    "application": "Compare live captions by when they first appear and when they settle. For a batch transcript, check the final errors against the same recording."
+  }
+}

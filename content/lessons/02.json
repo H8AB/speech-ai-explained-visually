@@ -1,0 +1,48 @@
+{
+  "id": "02",
+  "number": 2,
+  "unit": "T01-L0",
+  "prerequisites": [],
+  "season": 1,
+  "math": [],
+  "clips": [
+    "pitch",
+    "low",
+    "high",
+    "loud"
+  ],
+  "demo": "pitch",
+  "sources": [
+    "MIT"
+  ],
+  "evidence": "R10",
+  "status": "local",
+  "zh": {
+    "title": "人声的高低与强弱",
+    "question": "说高一点和说响一点，有什么区别？",
+    "steps": [
+      "同一个“啊”，用同一把时间尺来比较。",
+      "音调升高　相同时间里，声带振动的次数更多。",
+      "声音增强　保持音高不变，波形的起伏更大。"
+    ],
+    "gist": "波形示意。听起来多响，还跟频率和听者有关。",
+    "mechanism": "持续发“啊”时，声带周期性地开合，气流受到调制。每秒重复多少次，叫基频，单位是赫兹。基频越高，人通常觉得声音越高。声压变化的幅度增大时，同一声音通常听起来更响。说话时这两件事常常一起变，很容易混淆。",
+    "example": "先听三个合成元音。第一段和第二段的峰值相同，基频由 150 升到 225 赫兹。看同样长的 40 毫秒，分别容得下 6 次和 9 次振动。第三段回到 150 赫兹，振幅约为第一段的 1.79 倍。对照第一段，变化集中在波形的高度。",
+    "boundary": "同样的峰值不保证听感一样响。频率成分、耳机和个人听觉都会影响结果。示例的振幅是数字信号的相对值，无法从中直接读出耳边的声压级。",
+    "application": "自动字幕可以标记拖长的音。给声音加上“喊叫”这样的提示时，还要看上下文，仅凭高音就标成喊叫，会误读说话方式。"
+  },
+  "en": {
+    "title": "Pitch and loudness",
+    "question": "What changes when you raise your pitch or speak louder?",
+    "steps": [
+      "Compare the same vowel over equal spans of time.",
+      "Higher pitch • The vocal folds vibrate more times per second.",
+      "Stronger sound • At the same pitch, the wave grows taller."
+    ],
+    "gist": "Schematic waves. Frequency and hearing also affect loudness.",
+    "mechanism": "During a sustained vowel, the vocal folds periodically interrupt airflow. The number of cycles per second is the fundamental frequency, measured in hertz. A higher fundamental usually sounds higher in pitch. Increasing the amplitude of the same sound usually makes it louder. In ordinary conversation both can change together.",
+    "example": "The first two synthetic vowels share a peak amplitude. The fundamental rises from 150 to 225 Hz. In a 40 ms span that gives six cycles and nine cycles. The third sound returns to 150 Hz with about 1.79 times the initial amplitude. Compare its height with the first sound.",
+    "boundary": "Equal peaks do not guarantee equal loudness. Frequency content, playback equipment and hearing all matter. These digital amplitudes cannot give the sound pressure at your ear.",
+    "application": "Some captions mark a drawn-out word. A label such as “shouting” asks for more context than a high pitch alone provides."
+  }
+}

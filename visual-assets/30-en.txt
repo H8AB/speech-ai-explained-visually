@@ -1,0 +1,11 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in English. A consistent series for general readers. Warm ivory paper, sharp black bold clean typography, deep teal ink with small vermilion and golden accents. Exquisite screen-printed editorial illustrations with precise engraved lines and subtle paper grain. High information density but uncluttered, aligned, large enough on a phone. Full bleed. No branding, no decorative template cards or invented writing.
+Illustrate the actual process: Museum visitor with headset and a single glass exhibit case, narrator's marked script, a strip of film frames with synchronized audio. Do not alter B12.
+Top bold left-aligned main title, deck, then illustrated reading sequence in order down the page, one illustration for each step. Bottom deep teal band with pale takeaway. Preserve exact punctuation, numbers and units. Typeset only these exact lines, no other text or page number. Do NOT print the enclosing quotation marks.
+«Producing a museum audio guide»
+«Will visitors find the right display case?»
+«Script • Hall 3, case B12.»
+«Reading rule • Say “B one two” for this guide.»
+«Listen • Check the hall, the letter and both digits.»
+«Sync • Finish the code before the picture changes.»
+«After a change, check both the spoken code and its timing.»
+Check all words for accuracy before rendering. Keep every line once, no truncation, no tiny footnotes. All waveforms schematic, not to scale.

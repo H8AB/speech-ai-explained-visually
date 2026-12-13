@@ -1,0 +1,51 @@
+{
+  "id": "24",
+  "number": 24,
+  "unit": "T06-L3",
+  "prerequisites": [
+    "T06-L2",
+    "T05-L3"
+  ],
+  "season": 2,
+  "math": [],
+  "clips": [
+    "over",
+    "voicea",
+    "voiceb",
+    "meet"
+  ],
+  "demo": "meeting",
+  "sources": [
+    "DIAR"
+  ],
+  "evidence": "R01",
+  "status": "local",
+  "zh": {
+    "title": "重叠语音与会议纪要",
+    "question": "两个人同时开口，承诺该记在谁名下？",
+    "steps": [
+      "发言人区分　指出哪段时间有谁在说话。",
+      "语音分离　尝试从混合录音里还原各自的声音。",
+      "纪要复核　保留重叠区间和原话，归属不清就请当事人确认。"
+    ],
+    "gist": "能标出两个人同时在说话，未必能听清各自说了什么。",
+    "mechanism": "两个人同时说话时，一条混合声轨在同一时刻可能包含两个人的声音。说话人区分可以在时间轴上同时点亮甲和乙两行。要单独听其中一人，需要独立录音，或用分离模型估计各自的声音。知道有两个人在说话，仍可能听不清那个决定责任归属的词。",
+    "example": "在重叠版本中，甲从 0 说到约 1.177 秒，乙从约 0.857 秒说到 1.611 秒。两段相交 0.320 秒。回听两条原始声轨可核实，甲说“我发初稿”，乙说“我来审”。这里能够独听，是因为混合前就保存了两份合成声音。",
+    "boundary": "模型从混音中估计出的两路声音可能互相串音，也可能漏掉一个“不”字。若只有混音而归属不明，纪要可写“初稿发送人待确认”，并附上重叠时间。",
+    "application": "把纪要接入任务系统之前，让当事人能回听、改名和撤销分配。高质量逐字稿也需要单独检查承诺的归属。"
+  },
+  "en": {
+    "title": "Overlapping speech in meeting minutes",
+    "question": "Who made the promise when two voices overlapped?",
+    "steps": [
+      "Diarization • Mark who spoke when.",
+      "Separation • Estimate individual voices from the mixture.",
+      "Minutes • Keep the overlap and original words. Ask when ownership is uncertain."
+    ],
+    "gist": "Detecting two voices does not recover every word.",
+    "mechanism": "A mixed channel can contain two voices at once. Diarization can mark both speakers active. To hear one person alone you need separate source tracks or estimates from a separation model. Detecting overlap does not tell you which person made a promise.",
+    "example": "A runs from zero to about 1.177 s. B starts at 0.857 s and ends at 1.611 s. Their intersection lasts 0.320 s. The separate sources confirm A will send the draft and B will review it. We retained those sources before mixing. No separation model recovered them.",
+    "boundary": "Estimated tracks may leak into one another or drop a word like “not.” When attribution is uncertain, mark ownership as pending and save the relevant time span.",
+    "application": "Before pushing minutes to a task system, let participants replay a quote, correct its owner and undo an assignment."
+  }
+}

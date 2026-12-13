@@ -1,0 +1,51 @@
+{
+  "id": "09",
+  "number": 9,
+  "unit": "T04-L3",
+  "prerequisites": [
+    "T04-L2"
+  ],
+  "season": 1,
+  "math": [
+    "M01"
+  ],
+  "clips": [
+    "reminder"
+  ],
+  "demo": "pause",
+  "sources": [
+    "VAD"
+  ],
+  "evidence": "R09",
+  "status": "local",
+  "zh": {
+    "title": "断句等待时间的计算",
+    "question": "多等 400 毫秒，哪一步变了？",
+    "steps": [
+      "把“上午”说完的时刻记为零。",
+      "第 400 毫秒　短等待已经结束，先提交“明天上午”。",
+      "第 600 毫秒　“十点”开始，比短等待晚了 200 毫秒。",
+      "等 800 毫秒　新话音先到，取消这次计时。"
+    ],
+    "gist": "最后一个字说完后，长等待也会多花 400 毫秒。",
+    "mechanism": "从录音开头计时，第一段在约 1.335 秒结束，第二段在约 1.935 秒开始，最后一个字在约 4.004 秒结束。比较两种设置时，始终使用相同的三个边界。系统提交片段的时刻，等于这次停顿开始的时刻加上等待时间，前提是没先听到下一段。",
+    "example": "等 400 毫秒时，约在 1.735 秒提交“明天上午”，约在 4.404 秒提交后半句。等 800 毫秒时，原本要等到约 2.135 秒，但新话音已经来了，这次提交被取消。最后在约 4.804 秒提交整句。",
+    "boundary": "这里按采样点计算再取三位小数。若门槛恰好等于 600 毫秒，本例先处理同一时刻到来的人声。按帧处理的设备可能采用其他顺序。尚未计入网络、理解、生成和扬声器缓冲的时间。",
+    "application": "比较两款实时助手时，把用户停下、音频提交、第一段回答可听见这三个时刻分开记，才能看出时间花在哪里。"
+  },
+  "en": {
+    "title": "Timing the end of a turn",
+    "question": "What difference does another 400 ms make?",
+    "steps": [
+      "Start the clock at the end of “tomorrow morning”.",
+      "400 ms • A short timer submits the first part.",
+      "600 ms • Speech resumes, 200 ms after that cut.",
+      "800 ms setting • Speech wins. The pending cut is canceled."
+    ],
+    "gist": "After the last word, the longer setting also adds 400 ms.",
+    "mechanism": "The first phrase ends about 1.335 s into the recording. The next starts at 1.935 s and ends at 4.004 s. Keep those boundaries fixed. For each pause, add the waiting time to the end of speech. A submission happens only if speech has not resumed first.",
+    "example": "A 400 ms timer submits at about 1.735 s and 4.404 s. An 800 ms timer would reach its first deadline near 2.135 s. Speech has already resumed, so that deadline is canceled. The full request goes through near 4.804 s.",
+    "boundary": "We calculate from sample indices and round at the end. At an exact tie of 600 ms, this demo handles speech first. Frame-based devices may order events differently. Networking, reasoning, synthesis and speaker buffering come later.",
+    "application": "For a fair product comparison, log the end of user speech, audio submission and the first audible reply as separate events."
+  }
+}

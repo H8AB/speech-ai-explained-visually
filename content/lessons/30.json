@@ -1,0 +1,50 @@
+{
+  "id": "30",
+  "number": 30,
+  "unit": "T07-L3",
+  "prerequisites": [
+    "T07-L2"
+  ],
+  "season": 3,
+  "math": [],
+  "clips": [
+    "code",
+    "codeen"
+  ],
+  "demo": "code",
+  "sources": [
+    "READ"
+  ],
+  "evidence": "R08",
+  "status": "local",
+  "zh": {
+    "title": "展馆导览的配音过程",
+    "question": "怎样让游客听清展柜编号？",
+    "steps": [
+      "原稿　3 号厅，B12 展柜。",
+      "约定读法　字母 B，数字一、二，逐位读。",
+      "合成试听　检查厅号、字母和两位数字。",
+      "配合画面　展柜切走前，把编号说完。"
+    ],
+    "gist": "更新编号后，重听整句，也要重新核对时长。",
+    "mechanism": "一段导览可以保留三份稿件。屏幕原稿写“3 号厅，B12 展柜”，发音稿按照馆内约定写“三号厅，B 一二展柜”，字幕稿仍保留方便游客对照标牌的 B12。这样调整合成读法时，不会顺手改掉屏幕上的编号。",
+    "example": "中文合成先读厅号，留 280 毫秒，再读字母和数字。中文版约 2.799 秒，英语版约 2.211 秒。假如画面只留 2.5 秒，中文会被截去约 0.299 秒。把镜头延到 3 秒，两段都能播完。还应给游客留出看标牌的时间。",
+    "boundary": "若展柜从 B12 改到 B21，要同时改原稿、发音稿和字幕，再从上一句开始听。只替换一截声音可能破坏语速、音量和衔接。",
+    "application": "批量生成能加快出稿，场馆仍要有人按正式标牌核对厅号和编号。更换合成模型后，旧时间表也要重新测。"
+  },
+  "en": {
+    "title": "Producing a museum audio guide",
+    "question": "Will visitors find the right display case?",
+    "steps": [
+      "Script • Hall 3, case B12.",
+      "Reading rule • Say “B one two” for this guide.",
+      "Listen • Check the hall, the letter and both digits.",
+      "Sync • Finish the code before the picture changes."
+    ],
+    "gist": "After a change, check both the spoken code and its timing.",
+    "mechanism": "Keep three versions of a guide. The display script shows “Hall 3, case B12.” The pronunciation script says “Hall three, case B one two.” The caption keeps B12 so visitors can match the sign. A pronunciation edit can then leave the visible identifier intact.",
+    "example": "The Mandarin clip uses a 280 ms break after the hall. It lasts about 2.799 seconds. The English version lasts about 2.211. A 2.5-second shot cuts roughly 0.299 seconds off the Mandarin clip. A three-second shot fits both, though visitors may need more time to look.",
+    "boundary": "If the case moves to B21, update all three scripts and listen from the previous sentence. Patching a single word can leave an audible join.",
+    "application": "Batch synthesis speeds up production. A person still needs to check signs, and a change of voice model calls for measuring cue times again."
+  }
+}

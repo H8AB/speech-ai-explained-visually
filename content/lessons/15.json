@@ -1,0 +1,52 @@
+{
+  "id": "15",
+  "number": 15,
+  "unit": "T02-L2",
+  "prerequisites": [
+    "T02-L1"
+  ],
+  "season": 2,
+  "math": [
+    "M03"
+  ],
+  "clips": [
+    "vowels",
+    "meet"
+  ],
+  "demo": "spectra",
+  "sources": [
+    "DSP"
+  ],
+  "evidence": "R07",
+  "status": "local",
+  "zh": {
+    "title": "短时频谱与声谱图",
+    "question": "怎样看见声音里的不同频率？",
+    "steps": [
+      "截一小段　让窗边的信号逐渐变弱。",
+      "分解频率　把各频率的强弱画成一列颜色。",
+      "向前移动　把一列列结果按时间排开。",
+      "读声谱图　横轴是时间，纵轴是频率。颜色越深，能量越强。"
+    ],
+    "gist": "示意图。窗越长，越容易分辨相近的频率，也越难定位短促的变化。",
+    "mechanism": "波形告诉我们每一刻振幅多大，声谱图把时间、频率、能量放在同一幅图里。先截取一小段音频，用窗函数把两端逐渐压低，减轻硬切边缘带来的频谱扩散。再用傅里叶变换把它分解到一组频率上，将各频率分量的模平方换算成颜色。",
+    "example": "本页两段合成元音的基频都是 150 赫兹。用 25 毫秒的窗，每隔 10 毫秒分析一次。图上每一列代表一次分析，越深表示相对于这张图的峰值越强。两组横纹的间隔接近，最深的频带却换了位置，耳朵就听到了不同的元音。",
+    "boundary": "短窗便于找到短音，长窗更容易分开相近的频率。若每张图都把最强处画成同样深的颜色，跨图比较音量会误导人。本图只显示到 4000 赫兹。",
+    "application": "识别工具可以返回文字和时间戳。排查丢字时，按时间戳定位到附近的声谱图再回听，有助于判断原音是否被截掉。"
+  },
+  "en": {
+    "title": "Short-time spectra and spectrograms",
+    "question": "How can we see which frequencies are present?",
+    "steps": [
+      "Window • Soften the edges of a short slice of sound.",
+      "Analyze • Turn the energy at each frequency into a color.",
+      "Slide • Line up the columns in time order.",
+      "Read • Time runs right. Frequency goes up. Darker means more energy."
+    ],
+    "gist": "Schematic. A longer window separates nearby tones but blurs brief events.",
+    "mechanism": "A waveform shows amplitude over time. For a spectrogram, taper the edges of a short slice to limit spectral leakage. A Fourier transform separates frequency components. Squared magnitudes determine the color of one column. Slide the window forward and repeat.",
+    "example": "Both vowels have a 150 Hz fundamental. This view uses 25 ms windows and 10 ms hops. The horizontal stripes have similar spacing but their darkest bands move. That change in energy distribution helps us hear different vowels.",
+    "boundary": "Short windows localize brief sounds. Longer windows can resolve closer tones. Darkness is relative to each plot’s peak, so do not compare loudness across plots. Only frequencies up to 4 kHz are shown.",
+    "application": "A timestamped transcript can point to a missing word. Inspect the nearby spectrum and listen again to see whether the beginning of the sound was cut off."
+  }
+}

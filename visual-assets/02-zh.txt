@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in simplified Chinese. A consistent series for general readers. Warm ivory paper, sharp black bold clean typography, deep teal ink with small vermilion and golden accents. Exquisite screen-printed editorial illustrations with precise engraved lines and subtle paper grain. High information density but uncluttered, aligned, large enough on a phone. Full bleed. No branding, no decorative template cards or invented writing.
+Illustrate the actual process: An adult singer in profile. Three precisely drawn illustrative sine waves of equal horizontal length: first quiet 3 cycles, second quiet 6 cycles, third 3 cycles with twice first height. Distinguish spacing from height.
+Top bold left-aligned main title, deck, then illustrated reading sequence in order down the page, one illustration for each step. Bottom deep teal band with pale takeaway. Preserve exact punctuation, numbers and units. Typeset only these exact lines, no other text or page number. Do NOT print the enclosing quotation marks.
+«人声的高低与强弱»
+«说高一点和说响一点，有什么区别？»
+«同一个“啊”，用同一把时间尺来比较。»
+«音调升高　相同时间里，声带振动的次数更多。»
+«声音增强　保持音高不变，波形的起伏更大。»
+«波形示意。听起来多响，还跟频率和听者有关。»
+Check all words for accuracy before rendering. Keep every line once, no truncation, no tiny footnotes. All waveforms schematic, not to scale.

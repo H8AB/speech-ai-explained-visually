@@ -1,0 +1,92 @@
+{
+  "MIT": {
+    "name": "MIT 6.541J · Speech Communication",
+    "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/pages/calendar/",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-12-12"
+  },
+  "ELE": {
+    "name": "Princeton ELE 201 · Information Signals",
+    "url": "https://www.princeton.edu/~cuff/ele201/",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-12-12"
+  },
+  "BOOK": {
+    "name": "Jurafsky & Martin · Speech and Language Processing · 2026 draft",
+    "url": "https://web.stanford.edu/~jurafsky/slp3/",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-03-12"
+  },
+  "AWS": {
+    "name": "Amazon Transcribe · Streaming and partial results",
+    "url": "https://docs.aws.amazon.com/transcribe/latest/dg/streaming-partial-results.html",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-01-11"
+  },
+  "VAD": {
+    "name": "Google Cloud · Voice activity events and timeouts",
+    "url": "https://docs.cloud.google.com/speech-to-text/docs/voice-activity-events",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-01-11"
+  },
+  "TONE": {
+    "name": "Francis et al. · Journal of Phonetics 36 · 2008",
+    "url": "https://web.ics.purdue.edu/~francisa/Articles/Francis-etal_JPhon08.pdf",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-12-12"
+  },
+  "DIAR": {
+    "name": "Bredin · pyannote.audio 2.1 · Interspeech 2023",
+    "url": "https://www.isca-archive.org/interspeech_2023/bredin23_interspeech.html",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-12-12"
+  },
+  "DSP": {
+    "name": "TorchAudio · Audio feature extractions",
+    "url": "https://docs.pytorch.org/audio/stable/tutorials/audio_feature_extractions_tutorial.html",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-03-12"
+  },
+  "CTC": {
+    "name": "Hannun · Sequence Modeling with CTC · 2017",
+    "url": "https://distill.pub/2017/ctc/",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-12-12"
+  },
+  "NIST": {
+    "name": "NIST · OpenASR20 Evaluation Plan · WER",
+    "url": "https://www.nist.gov/system/files/documents/2021/08/03/OpenASR20_EvalPlan_v1_5.pdf",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-12-12"
+  },
+  "TTS": {
+    "name": "Ren et al. · FastSpeech 2",
+    "url": "https://arxiv.org/abs/2006.04558",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-12-12"
+  },
+  "GAN": {
+    "name": "Kong et al. · HiFi-GAN",
+    "url": "https://arxiv.org/abs/2010.05646",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-12-12"
+  },
+  "TRANS": {
+    "name": "Seamless Communication · SeamlessM4T",
+    "url": "https://arxiv.org/abs/2308.11596",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-12-12"
+  },
+  "READ": {
+    "name": "Amazon Polly · Controlling how special types of words are spoken",
+    "url": "https://docs.aws.amazon.com/polly/latest/dg/say-as-tag.html",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-01-11"
+  },
+  "ITU": {
+    "name": "ITU-T P.800 · Methods for subjective determination of transmission quality",
+    "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-P.800-199608-I%21%21PDF-E&lang=f&type=items",
+    "verified_at": "2026-12-12",
+    "review_on": "2027-12-12"
+  }
+}

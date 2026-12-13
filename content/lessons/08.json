@@ -1,0 +1,51 @@
+{
+  "id": "08",
+  "number": 8,
+  "unit": "T04-L2",
+  "prerequisites": [
+    "T04-L1"
+  ],
+  "season": 1,
+  "math": [
+    "M01"
+  ],
+  "clips": [
+    "reminder"
+  ],
+  "demo": "endpoint",
+  "sources": [
+    "VAD"
+  ],
+  "evidence": "R09",
+  "status": "local",
+  "zh": {
+    "title": "语音端点检测",
+    "question": "停顿到哪一刻，系统才会断句？",
+    "steps": [
+      "听见人声　保留这一段，继续听。",
+      "人声暂停　开始累计安静的时间。",
+      "又有话音　清零计时，前半句还在。",
+      "等到门槛　如果仍然安静，就提交这一段。"
+    ],
+    "gist": "清零的是计时器。已经听到的话还在。",
+    "mechanism": "刚听到人声时，系统开始积累音频。遇到一小段安静，它先进入等待。安静的帧连续出现，就把时长加起来。一旦再次听到人声，计时归零，之前保存的语音还在。直到等待时间达到门槛，系统才提交这一段。这个判断过程叫端点检测。",
+    "example": "用每帧 20 毫秒、连续 5 帧安静才提交的简化规则。先有 3 帧安静，共 60 毫秒。第 4 帧有人声，累计回到零。接下来再有 5 帧安静，累计到 100 毫秒才提交。前后的两段静音不能合并计算。",
+    "boundary": "这组短序列专门用来演示计时规则。实际检测可能把一个很轻的尾音当成静音，也可能把背景电视当作持续的人声。前者会提早截断，后者会让人久等。",
+    "application": "某些实时接口可配置静音时长，并保留检测到起点之前的一段声音。调句末等待和保住句首辅音，解决的是不同问题。"
+  },
+  "en": {
+    "title": "Speech endpoint detection",
+    "question": "When does a pause end a turn?",
+    "steps": [
+      "Speech • Keep the audio and listen.",
+      "Quiet • Start the silence timer.",
+      "Speech resumes • Reset the timer and keep the words.",
+      "Still quiet at the limit • Submit the segment."
+    ],
+    "gist": "Reset the clock. Keep the words.",
+    "mechanism": "An endpoint detector keeps incoming audio while speech is present. A quiet frame starts a wait. Each consecutive quiet frame adds time. When speech resumes, the timer resets and the buffered audio remains. Only a long enough run of quiet frames releases the segment.",
+    "example": "In the separate toy sequence below, each frame lasts 20 ms. Five consecutive quiet frames cause a submission. Three give 60 ms. Speech on frame four resets the timer. The next five quiet frames reach 100 ms. Quiet intervals on opposite sides of speech do not add together.",
+    "boundary": "A weak final syllable may be marked quiet too early. A television may keep the speech flag on too long. One error clips a word and the other leaves the user waiting.",
+    "application": "Some services can retain audio from just before speech was detected. That protects initial consonants, while the silence duration controls the end."
+  }
+}

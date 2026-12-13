@@ -1,0 +1,47 @@
+{
+  "id": "03",
+  "number": 3,
+  "unit": "T02-L0",
+  "prerequisites": [],
+  "season": 1,
+  "math": [],
+  "clips": [
+    "reminder"
+  ],
+  "demo": "sample",
+  "sources": [
+    "ELE"
+  ],
+  "evidence": "R10",
+  "status": "local",
+  "zh": {
+    "title": "数字录音与波形",
+    "question": "屏幕里那段平线，能说明话说完了吗？",
+    "steps": [
+      "麦克风　把空气中的声压变化转成电信号。",
+      "采样　每隔相同时间，记下一次数值。",
+      "波形　横向看时间，纵向看幅度。",
+      "停顿　“明天上午”和“十点”之间也有安静的一段。"
+    ],
+    "gist": "波形能标出安静的时段。说没说完，还要看上下文。",
+    "mechanism": "把手机放在桌上，声音传到麦克风，振膜随气压变化而运动。录音电路把变化变成电信号，再按固定的时间间隔取样，把每次测得的大小记到有限的数值档位上。沿时间排开这些数，就能画出波形。横向距离对应经过的时间，纵向偏离中线的程度表示瞬时幅度。",
+    "example": "本页录音每秒保存 22050 个样本。说完“上午”之后，特意插入了 13230 个零值样本。13230 除以 22050 等于 0.6 秒。播放器把许多点压进一小格，画出这一格的最大绝对幅度，所以你看见的是一段声音的外轮廓。",
+    "boundary": "真实房间里，即便没人说话，也会录到通风声或底噪。相反，设备静音或信号中断也可能得到平线。要确认用户说没说完，还需要后面的词和对话情境。",
+    "application": "字幕产品可以把说话时长显示给读者。记录“这段声音持续了多久”和判断“这个人犹豫了”需要不同的证据。"
+  },
+  "en": {
+    "title": "Digital recording and waveforms",
+    "question": "Does a flat stretch mean the speaker is done?",
+    "steps": [
+      "Microphone • Air pressure changes become an electrical signal.",
+      "Sampling • Measure at regular intervals.",
+      "Waveform • Time runs across. Height shows amplitude.",
+      "Pause • Silence can fall between “tomorrow” and “at ten”."
+    ],
+    "gist": "A quiet gap needs context. The waveform is a sketch.",
+    "mechanism": "A microphone diaphragm moves with changes in air pressure. The recording circuit converts motion into an electrical signal. A converter measures it at regular intervals and rounds each value to one of a finite set of levels. Plot those values in order. Horizontal distance measures time. Distance from the middle line shows instantaneous amplitude.",
+    "example": "The reminder has 22,050 samples per second. We inserted 13,230 zero samples after “tomorrow morning.” Divide 13,230 by 22,050 to get 0.6 seconds. Each thin bar in the player shows the largest absolute amplitude in a small interval. Together they give a compact outline of the sound.",
+    "boundary": "A quiet room can contain fan noise. Muting a device can produce a flat line even as someone speaks. A gap alone cannot tell us whether the request is complete.",
+    "application": "Captioning systems can show duration. Measuring how long a sound lasts requires less evidence than interpreting a pause as hesitation."
+  }
+}

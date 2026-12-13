@@ -1,0 +1,10 @@
+Use case: infographic-diagram. Create ONE beautiful finished portrait 4:5 science magazine teaching poster in English. A consistent series for general readers. Warm ivory paper, sharp black bold clean typography, deep teal ink with small vermilion and golden accents. Exquisite screen-printed editorial illustrations with precise engraved lines and subtle paper grain. High information density but uncluttered, aligned, large enough on a phone. Full bleed. No branding, no decorative template cards or invented writing.
+Illustrate the actual process: Museum guide with a historical photo of a banker, two illustrated word groups on one strip, small breath pause marks after the entire job title. Preserve pinyin marks.
+Top bold left-aligned main title, deck, then illustrated reading sequence in order down the page, one illustration for each step. Bottom deep teal band with pale takeaway. Preserve exact punctuation, numbers and units. Typeset only these exact lines, no other text or page number. Do NOT print the enclosing quotation marks.
+«Pronunciation and phrasing in Mandarin»
+«How should a voice read 银行行长?»
+«Meaning • 银行 means bank. 行长 means its president.»
+«Sounds • 银行 is yín háng. 行长 is háng zhǎng.»
+«Phrasing • Keep the job title together before the rest of the sentence.»
+«A character can have several readings. The surrounding words help choose one.»
+Check all words for accuracy before rendering. Keep every line once, no truncation, no tiny footnotes. All waveforms schematic, not to scale.

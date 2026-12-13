@@ -1,0 +1,52 @@
+{
+  "id": "35",
+  "number": 35,
+  "unit": "T01-L4",
+  "prerequisites": [
+    "T01-L3",
+    "T03-L0"
+  ],
+  "season": 3,
+  "math": [
+    "M02"
+  ],
+  "clips": [
+    "music",
+    "duck",
+    "code"
+  ],
+  "demo": "mix",
+  "sources": [
+    "MIT"
+  ],
+  "evidence": "R08",
+  "status": "local",
+  "zh": {
+    "title": "语音清晰度与听觉掩蔽",
+    "question": "把导览音量调大，为什么还听不清？",
+    "steps": [
+      "背景音乐　和人声占用相近的频段，容易盖住轻辅音。",
+      "一起调大　音乐和人声同时变响，强弱比例没变。",
+      "单独压低音乐　给关键的语音线索留出空间。"
+    ],
+    "gist": "先分清哪一路声音需要调整，再听展柜编号是否清楚。",
+    "mechanism": "听导览时，背景音乐和语音同时进入耳朵。某些频带里，较强的音乐会使本来听得见的弱声音变得难以分辨，这种现象叫听觉掩蔽。听懂编号常常要靠短短的几个发音线索。整段声音很响，局部仍然可能听不清。",
+    "example": "三个版本共用同一条语音素材。前两段保持人声音轨增益不变。第二段把配乐振幅降到第一段的五分之一，相当于约降低 14 分贝。先听 B 和“一二”能不能分开，再听无配乐版。若把两路都放大两倍且不发生削波，它们的能量比例不会改变。",
+    "boundary": "录音里的两路声音可以分开调节。展厅外面传来的噪声却不在这两条轨里。耳机密合程度、扬声器的位置和个人听力也会改变效果。这个对比没有测量真实听众的正确率。",
+    "application": "合成配音的验收要包含混音后的成品。模型单独朗读时吐字清楚，不能保证加上背景音乐后仍然清楚。"
+  },
+  "en": {
+    "title": "Speech clarity and auditory masking",
+    "question": "Why can a louder guide still be hard to follow?",
+    "steps": [
+      "Music • Energy in nearby bands can mask quiet consonants.",
+      "Turn both up • Speech and music get louder in the same ratio.",
+      "Lower the music alone • Important speech cues may become easier to hear."
+    ],
+    "gist": "Adjust the mix, then check whether listeners can hear the exhibit code.",
+    "mechanism": "Music can make a weaker sound harder to detect when their energy occupies nearby frequency bands. This auditory masking may hide a short cue in an exhibit code even when the entire recording sounds loud.",
+    "example": "The first two mixes keep narration gain fixed. The second reduces the music amplitude to one fifth, about 14 dB lower. Listen for the letter B and the digits, then compare the isolated narration. Doubling both tracks without clipping leaves their energy ratio unchanged.",
+    "boundary": "We can adjust the two recorded tracks separately. Noise from the room is outside that mix. Headphones, speaker placement and hearing also matter. This demonstration measures no listener scores.",
+    "application": "Review a synthetic narration in the final mix. Clear speech in isolation does not guarantee that a visitor will catch every character over music."
+  }
+}

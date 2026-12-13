@@ -1,0 +1,49 @@
+{
+  "id": "34",
+  "number": 34,
+  "unit": "T08-L3",
+  "prerequisites": [
+    "T08-L2",
+    "T05-L3"
+  ],
+  "season": 3,
+  "math": [
+    "M01"
+  ],
+  "clips": [
+    "warn",
+    "warnen"
+  ],
+  "demo": "align",
+  "sources": [
+    "TRANS"
+  ],
+  "evidence": "R07",
+  "status": "local",
+  "zh": {
+    "title": "双语字幕的时间对齐",
+    "question": "翻译字幕应该什么时候出现？",
+    "steps": [
+      "第一段　“别进三号厅。”把否定词和禁止进入的地点放在一起。",
+      "第二段　“请去二号厅。”另起一条字幕，指出目的地。"
+    ],
+    "gist": "先对准正在播放的声音，再检查阅读时间和画面切换。",
+    "mechanism": "同一句指路提示，中文和英语所需的时间不同。字幕首先要跟随正在播放的那条声轨。把“别进三号厅”和“请去二号厅”分别当作完整意思，每一段附上开始时间和结束时间，再把对应译文放在相同的意义单元下。",
+    "example": "中文第一段约在 1.605 秒结束，第二段约在 1.925 秒开始。英语第一段约在 1.344 秒结束，第二段约在 1.664 秒开始。若换成英语配音却沿用中文时间表，第二条字幕会比对应声音晚约 261 毫秒。",
+    "boundary": "这里的边界来自制作时拼接的两段音频。给中文原声加英文字幕时，应沿用中文原声的边界，再检查读完英文需要多久。只有切换到英语配音，才换用英语声轨的时间。",
+    "application": "自动对齐适合产生初稿。遇到语序变化、否定词移位或镜头提前切换，还需要按完整意思逐段复核。"
+  },
+  "en": {
+    "title": "Timing bilingual captions",
+    "question": "When should a translated caption appear?",
+    "steps": [
+      "“Do not enter Hall 3.” Keep the warning and the place together.",
+      "“Please go to Hall 2.” Start a new caption for the destination."
+    ],
+    "gist": "Follow the active audio track. Check reading time and scene changes.",
+    "mechanism": "Subtitles follow the soundtrack that is playing. Treat the warning against Hall 3 and the direction to Hall 2 as separate meaning units. Associate each unit with its start and end, then place the corresponding translation under that unit.",
+    "example": "The Mandarin warning ends near 1.605 s and the direction begins near 1.925 s. The English warning ends at about 1.344 s and the direction starts at 1.664 s. Using the Mandarin times on the English dub would put the second cue roughly 261 ms late.",
+    "boundary": "These boundaries come from the clips we assembled. English subtitles over Mandarin speech still need the Mandarin timeline and enough reading time. Switch to the English timing when you switch the audio.",
+    "application": "Automatic alignment gives an initial draft. Review word-order changes, shifted negatives and early scene cuts against complete units of meaning."
+  }
+}

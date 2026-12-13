@@ -1,0 +1,52 @@
+{
+  "id": "14",
+  "number": 14,
+  "unit": "T02-L1",
+  "prerequisites": [
+    "T02-L0"
+  ],
+  "season": 2,
+  "math": [
+    "M01"
+  ],
+  "clips": [
+    "one",
+    "meet"
+  ],
+  "demo": "storage",
+  "sources": [
+    "ELE"
+  ],
+  "evidence": "R01",
+  "status": "local",
+  "zh": {
+    "title": "采样率、位深与声道",
+    "question": "十秒录音占多少空间？",
+    "steps": [
+      "采样率　每秒 16000 个采样点。",
+      "位深　每个采样点占 16 位，也就是 2 字节。",
+      "单声道　只保存一路声音。",
+      "录 10 秒　16000 × 2 × 1 × 10 = 320000 字节。"
+    ],
+    "gist": "按未压缩音频计算，不含文件头。双声道的数据量翻倍。",
+    "mechanism": "录音规格里的三个量分别回答三个问题。每秒沿时间轴记多少次，每次用多少位表示一个声道的数值，同时保存几个声道。在线性脉冲编码调制（PCM）中，把这三项和秒数相乘，得到的是位数，除以 8 才是字节数。",
+    "example": "选择 16000 赫兹、16 位、单声道，10 秒的音频数据就是 16000 × 2 × 1 × 10 = 320000 字节。换成双声道得到 640000 字节。切回一秒示例，它有 16000 个样本，样本数据占 32000 字节。下载的 WAV 还带有文件头。",
+    "boundary": "提高采样率能扩大可以保留的频率范围，不能恢复原来已经丢掉的高频。把同一支话筒复制成左右两路也没有增加独立的空间信息。压缩录音需另看编码方式和实际码率。",
+    "application": "面对为电话音频设计的转写系统，先核实原始通话的采样规格。把窄带通话转成更大的文件，无法凭空增加辅音线索。"
+  },
+  "en": {
+    "title": "Sample rate, bit depth and channels",
+    "question": "How much space does ten seconds take?",
+    "steps": [
+      "Sample rate • 16,000 samples per second.",
+      "Bit depth • 16 bits or 2 bytes per sample.",
+      "Mono • Store one channel.",
+      "Ten seconds • 16,000 × 2 × 1 × 10 = 320,000 bytes."
+    ],
+    "gist": "Uncompressed audio only. Exclude the file header. Stereo doubles the payload.",
+    "mechanism": "Sample rate counts measurements per second. Bit depth tells how many bits describe one channel at each instant. Channel count tells how many streams are stored. For linear pulse-code modulation, multiply those three numbers by duration for bits, then divide by eight for bytes.",
+    "example": "At 16,000 Hz and 16 bits, mono takes 16,000 × 2 × 1 × 10 = 320,000 bytes for ten seconds. Stereo doubles that to 640,000. The one-second clip contains 16,000 samples and 32,000 audio bytes. A downloaded WAV adds a header.",
+    "boundary": "A higher sample rate can represent a wider band but cannot restore lost highs. Duplicating a microphone into two channels adds no spatial evidence. Compressed files follow their own bit rates.",
+    "application": "For telephone transcription, inspect the original call format. Upsampling a narrowband call cannot recover a consonant cue that was never recorded."
+  }
+}

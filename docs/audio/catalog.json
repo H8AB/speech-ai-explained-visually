@@ -1,0 +1,608 @@
+{
+  "reminder": {
+    "zh": "日程提醒",
+    "en": "Mandarin reminder",
+    "sr": 22050,
+    "samples": 113643,
+    "spans": [
+      [
+        0,
+        29426,
+        "明天上午",
+        "Tomorrow morning"
+      ],
+      [
+        42656,
+        88286,
+        "十点提醒我开会",
+        "Remind me about the meeting at ten"
+      ]
+    ]
+  },
+  "pitch": {
+    "zh": "音高与强弱",
+    "en": "Pitch and level",
+    "sr": 16000,
+    "samples": 46080,
+    "spans": [
+      [
+        0,
+        12800,
+        "基准 · 150 赫兹",
+        "Reference · 150 Hz"
+      ],
+      [
+        16640,
+        29440,
+        "升高 · 225 赫兹",
+        "Higher · 225 Hz"
+      ],
+      [
+        33280,
+        46080,
+        "增强 · 150 赫兹",
+        "Stronger · 150 Hz"
+      ]
+    ]
+  },
+  "low": {
+    "zh": "基准音",
+    "en": "Reference",
+    "sr": 16000,
+    "samples": 12800,
+    "spans": [
+      [
+        0,
+        12800,
+        "合成元音 · 150 赫兹",
+        "Synthetic vowel · 150 Hz"
+      ]
+    ]
+  },
+  "high": {
+    "zh": "升高音调",
+    "en": "Higher pitch",
+    "sr": 16000,
+    "samples": 12800,
+    "spans": [
+      [
+        0,
+        12800,
+        "合成元音 · 225 赫兹",
+        "Synthetic vowel · 225 Hz"
+      ]
+    ]
+  },
+  "loud": {
+    "zh": "增大振幅",
+    "en": "More amplitude",
+    "sr": 16000,
+    "samples": 12800,
+    "spans": [
+      [
+        0,
+        12800,
+        "合成元音 · 150 赫兹",
+        "Synthetic vowel · 150 Hz"
+      ]
+    ]
+  },
+  "plain": {
+    "zh": "安静版本",
+    "en": "Clean voice",
+    "sr": 16000,
+    "samples": 53522,
+    "spans": [
+      [
+        0,
+        53522,
+        "明天上午十点提醒我开会。",
+        "Remind me about the meeting at ten tomorrow morning."
+      ]
+    ]
+  },
+  "fan": {
+    "zh": "模拟风扇声",
+    "en": "Added fan noise",
+    "sr": 16000,
+    "samples": 53522,
+    "spans": [
+      [
+        0,
+        53522,
+        "明天上午十点提醒我开会。〔伴有风扇声〕",
+        "Remind me about the meeting at ten tomorrow morning. [Fan noise]"
+      ]
+    ]
+  },
+  "room": {
+    "zh": "模拟房间反射",
+    "en": "Room reflections",
+    "sr": 16000,
+    "samples": 63521,
+    "spans": [
+      [
+        0,
+        63521,
+        "明天上午十点提醒我开会。〔有混响〕",
+        "Remind me about the meeting at ten tomorrow morning. [Reverberation]"
+      ]
+    ]
+  },
+  "wake": {
+    "zh": "电视与指令",
+    "en": "TV and command",
+    "sr": 16000,
+    "samples": 73248,
+    "spans": [
+      [
+        0,
+        16895,
+        "电视 · 今天有雨。",
+        "TV · Rain today."
+      ],
+      [
+        22495,
+        46731,
+        "用户 · 你好，小助手。",
+        "User · Hello, assistant."
+      ],
+      [
+        52331,
+        73248,
+        "电视 · 你好，小助手。",
+        "TV · Hello, assistant."
+      ]
+    ]
+  },
+  "digits": {
+    "zh": "时刻和编号",
+    "en": "Time and code",
+    "sr": 16000,
+    "samples": 53487,
+    "spans": [
+      [
+        0,
+        10448,
+        "十点",
+        "Ten o’clock"
+      ],
+      [
+        14288,
+        33952,
+        "十号展柜",
+        "Case ten"
+      ],
+      [
+        37792,
+        53487,
+        "零一零",
+        "Zero one zero"
+      ]
+    ]
+  },
+  "mistake": {
+    "zh": "两个提醒时间",
+    "en": "Two reminder times",
+    "sr": 16000,
+    "samples": 86291,
+    "spans": [
+      [
+        0,
+        39513,
+        "明天上午十点开会。",
+        "Meeting tomorrow at ten."
+      ],
+      [
+        46713,
+        86291,
+        "明天上午九点开会。",
+        "Meeting tomorrow at nine."
+      ]
+    ]
+  },
+  "tones": {
+    "zh": "四个声调",
+    "en": "Four Mandarin tones",
+    "sr": 16000,
+    "samples": 35823,
+    "spans": [
+      [
+        0,
+        5209,
+        "妈 · mā",
+        "mā · mother"
+      ],
+      [
+        9529,
+        15758,
+        "麻 · má",
+        "má · hemp"
+      ],
+      [
+        20078,
+        26260,
+        "马 · mǎ",
+        "mǎ · horse"
+      ],
+      [
+        30580,
+        35823,
+        "骂 · mà",
+        "mà · scold"
+      ]
+    ]
+  },
+  "contour": {
+    "zh": "基频轮廓示意",
+    "en": "Pitch contours",
+    "sr": 16000,
+    "samples": 48000,
+    "spans": [
+      [
+        0,
+        9120,
+        "高平",
+        "High level"
+      ],
+      [
+        12960,
+        22080,
+        "上升",
+        "Rising"
+      ],
+      [
+        25920,
+        35040,
+        "先降后升",
+        "Dipping"
+      ],
+      [
+        38880,
+        48000,
+        "下降",
+        "Falling"
+      ]
+    ]
+  },
+  "one": {
+    "zh": "一秒信号",
+    "en": "One second",
+    "sr": 16000,
+    "samples": 16000,
+    "spans": [
+      [
+        0,
+        16000,
+        "一秒合成元音",
+        "One second of synthesized vowel sound"
+      ]
+    ]
+  },
+  "meet": {
+    "zh": "依次发言",
+    "en": "Taking turns",
+    "sr": 16000,
+    "samples": 36014,
+    "spans": [
+      [
+        0,
+        18837,
+        "甲 · 我发初稿。",
+        "A · I’ll send the draft."
+      ],
+      [
+        23957,
+        36014,
+        "乙 · 我来审。",
+        "B · I’ll review it."
+      ]
+    ]
+  },
+  "four": {
+    "zh": "四段发言",
+    "en": "Four clips",
+    "sr": 16000,
+    "samples": 65028,
+    "spans": [
+      [
+        0,
+        18837,
+        "甲 · 我发初稿。",
+        "A · I’ll send the draft."
+      ],
+      [
+        22677,
+        34734,
+        "乙 · 我来审。",
+        "B · I’ll review it."
+      ],
+      [
+        38574,
+        54792,
+        "甲 · 今天发。",
+        "A · I’ll send it today."
+      ],
+      [
+        58632,
+        65028,
+        "乙 · 好的。",
+        "B · OK."
+      ]
+    ]
+  },
+  "over": {
+    "zh": "重叠发言",
+    "en": "Overlap",
+    "sr": 16000,
+    "samples": 25774,
+    "spans": [
+      [
+        0,
+        18837,
+        "甲 · 我发初稿。",
+        "A · I’ll send the draft."
+      ],
+      [
+        13717,
+        25774,
+        "乙 · 我来审。",
+        "B · I’ll review it."
+      ]
+    ]
+  },
+  "voicea": {
+    "zh": "只听甲",
+    "en": "A alone",
+    "sr": 16000,
+    "samples": 18837,
+    "spans": [
+      [
+        0,
+        18837,
+        "甲 · 我发初稿。",
+        "A · I’ll send the draft."
+      ]
+    ]
+  },
+  "voiceb": {
+    "zh": "只听乙",
+    "en": "B alone",
+    "sr": 16000,
+    "samples": 12057,
+    "spans": [
+      [
+        0,
+        12057,
+        "乙 · 我来审。",
+        "B · I’ll review it."
+      ]
+    ]
+  },
+  "slow": {
+    "zh": "慢读",
+    "en": "Slower",
+    "sr": 16000,
+    "samples": 15262,
+    "spans": [
+      [
+        0,
+        15262,
+        "十点",
+        "Ten o’clock"
+      ]
+    ]
+  },
+  "fast": {
+    "zh": "快读",
+    "en": "Faster",
+    "sr": 16000,
+    "samples": 8165,
+    "spans": [
+      [
+        0,
+        8165,
+        "十点",
+        "Ten o’clock"
+      ]
+    ]
+  },
+  "person": {
+    "zh": "一个字与两个字",
+    "en": "One vs. two",
+    "sr": 16000,
+    "samples": 20647,
+    "spans": [
+      [
+        0,
+        5957,
+        "人",
+        "rén · person"
+      ],
+      [
+        9797,
+        20647,
+        "人人",
+        "rén rén · everyone"
+      ]
+    ]
+  },
+  "vowels": {
+    "zh": "同一基频的元音",
+    "en": "Vowels at equal pitch",
+    "sr": 16000,
+    "samples": 32640,
+    "spans": [
+      [
+        0,
+        14400,
+        "“啊”近似音",
+        "Approximation of ah"
+      ],
+      [
+        18240,
+        32640,
+        "“衣”近似音",
+        "Approximation of ee"
+      ]
+    ]
+  },
+  "stress": {
+    "zh": "两处重音",
+    "en": "Two emphases",
+    "sr": 16000,
+    "samples": 49006,
+    "spans": [
+      [
+        0,
+        21641,
+        "十点开会。〔强调时间〕",
+        "Meeting at TEN."
+      ],
+      [
+        27721,
+        49006,
+        "十点开会。〔强调活动〕",
+        "MEETING at ten."
+      ]
+    ]
+  },
+  "bank": {
+    "zh": "银行行长",
+    "en": "Bank president",
+    "sr": 16000,
+    "samples": 50571,
+    "spans": [
+      [
+        0,
+        50571,
+        "银行行长，今天到访。",
+        "The bank president is visiting today."
+      ]
+    ]
+  },
+  "left": {
+    "zh": "导览提示",
+    "en": "Direction",
+    "sr": 16000,
+    "samples": 22470,
+    "spans": [
+      [
+        0,
+        22470,
+        "请往左走。",
+        "Please turn left."
+      ]
+    ]
+  },
+  "code": {
+    "zh": "展柜编号",
+    "en": "Case code",
+    "sr": 16000,
+    "samples": 44785,
+    "spans": [
+      [
+        0,
+        44785,
+        "三号厅，B 一二展柜。",
+        "Hall three, case B one two."
+      ]
+    ]
+  },
+  "codeen": {
+    "zh": "英语播报",
+    "en": "English guide",
+    "sr": 16000,
+    "samples": 35370,
+    "spans": [
+      [
+        0,
+        35370,
+        "英语 · 三号厅，B 一二展柜。",
+        "Hall three. Case B one two."
+      ]
+    ]
+  },
+  "mixed": {
+    "zh": "字母与中文",
+    "en": "Letters and Mandarin",
+    "sr": 16000,
+    "samples": 35645,
+    "spans": [
+      [
+        0,
+        35645,
+        "到 B 区看 AI 展。",
+        "Go to section B for the AI exhibition."
+      ]
+    ]
+  },
+  "warn": {
+    "zh": "中文导览",
+    "en": "Mandarin guide",
+    "sr": 16000,
+    "samples": 56955,
+    "spans": [
+      [
+        0,
+        25684,
+        "别进三号厅。",
+        "Do not enter Hall 3."
+      ],
+      [
+        30804,
+        56955,
+        "请去二号厅。",
+        "Please go to Hall 2."
+      ]
+    ]
+  },
+  "warnen": {
+    "zh": "英语导览",
+    "en": "English guide",
+    "sr": 16000,
+    "samples": 47630,
+    "spans": [
+      [
+        0,
+        21507,
+        "英语 · 别进三号厅。",
+        "Do not enter Hall 3."
+      ],
+      [
+        26627,
+        47630,
+        "英语 · 请去二号厅。",
+        "Please go to Hall 2."
+      ]
+    ]
+  },
+  "music": {
+    "zh": "音乐较强",
+    "en": "Louder music",
+    "sr": 16000,
+    "samples": 44785,
+    "spans": [
+      [
+        0,
+        44785,
+        "三号厅，B 一二展柜。〔配乐〕",
+        "Hall three, case B one two. [Music]"
+      ]
+    ]
+  },
+  "duck": {
+    "zh": "音乐减弱",
+    "en": "Softer music",
+    "sr": 16000,
+    "samples": 44785,
+    "spans": [
+      [
+        0,
+        44785,
+        "三号厅，B 一二展柜。〔配乐〕",
+        "Hall three, case B one two. [Music]"
+      ]
+    ]
+  }
+}
